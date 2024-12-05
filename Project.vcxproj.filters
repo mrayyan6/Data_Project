@@ -38,5 +38,8 @@
     <ClInclude Include="Redblack.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="RBT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

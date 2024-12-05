@@ -4,7 +4,7 @@
 #include <fstream>
 #include "String.h"
 using namespace std;
-// hello lpc musa
+
 class AVL
 {
 public:

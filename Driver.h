@@ -7,6 +7,7 @@
 #include <fstream>
 #include <sstream>
 #include "RedBlack.h"
+#include"RBT.h"
 using namespace std;
 
 class Driver
@@ -135,7 +136,7 @@ public:
         }
         else// red black
         {
-            RedBlack tree;
+            RBT tree;
             String file1 = "Red Black";
             String A;
             filesystem::create_directory(file1.data);
@@ -167,8 +168,8 @@ public:
                                 String send = arr;
                                 send + ".txt";
                                 num++;
-                                A = send;
-                                tree.insert(send, fileName, line);
+                                //A = send;
+                                tree.insert(send,line);
                                 break;
                             }
                             c = 0;

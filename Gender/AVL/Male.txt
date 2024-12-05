@@ -1,0 +1,5 @@
+nullptr
+nullptr
+nullptr
+0
+a.csv Bobby JacksOn,30,Male,B-,Cancer,1/31/2024,Matthew Smith,Sons and Miller,Blue Cross,18856.28131,328,Urgent,2/2/2024,Paracetamol,Normal,

@@ -120,9 +120,9 @@ public:
                             currentColumn++;
                         }
                     }
-                    if (num == 7)
+                    if (num % 1000 == 0)
                     {
-                      break;
+                        cout << num << endl;
                     }
                 }
             }

@@ -19,7 +19,20 @@ public:
 		a + ' ';
 		a + line;
 		String pr = "nullptr";
-		insert_helper(Root, data, a, pr);
+		fstream f(data.data, ios::in);
+		if (!f.is_open())
+		{
+			f.close();
+			insert_helper(Root, data, a, pr);
+			return;
+		}
+		else
+		{
+			fstream f(data.data, ios::app);
+			f << endl << a;
+			f.close();
+			return;
+		}
 	}
 	void insert_helper(String& root, String& data, String& folder, String& parent)
 	{

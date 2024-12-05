@@ -1,0 +1,12 @@
+88.txt
+nullptr
+nullptr
+0
+a.csv DAVId NeWTOn,89,Female,O+,Arthritis,2/8/2021,Jerry Hopkins,"Cooper Brown Parks, and",Aetna,34500.01682,242,Elective,2/20/2021,Penicillin,Inconclusive,
+a.csv DeBORah McBrIdE,89,Female,O+,Obesity,5/28/2021,Robert Garcia,"and Miller, Olson Olson",Cigna,5692.907188,166,Elective,6/13/2021,Paracetamol,Abnormal,
+a.csv doNALD aViLA,89,Female,AB-,Asthma,9/17/2022,Christopher Allen,"Holmes and Howard Castro,",Aetna,14042.74891,199,Emergency,9/27/2022,Aspirin,Abnormal,
+a.csv THomAs PHIllIpS,89,Female,A+,Hypertension,5/22/2022,Mark White,"and Martin, Davidson Cox",Cigna,48274.34863,332,Urgent,5/26/2022,Penicillin,Inconclusive,
+a.csv mIchaeL POtTs,89,Male,A+,Hypertension,1/19/2023,Mary Vaughn,"and Perez, Bennett Townsend",Cigna,9542.739709,289,Emergency,1/28/2023,Paracetamol,Abnormal,
+a.csv MiChAEL DOmINGuEz,89,Male,O+,Cancer,9/7/2021,Bridget Irwin,PLC White,Aetna,7628.951322,363,Elective,9/24/2021,Aspirin,Abnormal,
+a.csv JerEmY hArdIN JR.,89,Male,A+,Diabetes,11/5/2019,Willie Stevens,Gray-Solomon,Cigna,7242.641277,113,Elective,11/28/2019,Penicillin,Normal,
+a.csv hEAthEr dawsOn,89,Male,O-,Arthritis,7/18/2022,Ann Hall,Moore-Gray,Aetna,17172.11599,455,Elective,8/13/2022,Ibuprofen,Normal,

@@ -1,5 +1,0 @@
-b.txt
-nullptr
-nullptr
-0
-b.csv c,76,Female,B+,

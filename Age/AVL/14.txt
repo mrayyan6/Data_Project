@@ -1,0 +1,22 @@
+13.txt
+nullptr
+nullptr
+0
+a.csv ThEREsa sImMoNS,14,Male,A+,Cancer,8/14/2020,John Watson,"and Williams Fowler Horn,",Blue Cross,47262.14619,108,Elective,8/16/2020,Lipitor,Normal,
+a.csv MaUrIce CARtER,14,Male,B-,Obesity,1/30/2021,Joseph Warren,"Ward, Thompson and Graham",Blue Cross,25979.22643,225,Elective,2/3/2021,Aspirin,Abnormal,
+a.csv cArlY acosta,14,Female,AB-,Diabetes,6/30/2020,Michael Pitts,Brennan-Giles,Aetna,31428.47042,349,Elective,7/27/2020,Penicillin,Normal,
+a.csv BrEndA BERRy mD,14,Female,AB+,Obesity,7/14/2020,Allen Smith,Lamb-Mills,Medicare,6766.65193,197,Emergency,8/4/2020,Penicillin,Normal,
+a.csv lyNn beCKer,14,Female,AB-,Obesity,7/19/2019,Jennifer Lee,Miles LLC,Cigna,47986.83925,388,Urgent,8/2/2019,Penicillin,Normal,
+a.csv PATRIcIa braDY,14,Male,AB+,Arthritis,12/11/2021,Thomas Maldonado,Simmons-Fisher,Medicare,46004.42285,200,Emergency,12/17/2021,Paracetamol,Normal,
+a.csv JeSsiCa aDaMS,14,Female,AB-,Diabetes,12/18/2021,Emily Madden,"Woodard, and Reyes Burton",Cigna,49029.88573,416,Elective,1/5/2022,Lipitor,Inconclusive,
+a.csv MaRIA BeckEr,14,Male,AB+,Obesity,3/3/2023,Breanna Hall,Stewart-Stephens,Medicare,2753.161728,287,Urgent,3/14/2023,Aspirin,Normal,
+a.csv RENee SToNE,14,Female,B+,Obesity,1/10/2023,Reginald Taylor,Matthews Group,Medicare,25812.51173,388,Emergency,2/4/2023,Lipitor,Normal,
+a.csv sTeve rEiD,14,Male,O-,Asthma,10/21/2021,Kimberly Anderson,"Ruiz Williams and Cohen,",Medicare,48018.18086,224,Urgent,10/27/2021,Penicillin,Inconclusive,
+a.csv DenisE rOdRIGuEZ,14,Female,A-,Hypertension,3/2/2020,Susan Gibson,Rodriguez Ltd,Cigna,22564.78798,408,Elective,3/7/2020,Paracetamol,Normal,
+a.csv CALeB MADDoX,14,Female,AB-,Arthritis,1/21/2020,Joanne Bates,Matthews-Beck,Blue Cross,42935.04998,116,Emergency,2/4/2020,Aspirin,Abnormal,
+a.csv ALeXaNdRa ESPINOzA,14,Female,B+,Asthma,11/22/2020,Dustin Mann DDS,"Miranda, Terry and Hancock",Blue Cross,46453.90845,278,Elective,12/16/2020,Aspirin,Abnormal,
+a.csv KIMBerly wILLIams,14,Female,A-,Asthma,1/20/2020,Jessica Washington,"Miller and Perez Wood,",Medicare,37765.34817,352,Emergency,1/30/2020,Ibuprofen,Inconclusive,
+a.csv DaviD Shaw,14,Female,A+,Cancer,10/26/2019,Elizabeth Brown,Group Howard,Aetna,9437.803449,286,Emergency,11/22/2019,Lipitor,Abnormal,
+a.csv WIlLIAM SullIVan,14,Female,A+,Obesity,8/6/2022,Alyssa Blankenship,Cruz Inc,Blue Cross,45303.28006,159,Emergency,8/7/2022,Ibuprofen,Inconclusive,
+a.csv sAMANTHA ziMMermaN,14,Female,O+,Arthritis,11/27/2021,Kevin Klein,"Harrell, Castillo and Randall",Blue Cross,32923.07736,199,Elective,12/22/2021,Paracetamol,Inconclusive,
+a.csv jIm DAY,14,Male,O-,Arthritis,6/20/2021,Rhonda Davis DVM,"and Spencer Johnson Lewis,",Blue Cross,1539.611297,238,Elective,6/28/2021,Aspirin,Abnormal,

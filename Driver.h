@@ -136,7 +136,7 @@ public:
         }
         else// red black
         {
-            RBT tree;
+            RedBlack tree;
             String file1 = "Red Black";
             String A;
             filesystem::create_directory(file1.data);
@@ -169,14 +169,14 @@ public:
                                 send + ".txt";
                                 num++;
                                 //A = send;
-                                tree.insert(send,line);
+                                tree.insert(send,fileName,line);
                                 break;
                             }
                             c = 0;
                             currentColumn++;
                         }
                     }
-                    if (num == 3)
+                    if (num ==200)
                     {
                         break;
                     }

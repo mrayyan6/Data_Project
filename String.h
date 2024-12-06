@@ -584,7 +584,7 @@ public:
     // Destructor
     ~String()
     {
-        delete[] data;
+       // delete[] data;
         data = NULL;
         length = 0;
     }
@@ -614,7 +614,7 @@ istream& operator>>(istream& input, String& str)
     {
         len++;
     }
-    delete[] str.data;
+   // delete[] str.data;
     str.data = new char[len + 1];
     for (int i = 0; i < len; ++i)
     {
@@ -622,6 +622,6 @@ istream& operator>>(istream& input, String& str)
     }
     str.data[len] = '\0';
     str.length = len;
-    delete[] temp;
+   // delete[] temp;
     return input;
 }

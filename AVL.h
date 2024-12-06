@@ -19,15 +19,16 @@ public:
 		a + ' ';
 		a + line;
 		String pr = "nullptr";
-		fstream f(data.data, ios::in);
+		fstream f(data.data);
 		if (!f.is_open())
 		{
-			f.close();
+			
 			insert_helper(Root, data, a, pr);
 			return;
 		}
 		else
 		{
+		
 			fstream f(data.data, ios::app);
 			f << endl << a;
 			f.close();

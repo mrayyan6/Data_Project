@@ -32,10 +32,10 @@
     <ClInclude Include="String.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Header.h">
+    <ClInclude Include="Redblack.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Redblack.h">
+    <ClInclude Include="LinkList.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

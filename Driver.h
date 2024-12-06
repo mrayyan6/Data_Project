@@ -6,6 +6,7 @@
 #include <filesystem>
 #include <fstream>
 #include <sstream>
+#include <cstring>
 #include "RedBlack.h"
 using namespace std;
 
@@ -24,10 +25,10 @@ public:
             cout << "Error: File does not exist." << endl;
             return ;
         }
-        String line(1000);
+        String line;
         int count = 1;
         String* columns = new String[100];
-        if (file.getline(line.data, 1000)) 
+        if (file.getline(line.data, 200)) 
         {
             cout << "First row contents:" << endl;
             char arr[100];
@@ -52,6 +53,7 @@ public:
         else
         {
             cout << "Error: File is empty." << endl;
+            return;
         }
         int choice;
         cout << "Enter your choice : ";
@@ -79,55 +81,44 @@ public:
         filesystem::current_path(folderName.data);
         if (n == 1)//AVL
         {
-            AVL tree;
+            AVL *tree = new AVL;
             String file1 = "AVL";
-            String A;
             filesystem::create_directory(file1.data);
 			filesystem::current_path(file1.data);
+            const int size = 200;
+            char line[size];
             int num = 0;
-            while (!file.eof())
-            {
-                String line(10000);
-                if (!file.is_open())
-                {
-                    cout << "Error: File does not exist." << endl;
-                    return;
-                }
+
+            while (file.getline(line, size))
+            { 
+                String b = line;
+                char* context = nullptr;
+                char* token = strtok_s(line, ",", &context);
                 int currentColumn = 1;
-                if (file.getline(line.data, 10000)) 
+                while (token) 
                 {
-                    char arr[100];
-                    int c = 0;
-					line.data[line.getLength()] = ',';
-					line.data[line.getLength() + 1] = '\0';
-                    for (int i = 0; line.data[i] != '\0'; i++)
+                    if (currentColumn == choice) 
                     {
-                        arr[c++] = line.data[i];
-                        if (line.data[i] == ',')
-                        {
-                            arr[--c] = '\0';
-							if (currentColumn == choice)
-							{
-                                String send = arr;
-								send + ".txt";
-								num++;
-                                A = send;
-                                //cout << num << " ";
-                                tree.insert(send, fileName,line);
-                                break;
-							}
-                            c = 0;
-                            currentColumn++;
-                        }
+						String a = token;
+                        a + ".txt";
+                        tree->insert(a, fileName,b);
+                        num++;
+                        break; 
                     }
-                    if (num % 1000 == 0)
-                    {
-                        cout << num << endl;
-                    }
+                    token = strtok_s(nullptr, ",", &context);
+                    currentColumn++;
+                }
+                if (num == 7)
+                {
+                    //break;
+                }
+                if (num % 1000 == 0) 
+                {
+                    cout << num << endl; 
                 }
             }
 			//tree.setheight(tree.Root);
-            tree.inorder(tree.Root);
+ 
         }
         else if (n == 2)//B tree
         {

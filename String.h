@@ -9,7 +9,7 @@ class String
 public:
     char* data;
     int length;
-    String(int n = 0)
+    String(int n = 200)
     {
         data = new char[n];
         for (int i = 0; i < n; i++)
@@ -76,8 +76,8 @@ public:
      // appends a String at the end of the String
     String operator+(const String& str)
     {
-        int len1 = length;
-        int len2 = str.length;
+        int len1 = getLength();
+        int len2 = str.getLength();
         int len = len1 + len2;
         char* temp = new char[len + 1];
         for (int i = 0; i < len1; i++)
@@ -96,7 +96,7 @@ public:
     // appends a char at the end of the String
     String operator+(const char& str)
     {
-        int len1 = 1;
+        /*int len1 = 1;
         int len2 = 0;
         while (data[len2] != '\0')
         {
@@ -111,7 +111,9 @@ public:
         temp[len - 1] = str;
         temp[len] = '\0';
         data = temp;
-        length = len;
+        length = len;*/
+        data[length++] = str;
+        data[length] = '\0';
         return *this;
     }
     // Appends a String at the end of the String
@@ -123,6 +125,15 @@ public:
             len2++;
         }
         int len = len1 + len2;
+        if (len < 200)
+        {
+            for (int i = 0; i < len2; i++)
+            {
+                data[length++] = str[i];
+            }
+            data[length] = '\0';
+            return *this;
+        }
         char* temp = new char[len + 1];
         for (int i = 0; i < len1; i++)
         {
@@ -398,6 +409,46 @@ public:
         }
         return true;
     }
+	// Returns true if two Strings are not equal
+	bool operator!=(const String& other) const
+	{
+		int len1 = length;
+		int len2 = other.length;
+		if (len1 != len2) 
+        {
+			return true;
+		}
+		for (int i = 0; i < len1; i++)
+		{
+			if (data[i] != other.data[i])
+			{
+				return true;
+			}
+		}
+		return false;
+	}
+	// Returns true if the c-string is not equal to the String
+    bool operator!=(const char* str) const
+    {
+        int len1 = length;
+        int len2 = 0;
+        while (str[len2] != '\0')
+		{
+			len2++;
+		}
+        if (len1 != len2)
+        {
+            return true;
+        }
+		for (int i = 0; i < len1; i++)
+		{
+			if (data[i] != str[i])
+			{
+				return true;
+			}
+		}
+		return false;
+    }
     bool operator<(const char* str)
     {
         int a = 0;
@@ -584,7 +635,7 @@ public:
     // Destructor
     ~String()
     {
-        delete[] data;
+        //delete[] data;
         data = NULL;
         length = 0;
     }
@@ -603,7 +654,7 @@ std::ostream& operator<<(std::ostream& output, const String& str)
 }
 istream& operator>>(istream& input, String& str)
 {
-    int size = 100;
+    int size = 200;
     char* temp = new char[size];
     input.clear();
     input.getline(temp, size);

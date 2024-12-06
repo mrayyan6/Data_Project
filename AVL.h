@@ -3,12 +3,14 @@
 #include <filesystem>
 #include <fstream>
 #include "String.h"
+#include "LinkList.h"
 using namespace std;
-// hello lpc musa
+
 class AVL
 {
 public:
 	String Root;
+	LL Leaf;
 	AVL()
 	{
 		Root = "nullptr";
@@ -19,50 +21,147 @@ public:
 		a + ' ';
 		a + line;
 		String pr = "nullptr";
-		fstream f(data.data, ios::in);
-		if (!f.is_open())
+		if (Root == "nullptr")
 		{
+			Root = data;
+			fstream file;
+			file.open(data.data, ios::out);
+			file << pr.data << endl << "nullptr\n" << "nullptr\n" << a;
+			file.close();
+			Leaf.insert(data);
+			return;
+		}	
+		if (filesystem::exists(data.data))
+		{
+			ofstream f;
+			f.open(data.data, ios::app);
+			f << endl << a;
 			f.close();
-			insert_helper(Root, data, a, pr);
+			return;	
+		}
+		else
+		{
+			String* ptr = Leaf.find(data);
+			String right = ptr[1], left = ptr[0];
+			insert_at_leaf(data, a, right, left);
+			set(data);
+		}
+	}
+	bool child(String &pr, String& ch)
+	{
+		fstream file;
+		file.open(pr.data, ios::in);
+		String pr1, lc, rc;
+		file >> pr1 >> lc >> rc;
+		file.close();
+		if (lc == ch || rc == ch)
+		{
+			return true;
+		}
+		else
+		{
+			return false;
+		}
+	}
+	bool isleft(String& data, String right, String left,String& folder)
+	{
+		fstream file;
+		file.open(right.data, ios::in);
+		String pr, pr1;
+		file >> pr;
+		file.close();
+		
+		file.open(left.data, ios::in);
+		file >> pr1;
+		file.close();
+		if (pr == pr1)
+		{
+			file.open(pr.data, ios::in);
+			String pr2;
+			file >> pr2;
+			insert_helper(pr, data, folder, pr2);
+			return true;
+		}
+		bool flag = false;
+		if (pr == "nullptr")
+		{
+			if (data > right)
+			{
+				insert_helper(right, data, folder, pr);
+				flag = true;
+				return flag;
+			}
+		}
+		else if (pr1 == "nullptr")
+		{
+			if (data < left)
+			{
+				insert_helper(left, data, folder, pr1);
+				flag = true;
+				return flag;
+			}
+		}
+		else if (pr > data && pr1 > data) 
+		{
+			insert_helper(right, data, folder, pr);
+			flag = true;
+			return flag;
+		}
+		else if (pr < data && pr1 < data)
+		{
+			insert_helper(left, data, folder, pr1);
+			flag = true;
+			return flag;
+		}
+		return flag;
+	}
+	void insert_at_leaf(String& data, String& folder, String &right, String &left)
+	{
+		if (right == "nullptr")
+		{
+			insert_helper(left, data, folder, right);
+			return;
+		}
+		if (child(right, left))
+		{
+			insert_helper(right, data, folder, right);
+			return;
+		}
+		else if (child(left, right))
+		{
+			insert_helper(left, data, folder, left);
 			return;
 		}
 		else
 		{
-			fstream f(data.data, ios::app);
-			f << endl << a;
-			f.close();
-			return;
+			while (isleft(data, right, left, folder) == false)
+			{
+				fstream file;
+				file.open(right.data, ios::in);
+				file >> right;
+				file.close();
+				file.open(left.data, ios::in);
+				file >> left;
+				file.close();
+			}
 		}
 	}
-	void insert_helper(String& root, String& data, String& folder, String& parent)
+	void insert_helper(String& root, String& data, String& folder, String &parent)
 	{
 		if (root == "nullptr")
 		{
 			root = data;
 			fstream file;
 			file.open(root.data, ios::out);
-			file << parent.data << endl << "nullptr\n" << "nullptr\n" << "0\n" << folder;
+			file << parent.data << endl << "nullptr\n" << "nullptr\n"  << folder;
 			file.close();
-			return;
-		}
-		if (root == data)
-		{
-			ofstream outfile(root.data, ios::app);
-			if (!outfile)
-			{
-				cout << "Error opening file!" << endl;
-				return;
-			}
-			outfile << endl << folder;
-			outfile.close();
-
+			Leaf.insert(root);
 			return;
 		}
 		fstream file;
 		file.open(root.data, ios::in);
-		String pr, lc, rc, dummy, places;
-		int h;
-		file >> pr >> lc >> rc >> h >> dummy;
+		String pr, lc, rc, places;
+		file >> pr >> lc >> rc;
 		while (!file.eof())
 		{
 			String A;
@@ -83,51 +182,20 @@ public:
 			insert_helper(rc, data, folder, root);
 		}
 		file.open(root.data, ios::out);
-		file << pr << endl << lc << endl << rc << endl << h << endl;
+		file << pr << endl << lc << endl << rc << endl ;
 		file << places;
 		file.close();
-		int balance = balance_Factor(root);
-		int left = balance_Factor(lc);
-		int right = balance_Factor(rc);
-		if (balance < -1 && left <=0 )
+		if (lc != "nullptr" && rc != "nullptr")
 		{
-			right_rotate(root);
+			Leaf.remove(root);
 		}
-		else if (balance > 1 && right>=0)
+		else
 		{
-			left_rotate(root);
-		}
-		else if (balance < -1 && left > 0)
-		{
-			left_rotate(lc);
-			right_rotate(root);
-		}
-		else if (balance > 1 && right < 0 )
-		{
-			right_rotate(rc);
-			left_rotate(root);
+			Leaf.insert(root);
 		}
 	}
-	/*void setheight(String& root)
-	{
-		if (root == "nullptr")
-		{
-			return;
-		}
-		fstream file;
-		file.open(root.data, ios::in | ios::out);
-		String pr, lc, rc, dummy, places;
-		file >> pr >> lc >> rc;
-		int a = 1 + max(height(lc), height(rc));
-		file.seekp(0, ios::cur);
-		file << a;
-		file.close();
-		setheight(lc);
-		setheight(rc);
-	}*/
 	void delete_node(String& data)
-	{
-		
+	{	
 		delete_helper(Root, data);
 	}
 	void delete_helper(String& root, String& data)
@@ -274,7 +342,6 @@ public:
 		fstream file;
 		file.open(root.data, ios::in);
 		String pr, lc, rc;
-		int h, c = 0;
 		file >> pr >> lc >> rc;
 		file.close();
 		if (lc == "nullptr" && rc == "nullptr")
@@ -288,9 +355,8 @@ public:
 		fstream file1, file2, file3, file4;
 
 		file1.open(root.data, ios::in | ios::out); // root reading
-		String pr, lc, rc, dummy, places;
-		int h;
-		file1 >> pr >> lc >> rc >> h >> dummy;
+		String pr, lc, rc, places;
+		file1 >> pr >> lc >> rc ;
 		while (!file1.eof())
 		{
 			String A;
@@ -301,11 +367,11 @@ public:
 			}
 			places = places + A;
 		}
+		file1.close();
 
 		file2.open(lc.data, ios::in | ios::out); // left child reading
 		String lpr, llc, lrc, lplaces;
-		int lh;
-		file2 >> lpr >> llc >> lrc >> lh >> dummy;
+		file2 >> lpr >> llc >> lrc;
 		while (!file2.eof())
 		{
 			String B;
@@ -316,11 +382,11 @@ public:
 			}
 			lplaces = lplaces + B;
 		}
+		file2.close();
 
 		file3.open(pr.data, ios::in | ios::out); // parent reading
 		String ppr, plc, prc, pplaces;
-		int ph;
-		file3 >> ppr >> plc >> prc >> ph >> dummy;
+		file3 >> ppr >> plc >> prc;
 		while (!file3.eof())
 		{
 			String C;
@@ -331,11 +397,11 @@ public:
 			}
 			pplaces = pplaces + C;
 		}
+		file3.close();
 
 		file4.open(lrc.data, ios::in | ios::out); // left ka right ki reading
 		String lrpr, lrlc, lrrc, lrplaces;
-		int lrh;
-		file4 >> lrpr >> lrlc >> lrrc >> lrh >> dummy;
+		file4 >> lrpr >> lrlc >> lrrc;
 		while (!file4.eof())
 		{
 			String D;
@@ -346,25 +412,45 @@ public:
 			}
 			lrplaces = lrplaces + D;
 		}
-
-		file1.clear();
-		file1.seekp(0, std::ios::beg); // root assign
-		file1 << "";
-		file1.flush();
-		file1 << lc << endl << lrc << endl << rc << endl << h << endl;
+		file4.close();
+	
+		file1.open(root.data, ios::out);// root assign
+		file1 << lc << endl << lrc << endl << rc << endl;
 		file1 << places;
+		if (lrc != "nullptr" && rc != "nullptr")
+		{
+			Leaf.remove(root);
+		}
+		else
+		{
+			Leaf.insert(root);
+		}
 
-		file2.clear();
-		file2.seekp(0, std::ios::beg); // left child assign
-		file2 << pr << endl << llc << endl << root << endl << lh << endl;
+		file2.open(lc.data, ios::out); // left child assign
+		file2 << pr << endl << llc << endl << root << endl;
 		file2 << lplaces;
+		if (llc != "nullptr" && root != "nullptr")
+		{
+			Leaf.remove(lc);
+		}
+		else
+		{
+			Leaf.insert(lc);
+		}
 
 		if (!(lrc == "nullptr"))
 		{
-			file4.clear();
-			file4.seekp(0, std::ios::beg); // left ka right child assign
-			file4 << root << endl << lrlc << endl << lrrc << endl << lrh << endl;
+			file4.open(lrc.data, ios::out); // left ka right ki assign
+			file4 << root << endl << lrlc << endl << lrrc << endl;
 			file4 << lrplaces;
+			if (lrlc != "nullptr" && lrrc != "nullptr")
+			{
+				Leaf.remove(lrc);
+			}
+			else
+			{
+				Leaf.insert(lrc);
+			}
 		}
 
 		if (!(pr == "nullptr")) // parent assign
@@ -377,10 +463,17 @@ public:
 			{
 				plc = lc;
 			}
-			file3.clear();
-			file3.seekp(0, std::ios::beg);
-			file3 << ppr << endl << plc << endl << prc << endl << ph << endl;
+			file3.open(pr.data, ios::in | ios::out);
+			file3 << ppr << endl << plc << endl << prc << endl;
 			file3 << pplaces;
+			if (plc != "nullptr" && prc != "nullptr")
+			{
+				Leaf.remove(pr);
+			}
+			else
+			{
+				Leaf.insert(pr);
+			}
 		}
 
 		file1.close();
@@ -394,9 +487,8 @@ public:
 		fstream file1, file2, file3, file4;
 
 		file1.open(root.data, ios::in | ios::out); // root reading
-		String pr, lc, rc, dummy, places;
-		int h;
-		file1 >> pr >> lc >> rc >> h >> dummy;
+		String pr, lc, rc, places;
+		file1 >> pr >> lc >> rc;
 		while (!file1.eof())
 		{
 			String A;
@@ -411,8 +503,7 @@ public:
 		file1.close();
 		file2.open(rc.data, ios::in | ios::out); // right child reading
 		String rpr, rlc, rrc, rplaces;
-		int rh;
-		file2 >> rpr >> rlc >> rrc >> rh >> dummy;
+		file2 >> rpr >> rlc >> rrc;
 		while (!file2.eof())
 		{
 			String B;
@@ -427,8 +518,7 @@ public:
 
 		file3.open(pr.data, ios::in | ios::out); // parent reading
 		String ppr, plc, prc, pplaces;
-		int ph;
-		file3 >> ppr >> plc >> prc >> ph >> dummy;
+		file3 >> ppr >> plc >> prc;
 		while (!file3.eof())
 		{
 			String C;
@@ -443,8 +533,7 @@ public:
 
 		file4.open(rlc.data, ios::in | ios::out); // right ka left ki reading
 		String rlpr, rllc, rlrc, rlplaces;
-		int rlh;
-		file4 >> rlpr >> rllc >> rlrc >> rlh >> dummy;
+		file4 >> rlpr >> rllc >> rlrc ;
 		while (!file4.eof())
 		{
 			String D;
@@ -456,19 +545,44 @@ public:
 			rlplaces = rlplaces + D;
 		}
 		file4.close();
-		file1.open(root.data, ios::out);
-		file1 << rc << endl << lc << endl << rlc << endl << h << endl;
-		file1 << places;
 
-		file2.open(rc.data,ios::out);
-		file2 << pr << endl << root << endl << rrc << endl << rh << endl;
+		file1.open(root.data, ios::out);// root assign
+		file1 << rc << endl << lc << endl << rlc << endl;
+		file1 << places;
+		if (rlc != "nullptr" && lc != "nullptr")
+		{
+			Leaf.remove(root);
+		}
+		else
+		{
+			Leaf.insert(root);
+		}
+
+		file2.open(rc.data, ios::out);// right child assign
+		file2 << pr << endl << root << endl << rrc << endl;
 		file2 << rplaces;
+		if (root != "nullptr" && rrc != "nullptr")
+		{
+			Leaf.remove(rc);
+		}
+		else
+		{
+			Leaf.insert(rc);
+		}
 
 		if (!(rlc == "nullptr"))
 		{
-			file4.open(rlc.data, ios::out);
-			file4 << root << endl << rllc << endl << rlrc << endl << rlh << endl;
+			file4.open(rlc.data, ios::out);// right ka left ki assign
+			file4 << root << endl << rllc << endl << rlrc << endl;
 			file4 << rlplaces;
+			if (rllc != "nullptr" && rlrc != "nullptr")
+			{
+				Leaf.remove(rlc);
+			}
+			else
+			{
+				Leaf.insert(rlc);
+			}
 		}
 
 		if (!(pr == "nullptr")) // parent assign
@@ -482,8 +596,16 @@ public:
 				plc = rc;
 			}
 			file3.open(pr.data, ios::in | ios::out);
-			file3 << ppr << endl << plc << endl << prc << endl << ph << endl;
+			file3 << ppr << endl << plc << endl << prc << endl ;
 			file3 << pplaces;
+			if (plc != "nullptr" && prc != "nullptr")
+			{
+				Leaf.remove(pr);
+			}
+			else
+			{
+				Leaf.insert(pr);
+			}
 		}
 
 		file1.close();
@@ -492,7 +614,7 @@ public:
 		file4.close();
 		root = rc;
 	}
-	void inorder(String& root)
+	void set(String& root)
 	{
 		if (root == "nullptr")
 		{
@@ -500,13 +622,31 @@ public:
 		}
 		fstream file;
 		file.open(root.data, ios::in);
-		String pr, lc, rc, dummy;
-		int h, c = 0;
-		file >> pr >> lc >> rc >> h >> dummy;
+		String pr, lc, rc;
+		file >> pr >> lc >> rc;
 		file.close();
-		inorder(lc);
-		cout << root.data << endl;
-		inorder(rc);
+		int balance = balance_Factor(root);
+		int left = balance_Factor(lc);
+		int right = balance_Factor(rc);
+		if (balance < -1 && left <=0 )
+		{
+			right_rotate(root);
+		}
+		else if (balance > 1 && right>=0)
+		{
+			left_rotate(root);
+		}
+		else if (balance < -1 && left > 0)
+		{
+			left_rotate(lc);
+			right_rotate(root);
+		}
+		else if (balance > 1 && right < 0 )
+		{
+			right_rotate(rc);
+			left_rotate(root);
+		}
+		set(pr);
 	}
 	String search(String& data)
 	{

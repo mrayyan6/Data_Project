@@ -11,11 +11,12 @@ public:
     int length;
     String(int n = 200)
     {
-        data = new char[n];
+        data = new char[n + 1];
         for (int i = 0; i < n; i++)
         {
             data[i] = '\0';
         }
+        data[n] = '\0';
         length = n;
     }
     // initializes the string with constant c-string
@@ -37,7 +38,7 @@ public:
     // copy constructor to initialize the string from the existing string
     String(const String& other)
     {
-        int len = other.length;
+        int len = other.getLength();
         data = new char[len + 1];
         for (int i = 0; i < len; i++)
         {
@@ -96,7 +97,7 @@ public:
     // appends a char at the end of the String
     String operator+(const char& str)
     {
-        /*int len1 = 1;
+        int len1 = 1;
         int len2 = 0;
         while (data[len2] != '\0')
         {
@@ -111,29 +112,29 @@ public:
         temp[len - 1] = str;
         temp[len] = '\0';
         data = temp;
-        length = len;*/
-        data[length++] = str;
-        data[length] = '\0';
+        length = len;
+        /*data[length++] = str;
+        data[length] = '\0';*/
         return *this;
     }
     // Appends a String at the end of the String
     String operator+(const char* str)
     {
-        int len1 = length, len2 = 0;
+        int len1 = getLength(), len2 = 0;
         while (str[len2] != '\0')
         {
             len2++;
         }
         int len = len1 + len2;
-        if (len < 200)
+        /*if (len < 200)
         {
             for (int i = 0; i < len2; i++)
             {
-                data[length++] = str[i];
+                data[len1++] = str[i];
             }
-            data[length] = '\0';
+            data[len1] = '\0';
             return *this;
-        }
+        }*/
         char* temp = new char[len + 1];
         for (int i = 0; i < len1; i++)
         {
@@ -148,12 +149,16 @@ public:
         length = len;
         return *this;
     }
-	// Appends number at the end of the String
+    // Appends number at the end of the String
     String operator+(int n)
     {
-        int len1 = length;
+        int len1 = getLength();
         int len2 = 0;
         int temp = n;
+        if (temp == 0)
+        {
+            len2++;
+        }
         while (temp != 0)
         {
             temp = temp / 10;
@@ -165,12 +170,16 @@ public:
         {
             temp1[i] = data[i];
         }
-        int i = len1;
+        int i = len - 1;
+        if (n == 0)
+        {
+            temp1[i] = n % 10 + '0';
+        }
         while (n != 0)
         {
             temp1[i] = n % 10 + '0';
             n = n / 10;
-            i++;
+            i--;
         }
         temp1[len] = '\0';
         data = temp1;
@@ -180,8 +189,8 @@ public:
     // Removes the substr from the String
     String operator-(const String& substr)
     {
-        int len1 = length;
-        int len2 = substr.length;
+        int len1 = getLength();
+        int len2 = substr.getLength();
         int len = len1 - len2;
         char* temp = new char[len1 + 1];
         for (int i = 0; i < len1; i++)
@@ -207,6 +216,7 @@ public:
                     {
                         temp[l] = '\0';
                     }
+                    break;
                 }
             }
             else
@@ -244,7 +254,7 @@ public:
     // Removes all occurrences of a character from the String
     String operator-(const char& str)
     {
-        int len1 = length, len2 = 0, x = 0, y = 0;
+        int len1 = getLength(), len2 = 0, x = 0, y = 0;
         for (int i = 0; i < len1; i++)
         {
             if (data[i] == str)
@@ -274,7 +284,7 @@ public:
     // Removes the c-string from the String
     String operator-(const char* str)
     {
-        int len1 = length;
+        int len1 = getLength();
         int len2 = 0;
         while (str[len2] != '\0')
         {
@@ -343,7 +353,7 @@ public:
     // Copies one String to another
     String& operator=(const String& other)
     {
-        int len = other.length;
+        int len = other.getLength();
         data = new char[len + 1];
         for (int i = 0; i < len; i++)
         {
@@ -391,7 +401,7 @@ public:
     // Returns true if the c-string is equal to the String
     bool operator==(const char* str) const
     {
-        int len1 = length;
+        int len1 = getLength();
         int len2 = 0;
         while (str[len2] != '\0')
         {
@@ -409,45 +419,45 @@ public:
         }
         return true;
     }
-	// Returns true if two Strings are not equal
-	bool operator!=(const String& other) const
-	{
-		int len1 = length;
-		int len2 = other.length;
-		if (len1 != len2) 
+    // Returns true if two Strings are not equal
+    bool operator!=(const String& other) const
+    {
+        int len1 = getLength();
+        int len2 = other.getLength();
+        if (len1 != len2)
         {
-			return true;
-		}
-		for (int i = 0; i < len1; i++)
-		{
-			if (data[i] != other.data[i])
-			{
-				return true;
-			}
-		}
-		return false;
-	}
-	// Returns true if the c-string is not equal to the String
+            return true;
+        }
+        for (int i = 0; i < len1; i++)
+        {
+            if (data[i] != other.data[i])
+            {
+                return true;
+            }
+        }
+        return false;
+    }
+    // Returns true if the c-string is not equal to the String
     bool operator!=(const char* str) const
     {
         int len1 = length;
         int len2 = 0;
         while (str[len2] != '\0')
-		{
-			len2++;
-		}
+        {
+            len2++;
+        }
         if (len1 != len2)
         {
             return true;
         }
-		for (int i = 0; i < len1; i++)
-		{
-			if (data[i] != str[i])
-			{
-				return true;
-			}
-		}
-		return false;
+        for (int i = 0; i < len1; i++)
+        {
+            if (data[i] != str[i])
+            {
+                return true;
+            }
+        }
+        return false;
     }
     bool operator<(const char* str)
     {
@@ -469,8 +479,8 @@ public:
             return false;
         }
     }
-	bool operator>(const char* str)
-	{
+    bool operator>(const char* str)
+    {
         int a = 0;
         while (data[a] != '\0' && str[a] != '\0')
         {
@@ -488,7 +498,7 @@ public:
         {
             return false;
         }
-	}
+    }
     bool operator<(const String& str)
     {
         int a = 0;
@@ -632,6 +642,118 @@ public:
     {
         return data[i];
     }
+    void remove(String*& ptr, int count, int lim = 0)
+    {
+        if (!check(*this, ptr, count))
+        {
+            return;
+        }
+        String b = *this;
+        int a;
+		int c1 = 0;
+        while (true)
+        {
+            a = (b)(ptr[0]);
+            if (a == -1)
+            {
+                break;
+            }
+            while (b.data[a] != '\n' && a >= 0)
+            {
+                a--;
+            }
+            String c = b;
+            store(c, a + 1);
+            if (check(c, ptr, count) == false)
+            {
+                b - c;
+            }
+            else
+            {
+                c1++;
+                del(b, a + 1, *this);
+				if (c1 == lim)
+				{
+					break;
+				}
+            }
+        }
+        /*for (int i = 0; i < getLength(); i++)
+        {
+            if (data[i] == '\n' && data[i + 1] == '\n')
+            {
+                
+            }
+        }*/
+    }
+    void del(String& a, int b, String& e)
+    {
+        String d;
+        int c = 0;
+        while (a.data[b] != '\n' && a.data[b] != '\0')
+        {
+            d.data[c++] = a.data[b++];
+        }
+        d.data[c] = '\0';
+        e - d;
+        a - d;
+    }
+    bool check(String& b, String*& ptr, int count)
+    {
+        for (int i = 0; i < count; i++)
+        {
+            if ((b)(ptr[i]) == -1)
+            {
+                return false;
+            }
+        }
+        return true;
+    }
+    void store(String& ptr, int a)
+    {
+        String b;
+        int c = 0;
+        while (ptr.data[a] != '\n' && ptr.data[a] != '\0')
+        {
+            b.data[c++] = ptr.data[a++];
+        }
+        ptr.length = c;
+        ptr = b;
+    }
+    void freeString(String& str)
+    {
+        if (str.data)
+            delete[] str.data; // Free the allocated memory
+        str.data = nullptr; // Set the pointer to null
+        str.length = 0; // Reset the length to 0
+    }
+    void update(String& a, String& b, String& c)
+    {
+        while (true)
+        {
+            int a1 = a(b);
+            if (a1 == -1)
+            {
+                return;
+            }
+            int len = a.getLength() + c.getLength() - b.getLength();
+            String d;
+            int c1 = 0;
+            while (c1 < a1)
+            {
+                d + a.data[c1++];
+            }
+            for (int i = 0; i < c.getLength(); i++)
+            {
+                d + c.data[i];
+            }
+			for (int i = a1 + b.getLength(); i < a.getLength(); i++)
+			{
+				d + a.data[i];
+			}
+            a = d;  
+        }
+    }
     // Destructor
     ~String()
     {
@@ -644,6 +766,7 @@ public:
     friend std::ostream& operator<<(std::ostream& output, const String& str);
     // Inputs the String from the stream
     friend std::istream& operator>>(std::istream& input, String& str);
+
 };
 // Friend Function Definitions
 std::ostream& operator<<(std::ostream& output, const String& str)
@@ -658,14 +781,15 @@ istream& operator>>(istream& input, String& str)
     char* temp = new char[size];
     input.clear();
     input.getline(temp, size);
-    // input.ignore(numeric_limits<streamsize>::max(), '\n');
+    //input.ignore(numeric_limits<streamsize>::max(), '\n');
 
     int len = 0;
     while (temp[len] != '\0')
     {
         len++;
     }
-    delete[] str.data;
+    //delete[] str.data;
+    str.data = nullptr;
     str.data = new char[len + 1];
     for (int i = 0; i < len; ++i)
     {

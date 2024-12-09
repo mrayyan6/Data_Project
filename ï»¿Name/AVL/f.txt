@@ -1,4 +1,0 @@
-d.txt
-e.txt
-g.txt
-b.csv f,36,Male,O-

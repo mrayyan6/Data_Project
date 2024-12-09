@@ -1,0 +1,3 @@
+Node: 27.txt 
+Left Child: 26.txt
+Right Child: 28.txt

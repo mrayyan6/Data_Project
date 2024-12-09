@@ -1,0 +1,3 @@
+Node: 68.txt 69.txt 
+Left Child: nullptr
+Right Child: nullptr

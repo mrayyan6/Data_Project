@@ -129,6 +129,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="i23-0502.cpp" />
     <ClCompile Include="Project.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -136,7 +137,9 @@
     <ClInclude Include="Btree.h" />
     <ClInclude Include="Driver.h" />
     <ClInclude Include="LinkList.h" />
+    <ClInclude Include="Merkle.h" />
     <ClInclude Include="Redblack.h" />
+    <ClInclude Include="sha.h" />
     <ClInclude Include="String.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

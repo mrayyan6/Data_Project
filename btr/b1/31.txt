@@ -1,0 +1,794 @@
+a.csv chRIsTOpHEr CHaPmAN,31,Female,O+,Hypertension,12/1/2021,Emily Patterson,Ltd Schwartz,Cigna,29615.44186,211,Elective,12/9/2021,Paracetamol,Normal
+
+a.csv MicHAEl MillEr,31,Male,B+,Diabetes,2/6/2024,Jonathan Drake,"Clark Brown, and Myers",UnitedHealthcare,35776.81511,489,Emergency,2/10/2024,Penicillin,Normal
+a.csv NIcholAs haLl,31,Female,A-,Diabetes,12/15/2020,Marissa Stevenson,"Alexander and Jensen Andrews,",UnitedHealthcare,3730.002191,218,Urgent,1/1/2021,Ibuprofen,Abnormal
+a.csv CArOl GOMEz,31,Female,B-,Diabetes,12/7/2022,Haley Kim,"Kemp and Taylor, Jones",Aetna,11469.39059,391,Elective,12/29/2022,Paracetamol,Abnormal
+a.csv mIcHelLe FLYnn,31,Male,O-,Cancer,7/26/2019,Kristin Schmitt,"and Fitzgerald Shaw, Edwards",Medicare,28456.69856,395,Elective,7/29/2019,Lipitor,Inconclusive
+a.csv AshleY WiLliamS,31,Female,B-,Cancer,10/4/2023,Michael Nguyen,"Brown Brown, and Sanders",Blue Cross,49419.86801,328,Elective,10/11/2023,Ibuprofen,Inconclusive
+a.csv BRIttney WagNER,31,Female,O+,Arthritis,12/21/2019,Michael Mason,"Baker, Davis Hill and",Blue Cross,15449.06397,384,Elective,12/31/2019,Lipitor,Abnormal
+a.csv moRgAn NGUYEn,31,Male,B+,Diabetes,1/25/2021,Martin Dominguez,Inc Harmon,Aetna,6267.540562,140,Urgent,1/27/2021,Ibuprofen,Normal
+a.csv sHaNe TaTe,31,Male,O+,Cancer,3/19/2024,Tiffany Ortega,Inc Rangel,Cigna,50563.79858,441,Urgent,4/7/2024,Penicillin,Inconclusive
+a.csv JEsSIca KElLer,31,Male,B+,Hypertension,3/27/2021,David Hall,Brown-Diaz,Aetna,44008.05021,392,Elective,4/23/2021,Lipitor,Abnormal
+a.csv anTHoNY PerKinS,31,Male,O-,Obesity,1/10/2024,Anthony Green,Garcia-Blake,Medicare,28483.87694,265,Urgent,2/2/2024,Lipitor,Abnormal
+a.csv tAmARA davENpOrT,31,Male,O-,Cancer,9/19/2023,Meghan Bailey,"Fuentes Knight, Sandoval and",Aetna,32926.23354,459,Emergency,10/16/2023,Lipitor,Inconclusive
+a.csv josEpH SAncHEz,31,Male,B-,Diabetes,2/12/2023,Michael Colon,"and Graham Morris, Gonzales",Cigna,15327.74216,397,Urgent,2/27/2023,Penicillin,Inconclusive
+a.csv JoShUA tURNER,31,Female,AB+,Asthma,8/18/2019,Kenneth Glass,"Johnson Aguilar Hamilton, and",Aetna,25894.00998,278,Elective,8/30/2019,Ibuprofen,Normal
+a.csv DOuGlAS tUrNeR,31,Female,B+,Hypertension,3/1/2020,Jacob Cabrera,"Medina, and Allen Wilkins",Cigna,15092.0751,360,Elective,3/6/2020,Lipitor,Abnormal
+a.csv wilLiAm baSs,31,Male,B+,Diabetes,8/24/2021,David Lee,Sons Gonzalez and,UnitedHealthcare,21915.77878,234,Urgent,8/25/2021,Aspirin,Abnormal
+a.csv MrS. MOnICA Craig,31,Female,O-,Obesity,9/17/2019,Sherri Hill,"Taylor Mcintosh and Ross,",Medicare,14265.93681,303,Emergency,10/17/2019,Aspirin,Abnormal
+a.csv sTAcy jOnes,31,Male,AB+,Arthritis,11/28/2023,Sydney Robbins,Kelly-Tapia,UnitedHealthcare,30988.29632,135,Emergency,12/7/2023,Ibuprofen,Abnormal
+a.csv aMANDa wIlson,31,Male,B-,Hypertension,7/23/2021,Susan Clark,Howe-Mitchell,UnitedHealthcare,28062.07813,222,Elective,8/13/2021,Ibuprofen,Abnormal
+a.csv Kiara CLARk,31,Female,A-,Cancer,2/3/2021,Martin Arnold,"Frey and Leon Espinoza,",Cigna,9829.914582,182,Urgent,2/28/2021,Aspirin,Inconclusive
+a.csv lARry SinGleTOn,31,Female,A-,Diabetes,4/5/2022,Ryan Hall,"and Grant Hamilton Edwards,",Medicare,2924.472824,396,Urgent,4/12/2022,Ibuprofen,Normal
+a.csv BiANCA jOhNSoN,31,Male,B+,Hypertension,8/27/2021,Brian Warren,"Thomas and Hogan Robertson,",Cigna,2450.625131,273,Urgent,9/1/2021,Lipitor,Inconclusive
+a.csv kaRen clarK,31,Male,B-,Hypertension,11/29/2021,Joseph Howell,"and Greer, Dalton Williams",UnitedHealthcare,1499.047071,472,Urgent,12/27/2021,Ibuprofen,Inconclusive
+a.csv MicHaEl BRuce,31,Male,A+,Cancer,6/4/2021,Willie Bonilla,"Zamora, Glass Brooks and",Blue Cross,18515.73793,243,Emergency,6/24/2021,Ibuprofen,Abnormal
+a.csv tHOmaS martIN,31,Female,AB+,Arthritis,10/16/2019,Teresa Olson,Group Jacobs,Cigna,44377.8605,444,Emergency,10/20/2019,Ibuprofen,Abnormal
+a.csv MARy rILEy,31,Female,B+,Hypertension,2/25/2023,Anna Buckley,"and Thompson Moore, Torres",UnitedHealthcare,41443.68251,421,Urgent,2/26/2023,Aspirin,Inconclusive
+a.csv Cody gaRdnEr,31,Male,AB+,Cancer,5/3/2021,Catherine Joseph,Smith-Miller,Medicare,34830.84359,220,Elective,5/17/2021,Penicillin,Abnormal
+a.csv JoAn MILler,31,Male,A+,Hypertension,4/4/2020,Cynthia Wright,Inc Garcia,Blue Cross,40818.29696,158,Elective,4/5/2020,Ibuprofen,Abnormal
+a.csv aarOn tReviNo,31,Male,O-,Arthritis,9/29/2019,Rita Rivera,Hill Group,UnitedHealthcare,6624.362022,354,Emergency,10/24/2019,Lipitor,Inconclusive
+a.csv mIcHAeL PhaM,31,Female,AB+,Diabetes,11/10/2021,Lauren Bell,Keith-Romero,Cigna,2134.994637,149,Emergency,11/13/2021,Aspirin,Abnormal
+a.csv rOBErt MorrIs,31,Female,B+,Cancer,10/29/2021,Allison Morales,Tucker-Lewis,Blue Cross,50489.19554,290,Emergency,11/22/2021,Ibuprofen,Abnormal
+a.csv ERIca joneS,31,Female,AB+,Obesity,2/20/2023,Sarah Hernandez,"Santana Brock Morris, and",Cigna,47484.26561,284,Emergency,3/5/2023,Ibuprofen,Inconclusive
+a.csv DAvId muNoZ,31,Male,AB+,Diabetes,12/20/2022,Maurice Davis,Wall-Weaver,Medicare,25773.32824,406,Elective,1/9/2023,Penicillin,Inconclusive
+a.csv sHERrY JaMEs,31,Female,B+,Asthma,9/20/2021,Sean Chambers,Gilbert-Morales,Blue Cross,30108.9412,158,Urgent,10/11/2021,Lipitor,Normal
+a.csv MITchell OrtEga,31,Male,O-,Hypertension,12/12/2023,Mr. John Gonzales,"Lee Rodriguez Hobbs, and",Aetna,34215.37295,450,Elective,12/16/2023,Lipitor,Abnormal
+a.csv RObIn vElASQuEz,31,Male,A+,Arthritis,12/12/2023,Katrina Fleming,"Smith, and Davis Cain",Blue Cross,49727.66859,259,Urgent,12/13/2023,Lipitor,Inconclusive
+a.csv Sean BeNjAmin,31,Female,O-,Asthma,7/15/2019,Shannon Clarke,Andersen-Jones,Medicare,9613.693265,184,Emergency,8/7/2019,Lipitor,Abnormal
+a.csv jOHn StepHenS,31,Female,O-,Asthma,5/9/2023,Susan Wang,"Potts Harris and Ortiz,",Medicare,32161.66262,293,Elective,6/4/2023,Ibuprofen,Abnormal
+a.csv KimbeRLy larSen,31,Male,AB+,Diabetes,1/17/2021,Danny Wells,"and Hunt, Andrews Watson",Blue Cross,1496.244971,433,Emergency,1/24/2021,Ibuprofen,Normal
+a.csv maRcIa cArdenAS,31,Female,A+,Hypertension,5/30/2020,Anthony Pollard,Reynolds Group,UnitedHealthcare,28551.8296,147,Elective,6/14/2020,Lipitor,Inconclusive
+a.csv pAuL jOhnsOn,31,Male,A-,Obesity,10/27/2023,Thomas Russell,"and Adams Russo, Sexton",UnitedHealthcare,17631.81145,323,Emergency,11/7/2023,Ibuprofen,Normal
+a.csv TiMotHy MOoRe,31,Female,B-,Arthritis,3/8/2022,Arthur Bailey,"Perry Larson and Berger,",UnitedHealthcare,21058.15361,144,Urgent,4/1/2022,Ibuprofen,Normal
+a.csv mArk rYaN,31,Male,A+,Arthritis,10/4/2019,Gregory Harvey,"Griffin Espinoza, Berg and",Aetna,29129.22106,164,Urgent,10/14/2019,Aspirin,Inconclusive
+a.csv mAtthEW HIggInS,31,Male,A+,Arthritis,12/3/2023,Kari Foster,"Martin Olson, and Johnson",Medicare,33310.6073,288,Elective,12/24/2023,Lipitor,Abnormal
+a.csv chRiStina DOuGlas,31,Female,AB-,Asthma,7/14/2019,Michelle Torres,"and Jones Phillips Garner,",Cigna,43655.03005,486,Emergency,8/4/2019,Lipitor,Abnormal
+a.csv THOMas rOwe,31,Female,AB+,Diabetes,7/11/2019,Adrienne Stevens,Cruz-Smith,UnitedHealthcare,32503.30179,182,Elective,8/6/2019,Ibuprofen,Normal
+a.csv ErIN PateL,31,Male,B+,Asthma,4/17/2023,Kristin Gilbert,Moore-Fields,UnitedHealthcare,12506.45257,440,Urgent,5/11/2023,Aspirin,Inconclusive
+a.csv jAneT HarRIS,31,Female,A-,Asthma,11/23/2021,Sarah Hahn,Cox-Smith,Blue Cross,23602.76561,333,Urgent,12/6/2021,Aspirin,Normal
+a.csv lauRA dUkE,31,Male,O-,Hypertension,6/11/2019,Dawn Harper,"Edwards Conway and Carey,",Cigna,33930.33995,301,Urgent,7/1/2019,Penicillin,Abnormal
+a.csv LiNDa CoLe,31,Female,AB+,Diabetes,6/16/2023,Diane Sutton,Hansen-Booker,Cigna,22986.29057,230,Elective,6/28/2023,Penicillin,Inconclusive
+a.csv STeVEN jACkSon,31,Male,B+,Asthma,3/12/2023,Andrew Hill,King Group,Aetna,37912.24404,264,Elective,3/23/2023,Paracetamol,Inconclusive
+a.csv DeaNna Wood,31,Female,A+,Obesity,7/28/2020,Robert Parsons,Cunningham-Li,UnitedHealthcare,38479.56004,250,Elective,8/1/2020,Penicillin,Inconclusive
+a.csv DAVID fROst,31,Female,A+,Hypertension,2/19/2022,Greg Williams,Beck-Calhoun,Medicare,29435.99132,416,Urgent,2/25/2022,Ibuprofen,Normal
+a.csv lAura rOSs,31,Female,A-,Diabetes,11/8/2019,Jeffrey Richardson,Mitchell Ltd,Cigna,24473.68256,391,Emergency,11/20/2019,Aspirin,Inconclusive
+a.csv TaylOR sMITh,31,Male,O-,Asthma,6/19/2022,Tara Carter,Warren Inc,Cigna,7413.581533,497,Elective,7/6/2022,Penicillin,Inconclusive
+a.csv roBerT PHAM,31,Female,B-,Arthritis,12/6/2023,Pamela Morton,"Vance Powell Myers, and",Cigna,21803.09709,481,Urgent,12/28/2023,Penicillin,Normal
+a.csv TRAvIs evANS,31,Female,AB-,Diabetes,1/18/2021,Mr. Cole Cooley DDS,"Silva Grant Wagner, and",Aetna,32765.49642,377,Emergency,1/20/2021,Lipitor,Inconclusive
+a.csv cyNTHIa craIg,31,Male,O-,Arthritis,7/7/2021,Denise Jackson,Walton Ltd,Aetna,45149.92186,477,Urgent,7/25/2021,Paracetamol,Abnormal
+a.csv AManDA gArreTT,31,Male,AB-,Arthritis,4/7/2023,Jaime Martinez,Esparza-Bennett,Medicare,33670.60074,114,Emergency,5/4/2023,Lipitor,Inconclusive
+a.csv mr. codY SUlliVAn,31,Male,A-,Hypertension,11/20/2019,Michael Olson,"Silva Nguyen, and Hayes",Cigna,46633.92086,391,Elective,12/2/2019,Paracetamol,Normal
+a.csv dougLas unDerWoOd,31,Male,AB+,Asthma,1/6/2021,Terri Montes,"Smith Allen, Garcia and",Medicare,23785.04902,345,Urgent,1/30/2021,Paracetamol,Normal
+a.csv WIllie dAnieLs,31,Female,AB+,Hypertension,4/15/2021,Jackie Jordan,"Eaton and Jackson, Nunez",Aetna,24937.57781,342,Emergency,5/14/2021,Ibuprofen,Abnormal
+a.csv jAMEs REevEs,31,Male,B+,Obesity,9/23/2020,John Greene,"Glass, and Clark Martinez",Medicare,9289.246018,382,Elective,10/17/2020,Ibuprofen,Abnormal
+a.csv maRK wILLiams,31,Male,O+,Obesity,6/19/2023,Christopher Kemp,Rich-Jackson,Blue Cross,4028.484064,348,Urgent,6/23/2023,Paracetamol,Normal
+a.csv shErry MAloNE,31,Male,A-,Diabetes,11/28/2022,Mrs. Alexa Boyd,"Clarke and Roth, Donovan",Blue Cross,25781.85403,344,Emergency,12/17/2022,Penicillin,Inconclusive
+a.csv AMbeR sMitH,31,Female,A-,Obesity,10/30/2020,David Richards,Herrera-Shaw,Cigna,5728.488632,356,Urgent,11/12/2020,Penicillin,Abnormal
+a.csv JaMes NOrRIS,31,Male,AB+,Obesity,8/27/2021,Maria Miller,"Walker Garcia, and Williams",Medicare,19335.88586,115,Elective,9/5/2021,Lipitor,Normal
+a.csv nicole fItZgeRald,31,Female,A+,Arthritis,3/3/2022,Crystal Brown,Gardner-Scott,Cigna,35688.10895,117,Urgent,3/20/2022,Penicillin,Normal
+a.csv harRY alVArEz,31,Female,AB+,Hypertension,3/13/2024,Jacqueline Williams,Perez and Sons,Blue Cross,33003.17924,390,Urgent,3/16/2024,Paracetamol,Inconclusive
+a.csv sarAH SMItH,31,Female,B-,Arthritis,3/5/2023,Kimberly Gomez,Nielsen PLC,UnitedHealthcare,35531.56422,147,Elective,3/10/2023,Penicillin,Inconclusive
+a.csv nORma HuFFMaN,31,Male,A-,Arthritis,7/31/2020,Mrs. Katherine Gregory,Inc Nelson,Aetna,23538.37264,290,Elective,8/5/2020,Paracetamol,Inconclusive
+a.csv OLIVIA RUIz,31,Male,AB-,Diabetes,12/14/2022,William Simmons,LLC Lee,Medicare,21646.64209,135,Emergency,1/6/2023,Aspirin,Abnormal
+a.csv rEneE bARKER,31,Female,AB-,Cancer,8/10/2020,Bradley Kelly,"and Hester Swanson, Glenn",UnitedHealthcare,36877.53083,295,Elective,8/29/2020,Ibuprofen,Abnormal
+a.csv AMy LOpeZ,31,Female,B-,Hypertension,1/18/2020,Maurice Brown,Ltd Torres,Aetna,21720.59211,401,Emergency,1/21/2020,Paracetamol,Normal
+a.csv ALaN bENNetT,31,Male,B+,Arthritis,11/25/2022,Nicholas Murray,and Padilla Sons,Blue Cross,4683.626758,169,Urgent,12/15/2022,Ibuprofen,Abnormal
+a.csv JillIAN jOHNsON,31,Female,B-,Obesity,9/17/2020,Joann Harris,Garcia-Thompson,UnitedHealthcare,5132.524553,307,Elective,10/8/2020,Lipitor,Normal
+a.csv melanie abBOtt,31,Female,B-,Arthritis,5/30/2021,Melissa Graham,Sons Morse and,Medicare,14871.60129,119,Elective,6/7/2021,Ibuprofen,Inconclusive
+a.csv wenDY foLey,31,Female,O+,Cancer,8/31/2021,Ashley Wagner,Williams LLC,UnitedHealthcare,25990.26198,261,Emergency,9/3/2021,Lipitor,Inconclusive
+a.csv daViD rIVERA,31,Male,B+,Cancer,3/21/2021,Lori Chen,"and Kaufman Christian Harris,",Cigna,23991.93075,412,Emergency,4/19/2021,Lipitor,Abnormal
+a.csv luis HOOpeR,31,Male,AB+,Diabetes,4/20/2020,Shane Graham,Mckinney-Cox,Medicare,2236.591462,477,Urgent,5/5/2020,Lipitor,Normal
+a.csv eRIC SmiTH,31,Male,B+,Diabetes,11/17/2021,Taylor Newman,"Davis Merritt and Payne,",Cigna,9908.350159,199,Emergency,12/14/2021,Ibuprofen,Inconclusive
+a.csv AsHLeY PrIcE,31,Male,O-,Hypertension,9/4/2021,Luis Hess,Obrien-Dalton,UnitedHealthcare,11847.08444,373,Emergency,9/15/2021,Aspirin,Inconclusive
+a.csv beTh gARCiA,31,Male,B-,Hypertension,2/19/2020,Jesse Webster,Davis-Thomas,Medicare,9730.681422,291,Emergency,2/22/2020,Aspirin,Inconclusive
+a.csv NoaH HuntER,31,Female,B-,Arthritis,7/20/2023,Katherine Hall,Wells-Schmidt,UnitedHealthcare,21462.11416,467,Urgent,8/19/2023,Ibuprofen,Abnormal
+a.csv ELlEN SmIth,31,Female,B-,Obesity,8/3/2020,Dakota Stanley,"Lee, Rodgers Nelson and",Medicare,36865.48556,298,Urgent,8/20/2020,Ibuprofen,Abnormal
+a.csv sHawn loPez,31,Male,O+,Hypertension,11/20/2023,Tristan Young,Bishop Group,Cigna,28916.18071,284,Elective,12/10/2023,Aspirin,Normal
+a.csv anGelA STEvenson,31,Female,B-,Obesity,1/16/2022,Jennifer Gonzalez,Cook-Patterson,Cigna,43824.15076,477,Elective,1/31/2022,Ibuprofen,Normal
+a.csv diAnE cLARK,31,Male,O-,Hypertension,6/25/2019,Hannah Brown,"Farrell and Welch, Joseph",Medicare,43328.91359,490,Emergency,7/19/2019,Lipitor,Inconclusive
+a.csv maRy SiNGH,31,Female,AB-,Cancer,9/18/2023,Joel Bernard,Donaldson Sons and,Medicare,22390.67314,337,Emergency,9/26/2023,Lipitor,Inconclusive
+a.csv charlES WRIGHt,31,Male,O+,Cancer,1/10/2023,Elizabeth George,Johnson PLC,Cigna,36250.96888,201,Elective,1/11/2023,Penicillin,Inconclusive
+a.csv JANET jAcksOn,31,Male,AB-,Diabetes,10/22/2022,Carrie Douglas,Jimenez-Smith,Medicare,22073.5712,420,Elective,11/17/2022,Aspirin,Inconclusive
+a.csv NIChoLE siMmOns,31,Male,AB-,Hypertension,5/1/2021,Michelle Bailey,Group Mayo,Medicare,22293.49111,298,Emergency,5/24/2021,Paracetamol,Abnormal
+a.csv shaWNA Osborne,31,Female,AB+,Diabetes,1/27/2023,Micheal Washington,Walker-Rocha,Aetna,37174.45716,188,Urgent,2/14/2023,Lipitor,Abnormal
+a.csv MaTThEw hOWarD,31,Female,AB+,Hypertension,11/5/2020,Tommy Larsen,"Wilkinson and Patterson Lynch,",Aetna,9932.265341,487,Elective,11/23/2020,Lipitor,Normal
+a.csv bOB SimON,31,Male,A+,Obesity,11/28/2021,Dominique Lee,Luna-Avila,UnitedHealthcare,20128.04513,201,Emergency,12/1/2021,Paracetamol,Abnormal
+a.csv jiLL mYERs,31,Female,O+,Asthma,2/28/2022,Jacob Cherry,Inc Lewis,Medicare,43956.7662,124,Urgent,3/11/2022,Paracetamol,Abnormal
+a.csv JaMIE ReYNOLdS,31,Female,O-,Obesity,9/28/2022,Jackie Adams,Rogers-Chapman,Medicare,38773.48673,331,Urgent,10/25/2022,Penicillin,Inconclusive
+a.csv LIsa lEwiS,31,Male,O-,Arthritis,8/11/2023,Jeremy Davis,LLC Thomas,Medicare,32249.54688,181,Elective,8/22/2023,Aspirin,Inconclusive
+a.csv AshlEY ROdriGuez,31,Female,A-,Obesity,12/6/2020,Tammy Quinn,Austin-Evans,UnitedHealthcare,39176.81372,228,Elective,12/30/2020,Aspirin,Inconclusive
+a.csv jEReMY Cox,31,Female,A-,Obesity,6/5/2022,Dawn Williams,"Hurley and Mccoy David,",Cigna,24008.66603,422,Urgent,7/4/2022,Lipitor,Abnormal
+a.csv RoNald PHeLpS,31,Male,B+,Asthma,9/4/2020,Elizabeth Franklin,Hall-Smith,Blue Cross,47198.80526,257,Elective,9/27/2020,Penicillin,Inconclusive
+a.csv JENNifer GriFfIN,31,Male,O-,Diabetes,11/11/2022,Nathan Stewart,LLC Taylor,Cigna,32936.35949,411,Urgent,11/21/2022,Lipitor,Inconclusive
+a.csv KelSeY HArRiS,31,Male,O-,Diabetes,12/31/2019,Aaron Burch,"Williamson Brown, and Smith",Aetna,15087.33113,245,Elective,1/30/2020,Aspirin,Normal
+a.csv deanNa fRey,31,Female,A+,Arthritis,2/25/2022,Ashley Herman,"Flowers, Kemp Anderson and",Blue Cross,29255.2434,251,Elective,3/16/2022,Ibuprofen,Inconclusive
+a.csv LEslIE mays,31,Female,AB-,Obesity,10/8/2020,Austin Davis,Ltd Suarez,Medicare,7175.312918,306,Emergency,10/18/2020,Lipitor,Normal
+a.csv BRIaN DavIs,31,Female,AB-,Arthritis,6/9/2022,Amanda Gonzalez,Sons and Diaz,Medicare,17120.08833,363,Elective,7/7/2022,Aspirin,Normal
+a.csv brian brUcE,31,Male,O-,Asthma,11/13/2021,Rebekah Robinson,Torres-Warren,Cigna,7269.950284,436,Emergency,11/24/2021,Ibuprofen,Abnormal
+a.csv LYDIa CARter,31,Male,O+,Obesity,12/21/2022,Alicia Gentry,"Harvey Diaz, Delacruz and",Medicare,21201.73076,429,Urgent,1/2/2023,Penicillin,Abnormal
+a.csv JODy lesTEr,31,Female,O+,Hypertension,5/5/2022,Raven Johnson,Ltd Garza,UnitedHealthcare,40856.49703,118,Emergency,5/25/2022,Penicillin,Normal
+a.csv elIZaBEtH kInG,31,Male,AB+,Asthma,6/20/2019,Melinda Vaughan,Lewis-Erickson,Cigna,10279.23871,143,Emergency,7/15/2019,Lipitor,Abnormal
+a.csv nicOlE chErRY,31,Male,AB-,Diabetes,11/26/2021,Jonathan Callahan,Thompson-Wilson,Aetna,47024.78186,287,Emergency,12/5/2021,Penicillin,Abnormal
+a.csv JAMes HOWaRd,31,Male,O+,Asthma,12/1/2020,Kevin Walton,"Randall and Vaughn, Austin",Medicare,42742.80481,116,Urgent,12/15/2020,Penicillin,Normal
+a.csv EMILY WaTErs,31,Female,A+,Obesity,10/14/2019,Claire Burns,"and Thomas Johnson, Stein",Medicare,44173.09173,299,Elective,10/16/2019,Ibuprofen,Inconclusive
+a.csv cRAiG MiLlER,31,Female,AB+,Diabetes,4/29/2023,Andrew Gonzalez,Mullins-Nichols,Medicare,47005.29482,181,Emergency,5/18/2023,Penicillin,Normal
+a.csv braNDon JoHnsToN,31,Female,B+,Obesity,2/21/2022,Robert Ayala,"Lambert, Cooper Smith and",Blue Cross,36621.26168,150,Elective,3/19/2022,Lipitor,Normal
+a.csv bRittNEY GARcIa,31,Female,B-,Cancer,8/23/2020,Kevin Sherman,Strickland-Williams,Cigna,30532.13532,143,Urgent,9/12/2020,Penicillin,Abnormal
+a.csv DOugLaS HAHn,31,Female,A-,Obesity,5/18/2020,Julie Hammond,"Charles, Marsh Page and",UnitedHealthcare,34100.61443,342,Urgent,5/23/2020,Ibuprofen,Normal
+a.csv JorDan CaSEY,31,Female,B+,Diabetes,4/10/2020,Laurie Johnson,Patel LLC,Aetna,47000.62532,494,Elective,5/10/2020,Aspirin,Abnormal
+a.csv anN HilL,31,Female,B-,Diabetes,11/17/2020,James White,Herrera PLC,UnitedHealthcare,3865.143562,435,Urgent,11/22/2020,Lipitor,Abnormal
+a.csv AMber HAWkiNs,31,Female,O+,Arthritis,11/6/2021,Jennifer George,"Gross and Cunningham, Scott",UnitedHealthcare,8438.948335,160,Urgent,11/20/2021,Penicillin,Abnormal
+a.csv RAChEl JOHNstON,31,Female,O+,Arthritis,5/1/2020,Pamela Garcia,Schmidt Ltd,Aetna,3238.275452,464,Emergency,5/17/2020,Penicillin,Abnormal
+a.csv VaLeRie PeREZ,31,Male,B+,Hypertension,11/21/2023,Laura Sawyer,Mclean Ltd,Aetna,13030.14625,243,Urgent,11/23/2023,Paracetamol,Normal
+a.csv BRiAN hoOVER,31,Male,O-,Arthritis,4/8/2021,Stacy Valencia,and Sons Maldonado,Medicare,26236.11854,280,Elective,5/5/2021,Ibuprofen,Normal
+a.csv garY haRRIson,31,Female,A-,Diabetes,7/12/2020,Anthony Russell,PLC Adams,Medicare,7766.759603,446,Urgent,8/11/2020,Ibuprofen,Normal
+a.csv DR. sUSan lEwis dDS,31,Male,O-,Hypertension,4/9/2024,Paul Hunt,Hernandez-Bowman,Aetna,42211.69309,187,Emergency,5/3/2024,Penicillin,Abnormal
+a.csv RaYMOnd hOLMes,31,Male,A-,Hypertension,8/13/2019,Nicholas Perez,Thomas-Hall,Medicare,32113.87573,455,Urgent,9/9/2019,Paracetamol,Inconclusive
+a.csv BRItTaNy waShiNGTon,31,Male,AB-,Asthma,8/10/2020,Jacqueline Parker,"Newman Hansen and Christian,",Aetna,5070.373214,177,Urgent,8/27/2020,Lipitor,Abnormal
+a.csv heatHER friedMan,31,Male,B-,Asthma,7/26/2020,Ryan Macdonald,"Stanley Perkins, and Stanley",Medicare,25512.66194,335,Urgent,8/10/2020,Penicillin,Normal
+a.csv brITtAnY MItcHELl,31,Male,AB-,Asthma,3/30/2021,Bonnie Fields,Johnson PLC,Blue Cross,29193.51848,223,Emergency,4/15/2021,Paracetamol,Inconclusive
+a.csv MR. raYMOND ButLeR,31,Male,O+,Cancer,11/7/2020,Jessica May,Bryant-Gill,Blue Cross,22522.85729,374,Elective,11/27/2020,Lipitor,Abnormal
+a.csv SONyA carter,31,Male,O+,Arthritis,9/9/2020,Matthew Jackson,Blanchard and Sons,Cigna,44623.91209,180,Urgent,9/23/2020,Aspirin,Inconclusive
+a.csv sHIRlEY anDErsoN,31,Female,B-,Obesity,1/18/2020,Mr. Tanner Harrison,Hill-Caldwell,Medicare,17954.99961,193,Emergency,2/4/2020,Penicillin,Abnormal
+a.csv dr. clinton HOWARD,31,Male,A+,Diabetes,11/26/2021,Dawn Long,"Reid, and Miller Patel",UnitedHealthcare,30733.57085,127,Urgent,12/5/2021,Lipitor,Inconclusive
+a.csv DOnAlD LOpez,31,Female,O+,Arthritis,11/15/2020,Steven Mcdonald,Gonzalez-Johnson,Aetna,15034.89684,380,Elective,12/15/2020,Lipitor,Abnormal
+a.csv peGgy BRoWn,31,Female,AB-,Cancer,10/5/2019,Jamie Lee,"Kennedy, Graves and Scott",Medicare,19883.12814,188,Elective,10/18/2019,Paracetamol,Abnormal
+a.csv GarY mOrEnO,31,Male,A-,Obesity,1/30/2023,Mr. Jesse Howard,Anderson Sons and,Blue Cross,18723.05555,175,Elective,2/21/2023,Penicillin,Abnormal
+a.csv MerCEdeS PERry,31,Female,O+,Cancer,5/24/2021,Mark Vasquez,Grant-Weber,Aetna,48505.11323,466,Elective,6/7/2021,Ibuprofen,Abnormal
+a.csv LUCAS SuLLIvan,31,Female,A-,Obesity,4/5/2022,Brenda Burke,Sons and Harris,UnitedHealthcare,-211.7238454,496,Emergency,4/11/2022,Aspirin,Abnormal
+a.csv daVid WRiGht,31,Male,AB-,Cancer,7/13/2023,Eric Walsh,Jones Group,UnitedHealthcare,40445.72156,215,Emergency,8/12/2023,Paracetamol,Abnormal
+a.csv WeSleY nelSoN,31,Female,B-,Asthma,11/27/2020,Richard Craig,Ltd Wright,Blue Cross,31280.52221,318,Emergency,12/7/2020,Ibuprofen,Normal
+a.csv mitCHEll greEn,31,Female,B-,Asthma,1/2/2020,John Waller,Mcneil-Rivera,UnitedHealthcare,37415.75123,213,Urgent,1/24/2020,Aspirin,Inconclusive
+a.csv juaN MCdONAlD,31,Male,AB+,Cancer,2/21/2023,Lauren Perez,Inc Carrillo,Cigna,24958.87382,367,Urgent,3/4/2023,Aspirin,Normal
+a.csv DYlAN valdez,31,Female,A-,Obesity,1/3/2020,Sierra Pugh,Peck Ltd,Medicare,3255.570727,471,Elective,1/13/2020,Paracetamol,Abnormal
+a.csv jOSePH HamIltOn,31,Male,AB-,Hypertension,7/22/2020,Richard Bradshaw,Kim-Valencia,UnitedHealthcare,14077.34361,251,Urgent,7/30/2020,Lipitor,Abnormal
+a.csv JAcoB AvilA,31,Male,B-,Arthritis,10/31/2020,Arthur Ferguson,Rose-Thornton,Blue Cross,21549.46128,386,Elective,11/11/2020,Lipitor,Normal
+a.csv CHEryL smitH,31,Female,A+,Cancer,10/14/2023,Maureen Kim,Chavez-Clark,Cigna,5753.289844,322,Emergency,11/2/2023,Ibuprofen,Normal
+a.csv DAniEl sMith,31,Male,AB-,Asthma,6/1/2023,Wendy Morales,Riley LLC,Medicare,37839.59928,104,Emergency,6/13/2023,Ibuprofen,Normal
+a.csv laUren AGUIrre,31,Female,AB+,Asthma,1/9/2020,Ronnie Miranda,Santana Ltd,Cigna,13875.43507,477,Urgent,1/28/2020,Paracetamol,Inconclusive
+a.csv eRIN Lee,31,Female,A+,Diabetes,3/17/2024,Dr. Peter Collins DVM,"Davidson, Richards and Grant",Aetna,42415.94793,239,Emergency,4/12/2024,Ibuprofen,Normal
+a.csv jASMinE ROjAs,31,Female,A+,Obesity,6/18/2019,Carl Torres,"Martinez, Thomas Avery and",Medicare,38005.37285,240,Emergency,7/14/2019,Lipitor,Abnormal
+a.csv tRacy BaRNES,31,Male,A+,Diabetes,6/29/2022,Bradley Crawford,"Larsen, Charles and Jones",Medicare,26135.22912,324,Elective,7/4/2022,Paracetamol,Inconclusive
+a.csv tAmMy MAthis,31,Male,A-,Diabetes,9/9/2021,Nancy Schmidt,"Smith Lowe, and Stewart",Cigna,47022.12424,156,Elective,10/6/2021,Penicillin,Abnormal
+a.csv kEnnETH ByRd,31,Female,AB+,Asthma,5/20/2023,Jane Brown,"and Gibson Jones Gomez,",Aetna,7635.061148,431,Emergency,5/30/2023,Lipitor,Normal
+a.csv eMIly charLEs,31,Male,AB-,Arthritis,8/31/2020,Julia Scott,"Lewis, Wilson and Mclaughlin",Cigna,41493.76171,269,Elective,9/5/2020,Aspirin,Normal
+a.csv STEphAnIE DAvIdSON,31,Male,A+,Asthma,10/18/2021,Luke Cruz,"and Stewart Smith, Leach",Medicare,30198.56043,350,Elective,11/5/2021,Aspirin,Inconclusive
+a.csv David bEnNETT,31,Female,AB+,Obesity,1/7/2021,Brittney Richardson,"Rogers and Cooper Rangel,",Aetna,18441.64088,173,Elective,1/23/2021,Aspirin,Abnormal
+a.csv marIA SMITH,31,Male,A+,Arthritis,4/9/2023,Leonard Edwards,LLC Silva,Blue Cross,31733.50704,394,Urgent,4/28/2023,Ibuprofen,Normal
+a.csv Mary brYanT,31,Male,O+,Hypertension,10/13/2019,Mrs. Janet Holland,Osborne PLC,Aetna,24279.47592,470,Emergency,11/7/2019,Ibuprofen,Normal
+a.csv shelleY bAker,31,Male,AB+,Asthma,8/3/2022,Rebecca Cook,Hall-Casey,UnitedHealthcare,13984.63647,323,Elective,8/30/2022,Paracetamol,Inconclusive
+a.csv MR. LucAS mARtin,31,Female,A-,Obesity,10/16/2021,Amber Robertson,Watson-Scott,Blue Cross,8769.70349,428,Emergency,11/5/2021,Ibuprofen,Normal
+a.csv rYAn ToRREs,31,Female,A-,Diabetes,10/21/2020,Todd Stevens,Sanchez-Monroe,Aetna,22873.18271,202,Elective,11/5/2020,Penicillin,Inconclusive
+a.csv SHirleY douGHerTy DvM,31,Male,B+,Obesity,12/2/2020,Kevin Nicholson,Ltd Kelley,Aetna,6507.930307,375,Elective,12/12/2020,Lipitor,Normal
+a.csv anGela GiBbS,31,Female,A+,Arthritis,9/7/2021,Melissa Eaton,Kelly-Ponce,UnitedHealthcare,49222.07725,461,Urgent,9/30/2021,Lipitor,Inconclusive
+a.csv DaviD ContReRAS,31,Male,B+,Diabetes,6/3/2023,Timothy Foster,"and Hernandez Cook Wilson,",UnitedHealthcare,38158.85023,419,Urgent,6/27/2023,Lipitor,Abnormal
+a.csv angelA maThIS,31,Female,A-,Diabetes,1/18/2020,Jacqueline Perez,Sharp Inc,Blue Cross,23981.98415,371,Emergency,2/1/2020,Lipitor,Inconclusive
+a.csv jAsmiN FIeLDS,31,Female,A+,Diabetes,11/14/2019,Evelyn Henry,Jimenez-Johnson,Blue Cross,20036.1851,231,Emergency,12/14/2019,Penicillin,Normal
+a.csv CALViN johNSoN,31,Female,A+,Diabetes,3/4/2023,Joseph Faulkner,LLC Green,Blue Cross,32036.53148,248,Emergency,3/11/2023,Aspirin,Normal
+a.csv VANEsSA WaTkIns,31,Male,B+,Cancer,7/20/2023,Tracy Noble,Inc Pierce,Blue Cross,31686.99375,320,Urgent,8/7/2023,Ibuprofen,Abnormal
+a.csv fRANcES CONTReRAS,31,Female,B+,Cancer,3/14/2023,Joseph Jones,Group Mason,Blue Cross,33503.0705,289,Elective,3/28/2023,Lipitor,Normal
+a.csv SHarI mORrison,31,Female,A+,Cancer,8/22/2021,Shannon Harris,Gutierrez-Roberts,Aetna,28194.15941,462,Elective,8/27/2021,Penicillin,Inconclusive
+a.csv AprIl wells,31,Female,B+,Cancer,6/21/2019,Valerie Randolph,Bradley-Quinn,Aetna,2831.158283,452,Elective,7/6/2019,Penicillin,Normal
+a.csv Hannah LarSOn DdS,31,Male,B+,Diabetes,11/25/2022,Samuel Ross,Vincent-Schroeder,Cigna,14151.80892,269,Urgent,12/14/2022,Lipitor,Inconclusive
+a.csv BaiLeY JAcKsON,31,Female,O-,Obesity,6/13/2022,Christie Hurst,"Frye Gray, Rogers and",Aetna,45495.75151,388,Urgent,6/28/2022,Ibuprofen,Normal
+a.csv KathrYn Li,31,Male,B-,Obesity,12/25/2020,Harry Greene,Garcia-Hughes,Blue Cross,41969.5965,331,Emergency,1/24/2021,Aspirin,Abnormal
+a.csv dR. JamIe mOore ddS,31,Male,A+,Obesity,5/30/2020,Ashley Estrada,Group Brown,Blue Cross,15965.71318,214,Elective,6/7/2020,Paracetamol,Inconclusive
+a.csv JAMIe dennis,31,Male,A+,Hypertension,2/28/2024,Dr. Cheryl Roy,Ross-Gonzalez,Blue Cross,49295.43414,206,Elective,3/5/2024,Lipitor,Abnormal
+a.csv ChRisTopher Evans,31,Female,AB+,Cancer,9/3/2020,Ethan Hampton,Group Flores,Cigna,19229.79918,377,Emergency,9/24/2020,Paracetamol,Abnormal
+a.csv DAVID roSs,31,Female,B-,Obesity,10/1/2023,Nicholas Hoover,Leonard-Thompson,Medicare,46682.8718,361,Emergency,10/15/2023,Lipitor,Inconclusive
+a.csv sheIla joHNsON,31,Female,A-,Obesity,2/11/2020,Connie Padilla,Dawson-Bryant,Medicare,11514.19998,205,Emergency,3/11/2020,Aspirin,Normal
+a.csv kArEN RaY,31,Female,A-,Hypertension,8/24/2022,Daniel Wells,Perez-Hernandez,Blue Cross,42396.47525,311,Urgent,9/3/2022,Lipitor,Inconclusive
+a.csv sherYL leE,31,Female,B+,Cancer,8/21/2020,Devin Haynes,Gonzalez-Moyer,Cigna,9403.023829,300,Emergency,9/19/2020,Aspirin,Inconclusive
+a.csv DAriUs reYes,31,Female,B+,Arthritis,10/12/2019,Charles James,Bailey-Miller,Blue Cross,46169.67977,342,Urgent,10/26/2019,Aspirin,Inconclusive
+a.csv cAsey IngRAM,31,Male,B-,Asthma,8/5/2022,Christina Mckenzie,"Mack, Walton and Rogers",Blue Cross,10349.12451,365,Elective,8/20/2022,Aspirin,Abnormal
+a.csv Erik BAKEr,31,Female,O-,Asthma,9/30/2019,Mr. Troy Stewart MD,Ellis-Mitchell,Cigna,29545.35961,132,Elective,10/27/2019,Aspirin,Normal
+a.csv loRI viLlA,31,Male,O+,Diabetes,3/31/2020,Jean Austin,"Rosario Stewart Hurst, and",Aetna,49830.62711,488,Emergency,4/11/2020,Ibuprofen,Abnormal
+a.csv mIChAEl ReyEs,31,Male,O+,Arthritis,11/7/2023,Ian White,"Smith and Mckenzie Hernandez,",Medicare,45460.97031,418,Elective,12/6/2023,Aspirin,Normal
+a.csv seAN GomeZ,31,Female,O+,Hypertension,6/8/2022,Joanna Richardson,Tucker PLC,Cigna,50394.58737,102,Emergency,6/26/2022,Penicillin,Abnormal
+a.csv mattheW fIsher,31,Female,A-,Asthma,8/4/2020,Randall Barber,Peterson-Hoffman,Cigna,36587.63779,156,Urgent,8/6/2020,Lipitor,Inconclusive
+a.csv rEBECca nuneZ,31,Female,B+,Diabetes,9/24/2023,Kevin King,Cervantes-Goodman,Aetna,23251.7512,500,Urgent,10/2/2023,Ibuprofen,Inconclusive
+a.csv DAvId vALdez,31,Male,AB+,Obesity,8/8/2023,Jennifer Cherry,PLC Green,UnitedHealthcare,32325.57936,207,Emergency,8/23/2023,Lipitor,Inconclusive
+a.csv jamES fOx,31,Female,O+,Diabetes,10/12/2022,Erica Davis,Pena-Beard,UnitedHealthcare,37078.49519,192,Elective,10/22/2022,Aspirin,Inconclusive
+a.csv stephanIe sanDERS,31,Male,O+,Asthma,5/23/2022,Timothy Ayala,Inc Brown,Blue Cross,47435.78703,478,Urgent,6/9/2022,Lipitor,Inconclusive
+a.csv SPenCER ADAms,31,Male,AB-,Diabetes,5/24/2023,David Flowers,Thomas LLC,Medicare,49775.94846,323,Elective,6/14/2023,Lipitor,Normal
+a.csv BrAdLey HuDson,31,Female,B+,Asthma,3/30/2024,Jennifer Henderson,"Blake Humphrey and Matthews,",Blue Cross,23155.51227,132,Emergency,4/17/2024,Ibuprofen,Normal
+a.csv SaRaH FRenCH,31,Male,B-,Hypertension,4/15/2023,Richard Nixon,Chung-Floyd,Aetna,23472.25202,468,Elective,5/6/2023,Penicillin,Abnormal
+a.csv TinA rEYnolds,31,Female,O-,Asthma,12/8/2020,Patrick Gutierrez,Hernandez-Gaines,Blue Cross,36162.06115,388,Urgent,12/28/2020,Aspirin,Inconclusive
+a.csv NAtHaN wilLIams,31,Female,A-,Hypertension,1/26/2024,Joseph Young,"Davis and Gutierrez Freeman,",Medicare,30554.93079,125,Urgent,2/20/2024,Paracetamol,Inconclusive
+a.csv BEnJAMiN ShoRT,31,Female,O-,Asthma,10/25/2023,Nathaniel Thomas,Walter Ltd,Medicare,22040.69999,218,Emergency,11/10/2023,Ibuprofen,Normal
+a.csv PaTRick claY,31,Male,A-,Asthma,10/5/2021,Sarah Bates,Wiley-Patterson,Medicare,51066.98404,158,Elective,10/17/2021,Lipitor,Inconclusive
+a.csv pHIlLIp SCHNEidEr,31,Male,B-,Hypertension,10/10/2020,Autumn Ortiz,Inc Cowan,Blue Cross,17022.994,325,Urgent,10/18/2020,Aspirin,Normal
+a.csv AUTUMN RAMIREZ,31,Male,AB-,Cancer,2/12/2024,Sara Martin,Lopez-Ward,UnitedHealthcare,11269.15224,457,Urgent,2/29/2024,Penicillin,Abnormal
+a.csv dr. brIAn hENSoN,31,Male,O-,Obesity,12/27/2020,Jeffrey Richardson,"David, Cunningham and Shaffer",Aetna,15076.56434,499,Emergency,12/29/2020,Ibuprofen,Normal
+a.csv randAlL gIlMore,31,Male,AB-,Arthritis,1/12/2023,Sara Hughes,Hernandez-Davis,Aetna,31258.58872,238,Emergency,2/10/2023,Ibuprofen,Inconclusive
+a.csv AManDA SpEarS,31,Female,A-,Hypertension,5/13/2023,Timothy Thompson,"and Brown Anderson, Moyer",Blue Cross,14343.34672,380,Emergency,6/1/2023,Paracetamol,Abnormal
+a.csv ANgeL MOrgAn,31,Female,O+,Asthma,8/19/2019,Nicole Wilson,"Beltran, Rivera and Marquez",Blue Cross,13572.76878,180,Emergency,9/12/2019,Penicillin,Inconclusive
+a.csv PaTriCIa anDeRson,31,Female,A-,Cancer,8/9/2022,Jason Russell,Ltd Cobb,Medicare,32867.62055,121,Emergency,8/18/2022,Penicillin,Normal
+a.csv jOe milLer,31,Male,AB-,Hypertension,8/7/2019,George Herrera,Meadows-Zuniga,Blue Cross,3133.05682,233,Elective,8/17/2019,Penicillin,Inconclusive
+a.csv ChRIstopheR gREeN,31,Male,O+,Cancer,10/14/2020,Edward Watson,"Miller Valdez, and Howard",Medicare,13965.87519,281,Elective,10/27/2020,Ibuprofen,Abnormal
+a.csv DaNA FaUlKneR,31,Female,AB+,Hypertension,1/18/2021,Jill Johnson,Harris-Stout,Blue Cross,25112.96881,103,Urgent,2/5/2021,Penicillin,Inconclusive
+a.csv jEFf khAn,31,Female,A-,Arthritis,3/3/2022,Steven Palmer MD,"and Dennis Ross Hopkins,",Blue Cross,8895.024081,443,Emergency,3/24/2022,Aspirin,Abnormal
+a.csv alExaNDER DAY,31,Male,O+,Asthma,12/16/2020,Leslie White,Morrison Sons and,Medicare,5450.143687,372,Elective,12/27/2020,Ibuprofen,Normal
+a.csv ROBErT BeckeR,31,Male,O+,Cancer,11/24/2023,Brianna Calderon,"and Shannon Stevens, Johnson",Medicare,22867.84227,292,Urgent,12/9/2023,Lipitor,Abnormal
+a.csv NANcy PoTTER,31,Male,A-,Obesity,1/14/2020,Joshua Goodman,Inc Wu,Aetna,32782.05562,382,Emergency,1/19/2020,Paracetamol,Abnormal
+a.csv pamElA HuBbard,31,Male,O-,Hypertension,10/22/2020,Colin Ward,Cox-Duncan,Blue Cross,25476.12808,205,Elective,10/27/2020,Penicillin,Normal
+a.csv aMBER JohnsoN,31,Female,AB-,Cancer,5/30/2023,Veronica Sullivan,PLC Young,UnitedHealthcare,39706.84514,348,Urgent,6/7/2023,Paracetamol,Abnormal
+a.csv kEviN RaMOs,31,Male,O-,Obesity,2/5/2020,Vincent Thomas,Andersen-Thompson,Medicare,39421.10868,426,Emergency,2/25/2020,Lipitor,Normal
+a.csv nicOle RoDRiGueZ,31,Male,AB+,Hypertension,2/6/2020,Teresa Holmes,Velez-Walsh,Blue Cross,2231.193418,259,Urgent,2/23/2020,Paracetamol,Abnormal
+a.csv SOnyA SIlva,31,Female,A+,Asthma,1/13/2024,Nicole Esparza,Donovan-Johnson,Blue Cross,17050.55605,334,Elective,1/27/2024,Ibuprofen,Normal
+a.csv paTrICK wRIGHt,31,Male,B+,Hypertension,8/25/2023,Cassie Edwards,PLC Wells,Medicare,39030.94056,310,Emergency,9/2/2023,Paracetamol,Inconclusive
+a.csv bethAny steVens,31,Female,B+,Diabetes,2/23/2021,Kelly Warren,"and Conner, Zimmerman Collins",Aetna,2334.658867,443,Urgent,2/26/2021,Ibuprofen,Normal
+a.csv leSLIE JaCksOn,31,Male,B-,Cancer,1/24/2020,Greg Alvarado,Stein LLC,Cigna,37986.02306,336,Emergency,2/15/2020,Aspirin,Abnormal
+a.csv ERIka caRdEnas,31,Female,AB-,Diabetes,11/14/2023,Michael Bass,Randall Ltd,UnitedHealthcare,20453.34592,190,Elective,11/20/2023,Paracetamol,Inconclusive
+a.csv ian bREwer,31,Female,O-,Cancer,9/30/2021,Michael Burke,Rodriguez-Rush,Blue Cross,21853.79802,220,Emergency,10/18/2021,Paracetamol,Normal
+a.csv lAUREn WIllIaMs,31,Male,B+,Hypertension,5/31/2022,Eric Ross,"and Jones, Brown Fisher",Blue Cross,30765.72772,254,Urgent,6/17/2022,Aspirin,Abnormal
+a.csv gLEnn riCHaRds,31,Female,AB+,Asthma,2/4/2020,Brandon Holmes,Myers-Reed,UnitedHealthcare,28232.45561,208,Elective,2/14/2020,Lipitor,Abnormal
+a.csv AndRea caLdWEll,31,Female,O-,Arthritis,5/17/2019,Tonya Thomas,Gonzalez Ltd,UnitedHealthcare,8969.137175,342,Elective,6/4/2019,Aspirin,Inconclusive
+a.csv SAmuEl ObRien,31,Male,A+,Diabetes,12/4/2023,Keith Mason,"and Bailey Shea, Krause",Medicare,24514.60264,304,Urgent,12/25/2023,Ibuprofen,Abnormal
+a.csv robert MCCAlL,31,Male,A+,Asthma,11/16/2022,Tamara Miller,Nelson-Schmidt,Blue Cross,49344.25931,415,Elective,12/10/2022,Penicillin,Normal
+a.csv JenNY SMith,31,Male,B-,Asthma,8/24/2022,Justin Prince,"Williams, Jones and Mccall",Aetna,8413.518047,322,Elective,9/12/2022,Penicillin,Normal
+a.csv eMMa HamPTON,31,Female,O-,Obesity,12/14/2021,Thomas Valenzuela,Sharp-Flores,Medicare,26014.15435,469,Elective,12/23/2021,Penicillin,Normal
+a.csv DEvON mckAY,31,Male,AB-,Obesity,7/7/2022,Susan Pratt,LLC Thompson,UnitedHealthcare,21122.63555,161,Emergency,7/25/2022,Penicillin,Normal
+a.csv CesaR mYeRs,31,Female,O+,Diabetes,1/28/2022,Sarah Lawrence,Smith-Ward,Aetna,20393.6763,382,Emergency,2/10/2022,Paracetamol,Inconclusive
+a.csv rayMOnd CHapMAN,31,Female,B-,Obesity,7/19/2020,Victor Reed,Inc Evans,Medicare,19158.47891,460,Urgent,8/16/2020,Ibuprofen,Inconclusive
+a.csv GinA raNDALl Dvm,31,Male,A-,Hypertension,4/2/2024,Eugene Valdez,Ray-Gill,Medicare,9025.632113,162,Elective,4/24/2024,Paracetamol,Normal
+a.csv EdWin MillEr,31,Male,AB+,Asthma,6/29/2022,Robert Thompson,"Gordon, Ball and Jackson",Cigna,44094.05569,327,Emergency,7/3/2022,Paracetamol,Normal
+a.csv daNIeLlE cAnNOn,31,Female,AB+,Hypertension,5/20/2019,Christina Humphrey,Sons and Ward,Medicare,10593.41595,447,Elective,5/29/2019,Ibuprofen,Normal
+a.csv JOel flores,31,Female,O+,Obesity,11/16/2019,Joseph Taylor,Wilson Inc,Medicare,21686.42038,386,Urgent,11/27/2019,Aspirin,Inconclusive
+a.csv joNaThAN JoHnSon,31,Female,B-,Hypertension,3/28/2023,Grace Joyce,Richardson-Nichols,Cigna,1266.183274,451,Urgent,4/24/2023,Aspirin,Abnormal
+a.csv MitChell wallACE,31,Female,O-,Obesity,11/12/2019,Adrian Richards,Jones-Gray,Cigna,44709.56817,439,Urgent,11/19/2019,Ibuprofen,Abnormal
+a.csv ViCtorIA moRRIS,31,Female,AB-,Diabetes,8/16/2019,Emily Boone,Sons and Wong,Blue Cross,11418.02539,228,Emergency,9/13/2019,Ibuprofen,Inconclusive
+a.csv robin NeWMan,31,Male,B-,Cancer,10/17/2022,Theresa Brown,Watkins LLC,Cigna,46885.42503,473,Urgent,10/28/2022,Paracetamol,Inconclusive
+a.csv dUStiN todD,31,Male,A-,Arthritis,3/22/2024,Laura Jones,PLC Waters,Aetna,12026.05115,343,Urgent,4/11/2024,Aspirin,Normal
+a.csv LoRI LucAs,31,Male,AB+,Asthma,12/4/2023,Randy Ortiz,Diaz-Nichols,UnitedHealthcare,12402.40767,267,Emergency,12/7/2023,Aspirin,Normal
+a.csv DOnnA VaZQuEz,31,Female,AB-,Arthritis,7/20/2019,Clayton Stevens,"Wiggins and Shields, Lowery",Cigna,30931.35952,416,Urgent,8/5/2019,Aspirin,Inconclusive
+a.csv JamiE lIu,31,Female,O+,Hypertension,6/27/2023,Daniel Cruz,"Simmons Baker, Carter and",UnitedHealthcare,41931.67615,402,Emergency,7/14/2023,Penicillin,Inconclusive
+a.csv andRea GaRRett,31,Female,O+,Hypertension,7/11/2023,Tara Leonard,Walter-Clayton,Blue Cross,37199.10952,209,Urgent,8/10/2023,Paracetamol,Inconclusive
+a.csv hoLLY BELl,31,Female,B-,Obesity,8/11/2019,Sharon King,"Webb, Rodriguez and Williams",Medicare,5417.403682,260,Urgent,8/26/2019,Aspirin,Normal
+a.csv tErESA RobeRtS,31,Female,A+,Hypertension,8/11/2020,Steven Klein DVM,"Durham Roberts, and Hanson",Aetna,45095.64248,397,Urgent,8/23/2020,Paracetamol,Abnormal
+a.csv THeRESA JOnEs,31,Male,O+,Diabetes,4/17/2020,Heather Crosby,Cruz-Mclaughlin,Cigna,35171.3507,206,Urgent,4/18/2020,Ibuprofen,Normal
+a.csv raY bLAcKBurn,31,Female,A+,Arthritis,5/8/2020,James Perry,Fleming-Vance,Blue Cross,5446.096262,474,Emergency,5/28/2020,Lipitor,Abnormal
+a.csv jeREmIAh MendEZ,31,Male,A-,Arthritis,5/22/2020,Veronica Salas,Mitchell-Hawkins,Medicare,48824.19518,206,Elective,6/17/2020,Paracetamol,Inconclusive
+a.csv tIFfANY FisHEr,31,Male,AB-,Asthma,11/8/2023,Monica Smith,"Pierce Smith, and Wiggins",Medicare,13519.13489,354,Elective,12/4/2023,Ibuprofen,Abnormal
+a.csv tRAViS DuKE,31,Female,AB-,Hypertension,1/29/2022,John Arellano,"and Mullins Burns, Fry",Cigna,4803.27561,117,Elective,2/14/2022,Penicillin,Inconclusive
+a.csv LOrI eRICKson,31,Male,A+,Arthritis,10/15/2021,William Scott,Shaffer Group,Blue Cross,29153.75916,381,Elective,10/26/2021,Paracetamol,Normal
+a.csv cOLLIn WIlliaMS,31,Male,O+,Diabetes,8/31/2021,David Sutton,"and Rodriguez Long Jones,",Medicare,44413.26099,217,Elective,9/15/2021,Ibuprofen,Abnormal
+a.csv NiColE PriNCe,31,Female,O-,Cancer,12/24/2022,Barbara Landry,"Rose, and Pacheco Curry",UnitedHealthcare,6724.895964,225,Emergency,1/1/2023,Lipitor,Normal
+a.csv kyle FiElds,31,Male,O-,Asthma,5/3/2024,Andrew Ware,Hernandez PLC,UnitedHealthcare,23526.29894,363,Emergency,5/8/2024,Ibuprofen,Inconclusive
+a.csv riChaRD fItZPaTrick,31,Female,B-,Arthritis,8/8/2019,Heather Pacheco,PLC Marquez,UnitedHealthcare,47356.62111,445,Emergency,8/25/2019,Paracetamol,Abnormal
+a.csv elIZaBeth RogeRs,31,Male,AB-,Asthma,6/7/2022,Heather Taylor,"Gonzales Green, Delgado and",UnitedHealthcare,11270.81939,372,Elective,7/2/2022,Paracetamol,Normal
+a.csv MelINDA CAMpbelL,31,Male,AB-,Arthritis,3/25/2023,Todd Russell,Howard-Woodard,Medicare,35327.82431,274,Emergency,4/16/2023,Ibuprofen,Abnormal
+a.csv DONNa aLlen,31,Female,O+,Hypertension,12/5/2020,Andrew Ellis,Mcdonald Group,Blue Cross,32517.36511,478,Urgent,12/12/2020,Paracetamol,Normal
+a.csv HeATHER frENcH,31,Male,B-,Asthma,1/10/2023,Cody Ibarra,Price Ltd,Medicare,30342.17829,252,Emergency,1/26/2023,Aspirin,Inconclusive
+a.csv TroY rEed,31,Male,AB-,Arthritis,10/31/2023,Douglas Smith,Group Rodriguez,UnitedHealthcare,32927.24165,294,Emergency,11/15/2023,Penicillin,Inconclusive
+a.csv KArIna CARdENAs,31,Male,O+,Obesity,9/26/2019,Katherine Lewis,"and Cobb, Russell Jenkins",Aetna,2471.944146,221,Elective,10/24/2019,Penicillin,Abnormal
+a.csv mICHAel TorRes,31,Male,A-,Arthritis,9/2/2022,Alexis Walker,Rodriguez-Howell,Aetna,27688.56434,213,Emergency,9/10/2022,Aspirin,Inconclusive
+a.csv naThaN WHItE,31,Male,B-,Arthritis,7/23/2020,Jason Gentry,PLC Nelson,Cigna,49975.48618,461,Emergency,8/11/2020,Paracetamol,Normal
+a.csv JOnatHAn coLON,31,Male,AB+,Arthritis,2/7/2023,Jenna Crawford,Sons and Sims,Cigna,16286.49286,402,Emergency,2/15/2023,Paracetamol,Inconclusive
+a.csv rUTH WILlIAMs,31,Female,AB-,Cancer,10/18/2021,James Ward,Myers-Mathews,Medicare,40490.27841,124,Elective,11/3/2021,Ibuprofen,Normal
+a.csv KimBerLy ThOMAs,31,Female,O+,Hypertension,10/25/2021,Laurie Montoya,"West Anderson, and Torres",UnitedHealthcare,37956.30479,144,Elective,11/23/2021,Lipitor,Inconclusive
+a.csv kAthleEn BRown dDs,31,Male,A-,Diabetes,8/15/2022,Christina Casey,Jackson-Medina,UnitedHealthcare,35218.73844,435,Emergency,8/21/2022,Ibuprofen,Abnormal
+a.csv aLySsA jonES,31,Male,A+,Cancer,11/8/2023,Kevin Brown,"and Weaver Morse, Daniel",Blue Cross,32853.04075,124,Urgent,11/27/2023,Ibuprofen,Normal
+a.csv cARLA whEEleR,31,Female,AB+,Asthma,5/17/2019,Barry Jones,"Morris and Drake Wilson,",UnitedHealthcare,27884.10792,134,Elective,5/28/2019,Aspirin,Normal
+a.csv jennIfeR eStraDa,31,Male,AB-,Hypertension,1/16/2024,Matthew Mccoy,"Pope, Day Mason and",Cigna,24306.31573,236,Elective,2/9/2024,Ibuprofen,Normal
+a.csv TamaRa hArT,31,Female,O-,Arthritis,12/9/2022,Lisa Jones,LLC Mendoza,UnitedHealthcare,1801.034632,224,Urgent,12/21/2022,Ibuprofen,Inconclusive
+a.csv asHLeY tuRNER,31,Female,O-,Diabetes,11/29/2022,Patricia Gonzales,"Baker, Arellano Diaz and",Blue Cross,37180.60768,486,Emergency,12/15/2022,Ibuprofen,Abnormal
+a.csv wArREN OwenS,31,Male,A+,Arthritis,1/27/2022,Katherine Beard,Poole Ltd,Medicare,8423.851923,357,Elective,2/22/2022,Penicillin,Normal
+a.csv MARCUS mciNTOsH Dvm,31,Female,B-,Arthritis,6/26/2022,Mr. Jason Little,Group Thompson,Cigna,38840.34891,297,Elective,7/15/2022,Penicillin,Normal
+a.csv ErIc COx,31,Male,B+,Hypertension,11/22/2021,Felicia Jackson,"Johnson Washington, and Collins",Cigna,32458.05905,281,Urgent,11/23/2021,Penicillin,Normal
+a.csv maRy rIVera,31,Male,B+,Asthma,9/8/2022,James Gibson,Li-Lopez,Cigna,25815.20166,394,Elective,10/1/2022,Lipitor,Inconclusive
+a.csv JONatHan FErGUsON,31,Female,A+,Arthritis,5/25/2021,Patricia Jones,PLC Hicks,Blue Cross,20308.42348,223,Elective,6/22/2021,Lipitor,Inconclusive
+a.csv jAMiE coChRaN,31,Female,O+,Diabetes,5/16/2023,Rachel Bryant MD,"and Lewis, Johnson Townsend",Cigna,3658.465691,147,Elective,6/9/2023,Penicillin,Abnormal
+a.csv DR. TaMMY COLoN DDS,31,Male,B+,Cancer,9/15/2021,Angela Kelly,"and Lloyd Mason Johnson,",Cigna,2240.152109,417,Urgent,10/15/2021,Penicillin,Normal
+a.csv bOBBY davIS,31,Male,A-,Hypertension,1/31/2024,Theodore Marsh,Hester and Sons,Cigna,28927.74591,300,Urgent,2/24/2024,Lipitor,Inconclusive
+a.csv DaViD BUrtoN,31,Female,B+,Hypertension,7/13/2022,Helen Rice,Ltd Ross,Aetna,23666.0098,434,Elective,7/28/2022,Ibuprofen,Normal
+a.csv StepHAnIE LewiS,31,Female,O+,Diabetes,10/22/2020,Joseph Hill,LLC Allen,UnitedHealthcare,25901.9423,318,Emergency,11/9/2020,Lipitor,Inconclusive
+a.csv KAreN stuArt,31,Male,AB+,Obesity,4/20/2020,Miguel Jones,"Rodriguez Medina Anderson, and",Aetna,25896.90595,161,Elective,4/29/2020,Paracetamol,Normal
+a.csv cHrisTOPHeR matHiS,31,Female,B+,Arthritis,4/9/2024,Steven Taylor,Nelson-Hughes,UnitedHealthcare,22088.52335,187,Elective,4/23/2024,Paracetamol,Normal
+a.csv shELlY sHEphERD,31,Female,A+,Obesity,3/1/2022,George Stevenson,Castillo-Martinez,UnitedHealthcare,49615.45233,373,Urgent,3/27/2022,Ibuprofen,Inconclusive
+a.csv tRAcy riCe,31,Male,O+,Arthritis,5/6/2024,Carolyn Ruiz,Fox and Sons,Blue Cross,8879.154434,113,Emergency,5/25/2024,Paracetamol,Normal
+a.csv juAn mOoRe,31,Female,O-,Obesity,2/12/2022,Daniel Sanchez DDS,Group Cook,UnitedHealthcare,44502.2637,261,Elective,2/20/2022,Ibuprofen,Abnormal
+a.csv JOHn BArbER,31,Female,A+,Cancer,11/21/2022,Angelica Baxter,"Holder Johnson, Morales and",UnitedHealthcare,12842.78626,413,Emergency,12/16/2022,Lipitor,Abnormal
+a.csv stacey simpsON,31,Female,O+,Obesity,6/24/2021,Molly Mendez,Inc Wood,Aetna,42571.4214,219,Elective,7/22/2021,Lipitor,Inconclusive
+a.csv MIChAeL LAWREnCe,31,Female,O+,Diabetes,10/15/2020,Sarah White,"Brown Williams Johnson, and",Medicare,9623.503282,470,Elective,10/19/2020,Paracetamol,Inconclusive
+a.csv SUsaN TAYLOR,31,Male,O-,Diabetes,6/21/2023,Gail Fox,Fitzgerald-Hale,Medicare,20494.15387,302,Emergency,7/4/2023,Aspirin,Abnormal
+a.csv kaTIE mIlleR,31,Female,B-,Obesity,3/6/2021,Candace Kennedy,Edwards-Hendrix,Medicare,50802.08932,407,Emergency,3/20/2021,Paracetamol,Abnormal
+a.csv JamEs TaYLOR,31,Male,A+,Cancer,7/30/2021,Michelle Dillon,"Myers, Gilbert and Scott",Aetna,35840.40617,106,Elective,8/25/2021,Penicillin,Abnormal
+a.csv JilliAn bakER,31,Female,A-,Asthma,1/23/2021,Nicole Miller,Shea-Rodriguez,Aetna,25970.63266,464,Emergency,2/6/2021,Lipitor,Abnormal
+a.csv KAthY HANson,31,Male,O-,Asthma,2/12/2024,Ashley Garner,"Ramirez, and Alexander Bell",Cigna,27841.37801,405,Urgent,3/1/2024,Ibuprofen,Abnormal
+a.csv jUlie ValdEz,31,Female,A-,Diabetes,7/8/2023,Darren Underwood,Johnson Sons and,Aetna,47248.25131,363,Elective,7/20/2023,Paracetamol,Normal
+a.csv SaRAH tHomPSoN,31,Female,B-,Cancer,7/31/2020,Allison Carter,Sons and Clements,UnitedHealthcare,9725.265782,369,Urgent,8/13/2020,Lipitor,Inconclusive
+a.csv Dr. TAmMY GarcIA dDs,31,Female,O-,Asthma,6/11/2021,Michael Gonzalez,Myers PLC,Blue Cross,7321.114268,363,Urgent,6/24/2021,Ibuprofen,Abnormal
+a.csv caRLoS rOBErtsON,31,Male,B-,Hypertension,6/29/2020,Jennifer Byrd,"Jimenez, Griffin Acevedo and",UnitedHealthcare,44252.21863,409,Elective,7/26/2020,Ibuprofen,Inconclusive
+a.csv sHAne AgUILAR,31,Female,O+,Obesity,9/10/2023,Louis Skinner,Faulkner-Thomas,Aetna,8334.086546,156,Urgent,9/28/2023,Aspirin,Normal
+a.csv WillIaM sMiTh,31,Male,AB-,Cancer,9/23/2019,Linda Jordan,Dixon-Richardson,Aetna,17180.64533,171,Emergency,9/28/2019,Aspirin,Normal
+a.csv DEBoRAh weLLS,31,Female,B-,Asthma,5/24/2019,Suzanne Hayes,"Perez Woodward, Jones and",Aetna,18940.01743,206,Emergency,6/14/2019,Ibuprofen,Normal
+a.csv joRDAN bRooKS,31,Female,AB+,Arthritis,7/11/2020,Ryan Anderson,Ltd Harris,Blue Cross,49849.32975,194,Elective,7/25/2020,Paracetamol,Inconclusive
+a.csv gabRielle pErRy,31,Male,A-,Cancer,8/10/2022,Cynthia Frazier,Brown-Howard,UnitedHealthcare,25923.65178,110,Elective,8/23/2022,Ibuprofen,Inconclusive
+a.csv CHRIstOPhEr mOSs,31,Male,O+,Diabetes,5/12/2021,Kristen Holmes,"Sawyer and Atkinson, West",Medicare,13532.63508,206,Elective,5/14/2021,Paracetamol,Inconclusive
+a.csv PetEr smITh,31,Male,B+,Asthma,7/10/2022,Amanda Sanchez,"and Mack, Garrett Grant",UnitedHealthcare,32687.64816,315,Elective,7/18/2022,Paracetamol,Abnormal
+a.csv BrAD COlE,31,Female,B-,Diabetes,1/9/2023,Samantha Herman,Hood-Armstrong,Medicare,26377.39289,362,Urgent,1/20/2023,Aspirin,Inconclusive
+a.csv RIcHArd gaLlEGos,31,Male,AB+,Obesity,4/17/2023,Michael Smith,Conner-Stevenson,Aetna,33383.15483,122,Urgent,5/1/2023,Penicillin,Abnormal
+a.csv micHeLLE ForD,31,Female,AB+,Asthma,11/14/2021,Mary Williams,Jones-Mendez,Cigna,15230.3868,364,Urgent,11/15/2021,Ibuprofen,Normal
+a.csv tAnYa cLaRk,31,Female,O+,Diabetes,5/13/2023,Billy Pace,Knapp-Murphy,Aetna,21348.05125,401,Urgent,6/5/2023,Aspirin,Abnormal
+a.csv JIll wATSOn,31,Female,B-,Obesity,10/10/2021,Kimberly Estrada,Sons and Arnold,Aetna,25888.21035,116,Elective,10/13/2021,Paracetamol,Abnormal
+a.csv PaUL SmiTh,31,Female,B-,Obesity,10/21/2022,Melissa Neal,Green-Berry,UnitedHealthcare,42945.49538,366,Urgent,11/10/2022,Aspirin,Normal
+a.csv jeSSICa DAvis,31,Male,O+,Diabetes,10/14/2021,Allison Johnson,"and Kennedy Montgomery Horne,",Aetna,4719.561782,231,Emergency,10/16/2021,Aspirin,Normal
+a.csv mAriSSa hOLmeS,31,Male,A-,Obesity,5/18/2020,Julie White,Berger-Lopez,Aetna,6102.202502,458,Elective,6/9/2020,Aspirin,Inconclusive
+a.csv WILLIam rOdgeRS,31,Male,O-,Cancer,3/7/2022,Tammy Edwards,Group Smith,Medicare,35853.14738,330,Elective,3/20/2022,Paracetamol,Normal
+a.csv BrITtany MiTchelL,31,Male,B+,Asthma,11/30/2022,Laura Brown,Mendoza-Cain,UnitedHealthcare,33273.47262,316,Urgent,12/23/2022,Paracetamol,Abnormal
+a.csv Dana oBRIEn,31,Female,A-,Cancer,7/28/2019,Christopher Riley,Group Hickman,UnitedHealthcare,15996.48752,161,Elective,8/10/2019,Paracetamol,Abnormal
+a.csv nATALiE fUlLeR,31,Female,B+,Asthma,11/2/2023,Luis Valenzuela,"and Garcia, Murphy Rosales",Cigna,21632.158,239,Urgent,11/21/2023,Paracetamol,Normal
+a.csv ErNESt MArTInez,31,Female,A-,Arthritis,2/20/2024,Luis Wilson,Sons Little and,Blue Cross,21229.6962,405,Urgent,3/21/2024,Lipitor,Normal
+a.csv JohN oneIll,31,Male,B+,Arthritis,1/3/2020,Garrett Perez,"Swanson Miles Hayes, and",Blue Cross,46635.3004,228,Elective,1/27/2020,Ibuprofen,Inconclusive
+a.csv kELLY DiAz,31,Male,O+,Obesity,9/27/2020,Amy Carlson,"and Whitaker Howe, Thomas",UnitedHealthcare,14847.61046,360,Emergency,10/1/2020,Ibuprofen,Abnormal
+a.csv WilliaM petersOn,31,Male,AB+,Obesity,9/3/2022,Jeremy Manning,"Williams, Mercado Gibson and",UnitedHealthcare,28452.29031,403,Elective,9/10/2022,Paracetamol,Abnormal
+a.csv josEph DALtoN,31,Female,B-,Arthritis,2/15/2021,Gabriella Castillo,"Castaneda, Henson and Holmes",Medicare,6948.094547,127,Emergency,2/21/2021,Ibuprofen,Abnormal
+a.csv shaNNon WhITe,31,Male,AB-,Hypertension,8/17/2019,Joann Campbell,"and Daniels, Gray Bailey",Cigna,4750.908295,349,Elective,8/31/2019,Penicillin,Normal
+a.csv sABRInA riVERs,31,Female,AB+,Asthma,2/26/2023,Erin Tate,Parsons-Cole,UnitedHealthcare,38048.70725,228,Emergency,3/10/2023,Aspirin,Abnormal
+a.csv ChRiStY wALkeR,31,Male,A-,Cancer,9/14/2022,Kenneth Edwards,Allen-Powers,Aetna,25939.74171,467,Emergency,10/6/2022,Lipitor,Normal
+a.csv GRegORy hAYs,31,Male,O+,Diabetes,2/17/2023,Denise Wilson,Francis and Sons,UnitedHealthcare,38677.72646,403,Elective,2/22/2023,Lipitor,Abnormal
+a.csv ANdRew coLE,31,Male,O-,Cancer,9/26/2022,Cheryl Miller,Mosley Inc,Aetna,9387.054696,193,Elective,9/27/2022,Lipitor,Normal
+a.csv BrAndON NAVArRO,31,Female,AB+,Diabetes,1/30/2020,Maria Obrien,Campos Inc,Aetna,6443.127284,168,Urgent,2/24/2020,Aspirin,Abnormal
+a.csv boBbY turner,31,Male,B-,Asthma,2/23/2020,Mary Arias,Foster-Rocha,Aetna,41313.20486,162,Elective,3/20/2020,Ibuprofen,Abnormal
+a.csv chaRleNE Lamb,31,Female,A+,Hypertension,2/16/2024,Joel Johnson,"Gonzales, Ellis Murphy and",Aetna,2491.863281,157,Urgent,2/26/2024,Paracetamol,Abnormal
+a.csv pAUl scHNEideR,31,Female,B+,Cancer,11/4/2022,Kristin Blankenship,"Carroll, Robles and Johnston",Cigna,20606.46062,444,Emergency,11/17/2022,Penicillin,Inconclusive
+a.csv daNIel sChUlTz,31,Female,O-,Asthma,6/5/2023,Sharon Hill,Wilkinson-Flowers,Aetna,2577.593473,449,Emergency,6/21/2023,Ibuprofen,Abnormal
+a.csv jEnNIFEr bAker,31,Male,AB-,Hypertension,12/29/2021,Scott Weaver,PLC Wells,Aetna,16269.7006,431,Emergency,1/8/2022,Paracetamol,Abnormal
+a.csv mEliSSA pattERSon,31,Female,AB+,Hypertension,1/27/2023,Kristin Miller,Glover Ltd,Medicare,17425.50687,295,Urgent,2/6/2023,Lipitor,Inconclusive
+a.csv StAcy howard,31,Female,B+,Hypertension,5/8/2020,Alexander Mills,Group Jacobs,Medicare,44678.04463,311,Emergency,5/13/2020,Aspirin,Abnormal
+a.csv aMy MOrALES,31,Male,B+,Diabetes,5/23/2023,Jimmy Clay,Kelly Inc,Blue Cross,10312.94604,212,Emergency,5/31/2023,Lipitor,Inconclusive
+a.csv BreNDa nGuyeN,31,Male,A-,Hypertension,7/27/2019,Amy Jones,French-Hunt,Cigna,46134.62176,136,Emergency,8/26/2019,Aspirin,Inconclusive
+a.csv THOMAs HAyes,31,Male,A+,Arthritis,12/25/2020,Alejandro Davis,"Webb Ibarra, Edwards and",Blue Cross,11848.08415,155,Elective,1/22/2021,Penicillin,Normal
+a.csv crysTal AnDErson,31,Male,A-,Arthritis,5/27/2021,Charles Cortez,"Perry, Wilson and Lee",Cigna,38101.95568,108,Emergency,6/19/2021,Penicillin,Inconclusive
+a.csv MicHaeL mARTiNEZ,31,Male,AB-,Hypertension,2/6/2023,Andrew Johnston,"and Warren Peck, Hendricks",Blue Cross,49103.09369,144,Urgent,3/5/2023,Paracetamol,Inconclusive
+a.csv richaRd CLArKe,31,Male,B+,Asthma,12/22/2021,Kevin Peterson,Hodge-Curtis,Aetna,22881.25575,297,Elective,12/29/2021,Paracetamol,Abnormal
+a.csv pAtRicIa CHavez,31,Male,B+,Asthma,12/20/2022,Katherine Martinez,"Ayala, Keller Mcgee and",Cigna,46466.18668,351,Urgent,1/17/2023,Ibuprofen,Normal
+a.csv dAviD bOnD,31,Male,A+,Hypertension,2/20/2023,Lori Matthews,"Diaz and Barber, Morris",Medicare,27332.47635,226,Urgent,3/10/2023,Aspirin,Inconclusive
+a.csv bRian hill,31,Female,A-,Asthma,11/18/2022,Lynn Keller MD,Maxwell-Hutchinson,Blue Cross,19973.97476,428,Emergency,11/26/2022,Aspirin,Abnormal
+a.csv LINDA Wood,31,Female,B-,Asthma,2/5/2021,Blake Molina,Montgomery-Johnson,Cigna,29752.95052,151,Elective,2/15/2021,Ibuprofen,Inconclusive
+a.csv DawN saNChEZ,31,Female,A-,Hypertension,8/2/2021,Sarah Osborne,Valencia Group,Aetna,26759.1144,257,Emergency,8/9/2021,Aspirin,Normal
+a.csv dAvID cHapmaN,31,Female,A+,Diabetes,7/21/2023,Scott Porter,"Bush, Boyd and Roberts",Medicare,24663.164,246,Elective,8/1/2023,Paracetamol,Abnormal
+a.csv MiCHeLLe eLlis,31,Male,A-,Hypertension,4/12/2022,John Wright,"Odom Bender Cole, and",Blue Cross,8819.085449,104,Elective,4/22/2022,Paracetamol,Inconclusive
+a.csv peTER cruZ,31,Female,B-,Diabetes,4/28/2023,Dustin Nichols,Jennings LLC,Aetna,37154.43932,314,Elective,5/5/2023,Paracetamol,Normal
+a.csv jULIE BArneS,31,Female,O+,Diabetes,10/24/2022,Mark Lowe,Sandoval-Zimmerman,Cigna,16318.78666,147,Emergency,11/14/2022,Ibuprofen,Abnormal
+a.csv JodY MiTCHeLl,31,Male,O+,Diabetes,5/3/2020,James Larson,"and Maddox, Parks Smith",UnitedHealthcare,47386.26331,261,Urgent,5/23/2020,Lipitor,Inconclusive
+a.csv scoTT GALvaN,31,Female,A+,Arthritis,11/21/2019,Sheri Gould,Pena PLC,Cigna,21575.32301,118,Elective,12/18/2019,Ibuprofen,Normal
+a.csv jOyCE RodriGuEZ,31,Male,AB-,Diabetes,1/31/2023,Leslie Valdez,Bowen-Clark,Medicare,19080.55846,497,Urgent,2/2/2023,Penicillin,Inconclusive
+a.csv jOycE hARvEY,31,Male,O+,Diabetes,12/4/2021,Joel Howell,Rojas-Gibson,Cigna,19724.67281,307,Emergency,1/1/2022,Paracetamol,Normal
+a.csv MaTthew MarTINeZ,31,Female,O-,Asthma,3/19/2023,Jason Ferguson,Morrison-Arnold,Blue Cross,36602.16414,183,Emergency,3/28/2023,Penicillin,Normal
+a.csv kARen fUeNtEs,31,Female,A-,Diabetes,5/5/2024,Scott Williams,Inc Casey,Blue Cross,44869.08692,396,Emergency,5/6/2024,Penicillin,Abnormal
+a.csv AaRON rilEy,31,Male,O+,Hypertension,6/4/2021,Aimee Turner,Brady PLC,UnitedHealthcare,42191.2482,225,Emergency,6/20/2021,Lipitor,Normal
+a.csv VAleriE HARDY,31,Female,A+,Arthritis,12/9/2023,Melissa Lutz,Gray-Carroll,Aetna,26421.09671,315,Elective,12/20/2023,Paracetamol,Normal
+a.csv MaTThEw ESCObAR,31,Female,A+,Arthritis,2/14/2020,Marcus Beasley,Davis-Townsend,Cigna,4002.447323,392,Elective,2/15/2020,Lipitor,Normal
+a.csv kimBErly SeXton,31,Female,B-,Hypertension,10/22/2023,Christine Green,Morales-Patel,Cigna,6500.888262,338,Urgent,10/31/2023,Penicillin,Abnormal
+a.csv rAndY ELlIS,31,Male,B+,Obesity,12/1/2020,Lindsay Miller,"Gould Smith Phillips, and",Medicare,22236.61691,484,Urgent,12/2/2020,Lipitor,Inconclusive
+a.csv DaltoN hAHN,31,Female,O-,Obesity,11/7/2021,Dustin Clark,"Burton, Bates and Doyle",UnitedHealthcare,29877.29575,456,Emergency,11/22/2021,Penicillin,Inconclusive
+a.csv RIChard rAmIREz,31,Male,O-,Asthma,2/13/2022,Scott Wagner,PLC Leach,Blue Cross,12154.63199,487,Emergency,2/22/2022,Ibuprofen,Abnormal
+a.csv glORia laNg,31,Male,AB+,Cancer,8/30/2020,Laura Webb,"Williams, and Frank Williams",Medicare,41093.38242,372,Emergency,9/4/2020,Aspirin,Normal
+a.csv JOhN pERkins,31,Male,O+,Diabetes,9/13/2023,Kevin Adams,"and Flynn, Austin Underwood",Aetna,26236.14831,335,Elective,9/17/2023,Ibuprofen,Normal
+a.csv Lori HerNAndEZ,31,Female,B-,Asthma,6/7/2023,Allen Smith,"Mills, Thomas and Hall",UnitedHealthcare,19985.77315,450,Urgent,6/16/2023,Aspirin,Abnormal
+a.csv MargAret ANDersOn,31,Male,B-,Asthma,2/25/2021,Cassandra Thomas,"Ward Jenkins, and Monroe",Blue Cross,16843.02997,123,Elective,3/13/2021,Aspirin,Normal
+a.csv lAura brady,31,Male,AB+,Hypertension,12/14/2020,Robert Nguyen,Cruz-Glenn,Blue Cross,19852.38342,455,Urgent,1/10/2021,Lipitor,Inconclusive
+a.csv ChRIsTInE PACe,31,Male,A-,Cancer,2/2/2024,Emily Savage,Colon LLC,Medicare,12891.63059,107,Urgent,2/10/2024,Aspirin,Normal
+a.csv dAvID keMp,31,Male,A+,Asthma,2/16/2023,Kelly Walker,Manning-Jones,Aetna,30884.15809,316,Elective,3/7/2023,Aspirin,Inconclusive
+a.csv eRin SIMpsON,31,Female,O+,Cancer,5/6/2022,Tracy Logan,Ltd Thomas,Cigna,32914.11982,182,Emergency,5/19/2022,Paracetamol,Abnormal
+a.csv edWARd TOWnseND,31,Female,A-,Diabetes,11/9/2023,Michael Mills,Simmons-Perez,UnitedHealthcare,46296.24726,315,Elective,11/16/2023,Paracetamol,Abnormal
+a.csv zacHary ThompSoN,31,Female,O+,Asthma,8/22/2019,Elizabeth Taylor,"Carter Stephens Johnson, and",Cigna,32574.14476,229,Emergency,9/10/2019,Aspirin,Abnormal
+a.csv mIChaeL PeRrY,31,Female,A+,Obesity,12/22/2020,Chelsea Watson,"Ross Morgan and Franklin,",UnitedHealthcare,42200.86752,367,Elective,1/2/2021,Ibuprofen,Abnormal
+a.csv MR. BRuce reYES Jr.,31,Female,B+,Diabetes,5/11/2020,Wesley Jones,Pennington-Bowen,UnitedHealthcare,14343.24763,236,Elective,6/8/2020,Paracetamol,Normal
+a.csv mR. WIlLIe WIlLIaMS,31,Female,B-,Obesity,7/14/2019,Kimberly Warren,Evans-Osborne,Cigna,7358.18754,179,Urgent,8/5/2019,Paracetamol,Normal
+a.csv cHaRLes mASON,31,Female,O-,Asthma,8/27/2020,Travis Contreras,Valdez-Anderson,UnitedHealthcare,22193.53014,319,Emergency,9/1/2020,Aspirin,Inconclusive
+a.csv JEFFery FOX,31,Female,B-,Cancer,4/6/2020,Donald Lester,Underwood-Chavez,UnitedHealthcare,11200.50687,439,Elective,4/10/2020,Aspirin,Abnormal
+a.csv KimBErLY pRiNCE,31,Male,O+,Cancer,3/3/2022,Evelyn Harris,and Sons Price,Cigna,45920.24323,290,Elective,3/9/2022,Lipitor,Normal
+a.csv SHANNON lEach,31,Female,O+,Arthritis,5/29/2021,Joseph Johnson,"Garcia Shah and Miranda,",Medicare,19452.67253,335,Elective,6/19/2021,Ibuprofen,Inconclusive
+a.csv erIc JoHNSoN,31,Female,B+,Diabetes,1/23/2023,Paul Thompson,Lynch-James,Medicare,30221.30858,329,Urgent,2/10/2023,Ibuprofen,Inconclusive
+a.csv suSAn Smith,31,Female,AB+,Obesity,5/18/2023,Frank Ortiz,Jones LLC,Blue Cross,6847.322909,449,Elective,6/5/2023,Ibuprofen,Normal
+a.csv meLIssa GaRcIa,31,Male,B+,Obesity,4/14/2024,Jose Harvey,Ltd Thomas,Aetna,30354.88883,146,Elective,5/13/2024,Penicillin,Abnormal
+a.csv sHeIla haNNA,31,Male,A+,Arthritis,4/13/2020,Daniel Simmons,Robinson-Haney,Blue Cross,21674.24418,111,Emergency,4/21/2020,Ibuprofen,Normal
+a.csv dEBRA ClaRK,31,Male,O-,Diabetes,6/28/2022,Mike Jenkins,"and Powell Ortega Mitchell,",Medicare,15602.07669,270,Urgent,7/24/2022,Ibuprofen,Normal
+a.csv rEbEcca BuTleR,31,Female,O-,Cancer,5/12/2021,Brett Nelson,David-Johnson,UnitedHealthcare,9167.976107,313,Emergency,5/22/2021,Ibuprofen,Abnormal
+a.csv BRYaN park,31,Female,AB-,Obesity,6/1/2021,Michael Washington,Russell-Reynolds,Blue Cross,37445.0993,415,Elective,6/24/2021,Paracetamol,Normal
+a.csv LaRry WAlTEr,31,Female,B-,Arthritis,5/28/2020,Edwin Dunn,Inc Peterson,Medicare,19796.9237,188,Urgent,6/16/2020,Paracetamol,Abnormal
+a.csv diaNE wyaTT,31,Female,A+,Obesity,2/1/2023,Heather Vincent,Alvarado Inc,Blue Cross,39783.90806,399,Elective,2/15/2023,Paracetamol,Inconclusive
+a.csv JoHN fOrD,31,Female,AB+,Hypertension,8/3/2020,Matthew Miller,"Harrison Taylor, Washington and",Medicare,22108.08956,135,Elective,9/1/2020,Lipitor,Abnormal
+a.csv stEphanIe valEnTinE,31,Female,AB-,Arthritis,5/1/2023,Alexander Sanchez,Inc Brown,Aetna,7770.184531,380,Emergency,5/8/2023,Penicillin,Abnormal
+a.csv anGeLA StAnlEy,31,Male,AB+,Obesity,9/15/2020,Melissa Shea,"Shaw Fisher and Richard,",Blue Cross,9155.007209,124,Urgent,9/23/2020,Ibuprofen,Normal
+a.csv jEnnifeR sTepHENSON,31,Female,AB-,Obesity,5/21/2020,Jonathan Taylor,Guzman PLC,Blue Cross,9753.076869,105,Elective,6/18/2020,Lipitor,Inconclusive
+a.csv bRIan DAwsOn,31,Female,AB-,Arthritis,6/19/2019,Matthew Simpson,Smith-Mora,Medicare,42956.89987,491,Emergency,7/5/2019,Paracetamol,Inconclusive
+a.csv DAVId CHaSE,31,Female,AB-,Cancer,8/24/2019,Michael Brown,Hill PLC,Aetna,22249.88999,182,Elective,9/15/2019,Lipitor,Normal
+a.csv MaRk white PhD,31,Female,O+,Hypertension,11/25/2023,Dawn Merritt,"Schmidt and Day, Rodriguez",Medicare,24553.73537,478,Urgent,12/12/2023,Paracetamol,Abnormal
+a.csv teReSA JAMes,31,Female,B+,Diabetes,3/31/2021,Brian Wilkins,Thomas-Watson,Medicare,12251.54882,444,Urgent,4/21/2021,Paracetamol,Normal
+a.csv KayLa rogERs,31,Female,O+,Cancer,12/13/2019,John Moss,Smith-Frost,Aetna,37924.06763,315,Urgent,12/20/2019,Aspirin,Abnormal
+a.csv CaTHeRINE lEE,31,Male,O+,Arthritis,7/2/2020,Charles Pennington,Watson-Brady,Aetna,34298.91522,401,Elective,7/3/2020,Ibuprofen,Inconclusive
+a.csv haNNAH DelACrUz,31,Female,O-,Obesity,10/7/2020,Timothy Myers,Johnston Group,Medicare,43075.75351,474,Elective,10/11/2020,Paracetamol,Abnormal
+a.csv emiLY BuRton,31,Male,AB-,Arthritis,2/20/2022,Luke Davenport,Turner-Warner,Blue Cross,21778.55109,436,Emergency,2/28/2022,Lipitor,Inconclusive
+a.csv mariSSa BurcH,31,Male,A-,Asthma,8/27/2022,Shannon Adkins,Henry-Schneider,UnitedHealthcare,39977.6128,196,Emergency,9/13/2022,Paracetamol,Inconclusive
+a.csv BriAN pErry,31,Female,AB+,Arthritis,11/10/2019,Karen Clark,"and Brown, Wood Andrews",Blue Cross,27743.2904,277,Urgent,12/1/2019,Penicillin,Inconclusive
+a.csv ConnOR cAmACho,31,Female,A+,Arthritis,11/29/2022,Victor Carroll,"and Vazquez Tyler, Quinn",Medicare,15736.77179,384,Urgent,12/26/2022,Penicillin,Inconclusive
+a.csv NICOLE wHIte,31,Female,AB-,Cancer,5/24/2021,Tammy Gilmore,"Sanchez and Wise Mills,",Medicare,10366.51146,290,Elective,6/3/2021,Ibuprofen,Abnormal
+a.csv chaRLene HoGAn,31,Female,AB+,Cancer,6/21/2023,Katherine Rodriguez,Mcintyre-Vasquez,UnitedHealthcare,4508.191923,245,Urgent,7/12/2023,Paracetamol,Inconclusive
+a.csv JUStIN grIfFIN,31,Female,O+,Asthma,1/7/2022,Rebecca Pineda,Underwood-Smith,UnitedHealthcare,48666.81566,160,Emergency,1/11/2022,Ibuprofen,Inconclusive
+a.csv DUSTin melEnDEz,31,Male,O+,Arthritis,10/15/2019,Brandon Nelson,Dudley-Schmidt,Cigna,14103.92253,479,Emergency,10/28/2019,Lipitor,Abnormal
+a.csv JENNiFeR ELlis,31,Female,O+,Asthma,12/7/2020,Amanda Sanchez,"Jones and Williams Roman,",Cigna,46407.38984,342,Urgent,12/27/2020,Ibuprofen,Normal
+a.csv MegaN rObiNson,31,Female,AB+,Arthritis,6/21/2021,Larry Holland,Bates-Mckinney,Medicare,50033.27397,226,Emergency,6/30/2021,Penicillin,Abnormal
+a.csv mIcHelle FArMer,31,Male,A-,Obesity,4/5/2023,Hunter Morse,"Rodriguez, Juarez Gonzalez and",UnitedHealthcare,6924.779785,178,Emergency,4/10/2023,Lipitor,Abnormal
+a.csv GABRieLLa KellY,31,Female,A-,Obesity,1/19/2022,Gerald Sweeney,Ltd Lane,UnitedHealthcare,27908.13086,487,Elective,2/5/2022,Penicillin,Abnormal
+a.csv ErIc garcia,31,Male,A-,Cancer,11/30/2020,Samantha Park,"Atkins and Morris, Harrell",Medicare,28954.44758,274,Elective,12/20/2020,Penicillin,Normal
+a.csv Ross HolT,31,Female,AB+,Asthma,11/10/2022,Elijah Evans,Campbell-Blevins,Aetna,22500.53055,246,Elective,11/30/2022,Penicillin,Abnormal
+a.csv HeathER rOBeRtsON,31,Male,B+,Asthma,12/24/2021,Angel Strickland,Price-Roberts,UnitedHealthcare,20336.42821,341,Urgent,1/5/2022,Penicillin,Normal
+a.csv PAtricK JacKSon,31,Male,B+,Arthritis,4/24/2020,Thomas Brown,Jackson-Andersen,Medicare,31185.98004,218,Elective,5/12/2020,Lipitor,Normal
+a.csv RIcKy mONTgoMeRY,31,Female,B+,Asthma,1/19/2024,Megan House,"and Edwards, Smith Johnson",UnitedHealthcare,31922.36493,191,Emergency,2/3/2024,Penicillin,Normal
+a.csv bRiAN JuareZ,31,Female,A-,Diabetes,3/14/2023,Angela Cook,"Mitchell, Adams and Graham",Blue Cross,23524.31921,148,Urgent,3/20/2023,Ibuprofen,Inconclusive
+a.csv JeREmY vaLeNzUELA,31,Female,B+,Hypertension,6/16/2022,William Cook,"Barnes and Brown, Hart",UnitedHealthcare,25134.34501,209,Emergency,6/17/2022,Aspirin,Inconclusive
+a.csv LINDsay haRrIS,31,Female,O-,Diabetes,2/12/2020,Chase Simpson,Ramos-Estrada,UnitedHealthcare,20552.06295,258,Emergency,2/29/2020,Penicillin,Normal
+a.csv erIn CHRIstIAn,31,Male,AB-,Diabetes,12/5/2021,Evelyn Mitchell,"Walton and Wise Daniel,",Blue Cross,39349.73059,309,Emergency,12/6/2021,Paracetamol,Inconclusive
+a.csv jaSon PATTERsoN,31,Male,A-,Obesity,6/23/2020,Dr. Robert Hicks,Mendez-Brooks,UnitedHealthcare,29610.90382,366,Elective,6/25/2020,Paracetamol,Abnormal
+a.csv SAmAntHA poWerS,31,Female,O-,Cancer,9/5/2021,Peter Mitchell Jr.,"Ortiz, and Perez Chapman",Cigna,8827.43752,391,Urgent,10/1/2021,Aspirin,Normal
+a.csv MArK PoWERS,31,Male,A-,Hypertension,2/22/2022,Louis Winters,"and Richardson Cobb Miller,",Medicare,35562.47534,318,Elective,3/18/2022,Ibuprofen,Normal
+a.csv ashLey BROWN,31,Male,A+,Asthma,6/14/2022,Caroline Wright,Nelson-Clark,Cigna,36497.87109,437,Emergency,7/9/2022,Lipitor,Normal
+a.csv jAsOn bROWN,31,Female,B+,Cancer,12/13/2021,Kristine Jackson,Gould-Montgomery,Cigna,10936.20748,324,Urgent,12/15/2021,Penicillin,Normal
+a.csv ThOMas CoLe,31,Female,B+,Obesity,9/3/2021,Ashley Archer,LLC Lopez,Blue Cross,11196.93117,462,Elective,9/4/2021,Lipitor,Abnormal
+a.csv Angela raMirez,31,Male,AB+,Asthma,8/12/2022,Mr. Luis Davis,"Curtis Wallace and Ali,",Blue Cross,34553.11716,422,Elective,9/5/2022,Aspirin,Inconclusive
+a.csv pAtricia johnsoN,31,Male,A+,Asthma,3/23/2023,Leslie Edwards,LLC Hartman,Cigna,44389.45102,139,Urgent,3/30/2023,Lipitor,Inconclusive
+a.csv mArk kELlEy,31,Female,A-,Hypertension,11/15/2023,Nancy Ritter,Cox-Paul,UnitedHealthcare,7581.812684,260,Elective,12/7/2023,Aspirin,Normal
+a.csv SHARON SaNCHEz,31,Male,B-,Hypertension,3/19/2021,Erika Flores,PLC Thomas,Blue Cross,48932.87166,465,Elective,3/21/2021,Lipitor,Abnormal
+a.csv ROBert jAckSON,31,Male,AB-,Cancer,5/6/2024,Christy Allen,Patel-Walsh,Medicare,35333.64689,118,Emergency,5/26/2024,Paracetamol,Abnormal
+a.csv katheRinE gaLvaN,31,Male,B-,Hypertension,9/20/2021,Brandon Carr,"May Tanner, and Williams",Blue Cross,17848.58552,346,Emergency,10/10/2021,Paracetamol,Abnormal
+a.csv DerRiCK hENrY,31,Male,AB-,Asthma,6/12/2023,Phillip Acevedo,"Barnes Brooks, and Barnes",Medicare,34491.39506,407,Urgent,7/8/2023,Lipitor,Inconclusive
+a.csv juAN DurAn,31,Female,O+,Arthritis,6/6/2022,Mark Rosario,Estrada-Thompson,Blue Cross,38805.81383,177,Elective,7/3/2022,Ibuprofen,Normal
+a.csv EriCA tHOmpSoN,31,Female,A+,Cancer,10/14/2023,Brett Walter,"Johnson and West Peterson,",UnitedHealthcare,28973.62961,439,Emergency,11/3/2023,Paracetamol,Inconclusive
+a.csv AShLEy jACobS,31,Male,B-,Cancer,12/22/2020,Karen Fuller,"and Myers Collins, Griffin",Medicare,15352.18832,159,Elective,1/2/2021,Ibuprofen,Inconclusive
+a.csv JAmes bROWn,31,Female,AB+,Asthma,11/25/2021,Jacob Mitchell,Peterson LLC,UnitedHealthcare,46354.65503,444,Elective,12/1/2021,Lipitor,Abnormal
+a.csv Ronald jOHnsON,31,Female,B+,Cancer,2/15/2020,Darrell Werner,"Mendoza and Moreno Page,",Cigna,1412.495303,445,Emergency,2/18/2020,Penicillin,Abnormal
+a.csv mARy smiTh,31,Female,A-,Arthritis,1/13/2021,Dawn Rodriguez,Ltd Nelson,Aetna,7900.780272,398,Emergency,1/28/2021,Paracetamol,Abnormal
+a.csv TiffAny wILSoN,31,Male,O-,Cancer,6/7/2022,Kathryn Davis,Inc Nichols,Aetna,17107.90615,485,Urgent,6/26/2022,Aspirin,Abnormal
+a.csv AnthONy BraNDT,31,Female,O-,Diabetes,12/31/2021,Margaret Rivers,Williams-Green,Medicare,20082.44142,485,Emergency,1/14/2022,Ibuprofen,Inconclusive
+a.csv mRS. MICHeLle cLaRk Dvm,31,Female,A-,Asthma,8/23/2019,Denise Gilbert,Bruce Group,Cigna,-952.8311939,136,Urgent,9/14/2019,Penicillin,Normal
+a.csv kArI wRiGhT,31,Female,O-,Diabetes,6/23/2020,Lori George,Lambert-Walker,Aetna,32321.09349,143,Elective,7/5/2020,Aspirin,Inconclusive
+a.csv MIcHAEl kinG,31,Female,A+,Obesity,7/24/2020,Sandra Page,"Davis Caldwell, and Lopez",UnitedHealthcare,38492.37016,416,Urgent,7/28/2020,Aspirin,Abnormal
+a.csv gReGorY MCPherSON,31,Female,B-,Obesity,1/14/2021,Kevin Evans,Hanson-Perez,Blue Cross,21760.48082,386,Elective,2/9/2021,Penicillin,Inconclusive
+a.csv NiChOLAs kraMeR,31,Female,O-,Hypertension,7/5/2020,Breanna Gomez,Martinez-Perez,UnitedHealthcare,2975.655763,282,Urgent,7/24/2020,Paracetamol,Inconclusive
+a.csv sErgiO COLe,31,Male,O-,Hypertension,12/10/2021,Joseph Cook,Jackson LLC,UnitedHealthcare,13587.27154,326,Urgent,12/17/2021,Lipitor,Abnormal
+a.csv ALEXanDRa cASTIlLo,31,Male,A+,Hypertension,12/12/2022,Anthony Hinton,Adams-Harris,Blue Cross,28605.60589,111,Urgent,12/22/2022,Aspirin,Abnormal
+a.csv MiCHaEL RasmuSSEN,31,Female,O-,Obesity,5/1/2023,Karen Heath,Mayo-Gregory,UnitedHealthcare,13924.49116,495,Emergency,5/8/2023,Penicillin,Inconclusive
+a.csv KeViN bRoWn,31,Male,O-,Arthritis,10/21/2019,Kristine Mcpherson,Stewart Group,Medicare,9867.181826,268,Elective,11/19/2019,Aspirin,Normal
+a.csv SaRAH Ashley,31,Female,O+,Arthritis,10/6/2020,Jason Kelly,"Walker, Lopez and Collins",Cigna,12808.12833,413,Elective,10/27/2020,Penicillin,Inconclusive
+a.csv DaVid WILSon,31,Female,AB+,Obesity,2/22/2022,Sharon Wood,PLC Johnson,Blue Cross,2894.124208,460,Elective,3/22/2022,Lipitor,Abnormal
+a.csv erIC bradleY,31,Male,A+,Arthritis,4/2/2022,Jerry Decker,"Rivera, Larsen Rojas and",Medicare,19748.57762,276,Emergency,4/27/2022,Penicillin,Inconclusive
+a.csv scOTT BearD,31,Female,B-,Asthma,10/20/2019,Mario Lee,"Brown and Perry, Riley",Aetna,31715.63337,405,Elective,10/31/2019,Ibuprofen,Normal
+a.csv bARBARA bARBER,31,Female,O-,Hypertension,7/21/2022,Michelle Gardner,Nelson-Wright,Medicare,50023.6045,369,Urgent,7/27/2022,Lipitor,Inconclusive
+a.csv GreGOrY bell,31,Female,O+,Cancer,5/30/2022,Jason Mcdowell,"Wood Jones, Espinoza and",Blue Cross,2837.449996,213,Elective,6/4/2022,Aspirin,Inconclusive
+a.csv NIChOLAS hoRtoN,31,Female,AB-,Obesity,3/25/2021,Sheila Young,"Keith Sutton, Hernandez and",Medicare,13750.86913,369,Emergency,3/27/2021,Lipitor,Inconclusive
+a.csv liSA BaLlaRd,31,Male,O+,Hypertension,12/26/2022,Debra Allison,Group Bennett,Blue Cross,13622.52322,349,Elective,1/16/2023,Aspirin,Abnormal
+a.csv CHRisToPHEr PeNnInGTon,31,Male,A-,Diabetes,11/5/2022,Troy Taylor,Group Sullivan,Aetna,23057.21284,309,Urgent,11/25/2022,Aspirin,Abnormal
+a.csv juAN bLEvInS,31,Female,O-,Asthma,1/8/2022,Michael Vargas,Orozco Ltd,Aetna,12152.92322,474,Urgent,1/13/2022,Aspirin,Abnormal
+a.csv kayla PaTtERSOn,31,Female,B-,Arthritis,8/19/2023,Kim Romero,Bentley Sons and,Medicare,30685.42015,396,Urgent,9/8/2023,Paracetamol,Abnormal
+a.csv mARCUs REynOLDS,31,Male,AB-,Diabetes,11/4/2019,Gabriel Hinton,Henderson PLC,Blue Cross,13826.40305,390,Urgent,11/12/2019,Aspirin,Inconclusive
+a.csv jENNIfer rIcharDSOn,31,Female,B-,Arthritis,2/1/2021,Frank Shea,"and Jimenez Ward, Carpenter",Blue Cross,45012.45658,384,Elective,2/9/2021,Paracetamol,Inconclusive
+a.csv StEPhEn lEwIS,31,Female,A+,Diabetes,1/5/2022,Amy Giles,"Lee Howell Parker, and",Aetna,10297.98422,238,Elective,1/29/2022,Aspirin,Normal
+a.csv aMAnDa york,31,Male,B+,Obesity,5/25/2021,Andrea Ellis,"Henry, Buckley and Ferguson",Medicare,26948.28687,169,Elective,6/21/2021,Ibuprofen,Abnormal
+a.csv mIcHael dAVID phd,31,Male,O-,Asthma,2/17/2022,Penny Duncan,Craig-Fisher,Blue Cross,43431.55664,381,Emergency,2/20/2022,Paracetamol,Inconclusive
+a.csv CHerYL jACKsON,31,Female,O+,Obesity,9/9/2022,Jeffrey Sanders,"White, Roth Daniels and",Blue Cross,39708.57105,325,Elective,9/16/2022,Ibuprofen,Inconclusive
+a.csv ArtHuR DavIs,31,Male,A-,Diabetes,3/2/2023,Matthew Mcmillan DDS,Moon-Sexton,Aetna,18537.91276,216,Emergency,3/23/2023,Ibuprofen,Abnormal
+a.csv WyAtT HiGGiNs,31,Male,A-,Cancer,5/25/2023,Jamie Wood,PLC Beck,UnitedHealthcare,17800.00431,113,Elective,6/3/2023,Paracetamol,Normal
+a.csv JulIE BAkEr,31,Male,O-,Asthma,8/17/2022,Dawn Zimmerman,Ford-Cox,Cigna,26544.01817,495,Urgent,8/25/2022,Aspirin,Normal
+a.csv pAMeLA PaRsOnS,31,Male,A+,Hypertension,4/17/2023,Shawn Carter,Kim-Boyd,Cigna,21295.91046,397,Elective,5/14/2023,Lipitor,Abnormal
+a.csv Sabrina ROBleS,31,Male,AB+,Asthma,8/14/2019,Thomas Fuentes,Baker-Anderson,Aetna,21323.02932,220,Emergency,9/10/2019,Lipitor,Inconclusive
+a.csv anDREw MarTiNez,31,Male,O+,Hypertension,10/2/2020,Robert Ross,Nixon-Molina,Aetna,34730.36853,257,Urgent,10/31/2020,Ibuprofen,Abnormal
+a.csv TAnNer KiNG,31,Male,O+,Hypertension,6/19/2023,Nicholas Graves,Strong-Bell,Aetna,40840.60262,444,Emergency,7/7/2023,Lipitor,Inconclusive
+a.csv lIsa TaYloR,31,Male,O-,Diabetes,2/20/2020,Nicholas Gonzales,Perez Ltd,Cigna,8036.764623,135,Emergency,3/19/2020,Aspirin,Inconclusive
+a.csv Jill rIchMonD,31,Male,B-,Asthma,9/29/2020,William Rodriguez,"Boyd, Paul Sanders and",Medicare,23711.34117,326,Elective,10/5/2020,Ibuprofen,Abnormal
+a.csv GaRrEtT WEBer,31,Male,O+,Arthritis,8/28/2020,Michael Wells,"and Leonard Graham Bryant,",Blue Cross,35851.17447,340,Elective,9/6/2020,Aspirin,Abnormal
+a.csv aNtHoNy holMEs,31,Female,A-,Asthma,1/31/2020,Steven Warren,"and Moore Park Smith,",Aetna,46101.80371,308,Urgent,2/22/2020,Aspirin,Normal
+a.csv bROOkE wiLsOn,31,Male,A-,Arthritis,4/22/2022,Andrew Orozco,"Adkins, Logan and Johnson",Blue Cross,13069.80928,231,Elective,5/6/2022,Lipitor,Inconclusive
+a.csv maRTHA wILlIaMs,31,Female,O+,Diabetes,2/16/2023,Elizabeth Hunter,Group Garcia,Blue Cross,8531.063303,363,Elective,2/22/2023,Aspirin,Normal
+a.csv catHeRine joHnsoN,31,Male,A-,Hypertension,3/14/2022,Anthony Santana,May-Cox,Aetna,46308.64145,264,Urgent,3/20/2022,Lipitor,Normal
+a.csv RAchEl ROBinSON,31,Female,B+,Cancer,9/20/2019,Heather Wilson,Martinez-Nelson,Cigna,36198.80021,377,Urgent,9/23/2019,Penicillin,Abnormal
+a.csv LaURa GomEZ,31,Male,AB+,Cancer,9/24/2023,Donna Kelly,Inc Sanders,Aetna,9762.091519,481,Emergency,10/18/2023,Penicillin,Inconclusive
+a.csv derrIcK hERnaNDeZ,31,Male,B-,Diabetes,10/21/2019,Emily Riley,Rodriguez-Ross,UnitedHealthcare,46107.43438,137,Elective,11/17/2019,Lipitor,Inconclusive
+a.csv REBEcca dONAldsOn,31,Female,AB-,Asthma,4/20/2020,Brent Morris,"and Flores, Patterson Cabrera",Blue Cross,37259.13257,210,Urgent,5/20/2020,Ibuprofen,Abnormal
+a.csv DaRIus FLoYD,31,Male,AB+,Asthma,7/8/2019,Frank Rodriguez,Sons and Brandt,Cigna,40937.71509,363,Emergency,8/1/2019,Penicillin,Inconclusive
+a.csv lisA maLOnE,31,Male,O+,Hypertension,12/13/2021,Johnny Raymond,Barry-Barron,Aetna,20342.17526,402,Emergency,12/21/2021,Paracetamol,Inconclusive
+a.csv JAmeS kniGht,31,Male,AB-,Diabetes,12/12/2020,Michael Gregory,"Barrett and Hayes Contreras,",Aetna,44777.85601,183,Emergency,12/23/2020,Aspirin,Normal
+a.csv kEVIN hoOd,31,Female,B-,Obesity,3/10/2021,Edward Perez,Morse Group,UnitedHealthcare,42298.73247,160,Emergency,3/16/2021,Ibuprofen,Abnormal
+a.csv alexIS frANco,31,Female,A-,Arthritis,10/24/2021,Richard Thomas,"Snow and Stafford Warren,",Medicare,23556.55949,383,Emergency,10/31/2021,Paracetamol,Abnormal
+a.csv James goNzAlEs,31,Female,B+,Arthritis,12/25/2021,Cody Clark,Sherman-Bates,Aetna,49477.67039,228,Emergency,1/2/2022,Penicillin,Abnormal
+a.csv alBert MarTINez,31,Male,A-,Asthma,7/26/2021,Michael Cameron,Morgan-Higgins,Medicare,36714.40308,363,Emergency,8/11/2021,Ibuprofen,Normal
+a.csv JaMeS bUCK,31,Male,AB-,Obesity,12/16/2021,Adam Sims,Woods-Gibson,UnitedHealthcare,35344.42905,464,Emergency,12/30/2021,Paracetamol,Abnormal
+a.csv ChRIstINE hAneY,31,Male,B-,Asthma,5/12/2022,Edward Hernandez,"Carlson, Williams Olson and",Blue Cross,20165.72791,471,Urgent,6/6/2022,Ibuprofen,Normal
+a.csv JeFFery BailEY,31,Male,AB+,Arthritis,9/23/2020,Vincent Reyes,Blake and Sons,Medicare,14513.40946,491,Urgent,9/29/2020,Aspirin,Normal
+a.csv tHOMas pRIce,31,Female,AB-,Cancer,3/16/2024,Mckenzie Wallace,and Sons Rivas,Aetna,32250.28884,133,Urgent,3/31/2024,Penicillin,Abnormal
+a.csv TayLOr rusSo,31,Female,A-,Obesity,1/7/2021,Shannon Warren,Brown-Castro,Medicare,9507.376026,192,Emergency,1/27/2021,Lipitor,Inconclusive
+a.csv danny OWENS,31,Male,A-,Arthritis,2/14/2021,Diana Savage,"and Guerrero Arellano, Garcia",Blue Cross,42599.71655,245,Elective,3/2/2021,Aspirin,Abnormal
+a.csv joHN brOWN,31,Female,AB-,Asthma,8/19/2020,Mitchell Mcdaniel,Graham Ltd,Blue Cross,35991.03806,330,Emergency,9/1/2020,Ibuprofen,Inconclusive
+a.csv josePH prICe,31,Female,A+,Obesity,6/25/2022,Craig Collins,Rodriguez-Dudley,Aetna,40767.44835,286,Emergency,7/8/2022,Paracetamol,Inconclusive
+a.csv VIncENT HoUsTON,31,Male,A+,Asthma,7/5/2022,Aaron Garcia,Brown-Bell,Medicare,35305.65265,441,Elective,7/7/2022,Aspirin,Normal
+a.csv keNneTh lEvy,31,Female,A-,Asthma,3/28/2020,Alexander Villegas,Chapman Group,Blue Cross,45813.50507,135,Elective,3/30/2020,Penicillin,Normal
+a.csv aLIshA jOHnSON,31,Male,A+,Hypertension,10/27/2022,Morgan Ford,"and Herrera Blackburn Harper,",Cigna,7918.514917,270,Urgent,11/26/2022,Aspirin,Normal
+a.csv cyNthIa wIlliamS,31,Female,A-,Asthma,7/17/2019,Michael Cruz,"Cooper, Miller Cruz and",Aetna,17057.67882,359,Elective,7/21/2019,Aspirin,Normal
+a.csv CALEB SpeNCer,31,Male,B-,Diabetes,10/20/2019,Christina Davila,"and Bailey Jones Robinson,",UnitedHealthcare,7938.594887,289,Urgent,11/15/2019,Lipitor,Inconclusive
+a.csv NicHolaS peTers,31,Female,O-,Diabetes,5/28/2022,Ashley Perry,"Ponce and Nguyen, Evans",Aetna,19575.30445,424,Urgent,6/24/2022,Ibuprofen,Normal
+a.csv RicharD thomPSOn,31,Female,O-,Asthma,5/21/2020,George White,"and Gardner Shaw, Alexander",Medicare,10889.12494,425,Elective,6/1/2020,Lipitor,Abnormal
+a.csv KYlE doylE,31,Male,O+,Hypertension,8/9/2020,Jessica Hill,"Wise Scott, Ramirez and",Cigna,129.4313604,245,Elective,8/18/2020,Lipitor,Abnormal
+a.csv laURa Sims,31,Female,A+,Asthma,2/13/2023,Angel Gonzalez,Tucker-Andrews,Blue Cross,25923.53613,226,Elective,3/7/2023,Ibuprofen,Inconclusive
+a.csv nANcY pAteL,31,Female,A-,Hypertension,12/25/2021,Justin Young,"and Lee, Diaz Lewis",UnitedHealthcare,39930.51292,333,Elective,1/4/2022,Paracetamol,Normal
+a.csv DavID evaNs,31,Male,B-,Cancer,11/7/2021,Dustin Brown,"and Bautista Webb, Wilson",Blue Cross,36352.47045,217,Urgent,11/19/2021,Lipitor,Inconclusive
+a.csv tamMY MoRGAn,31,Male,B-,Cancer,9/23/2021,Matthew Klein,Reynolds Sons and,Aetna,25674.46451,327,Elective,10/7/2021,Paracetamol,Inconclusive
+a.csv TROY velaSQUEz,31,Male,AB-,Obesity,8/13/2021,Brandi Mendoza,Thompson-Wyatt,UnitedHealthcare,32799.49583,135,Emergency,9/2/2021,Penicillin,Normal
+a.csv DR. CaRlA oconnELL,31,Male,O+,Asthma,2/11/2024,Shane Johnson,Harding-Friedman,Cigna,20741.41003,415,Emergency,3/12/2024,Ibuprofen,Normal
+a.csv stepHeN hOlMEs,31,Male,O+,Obesity,1/26/2024,Danielle Krause,Lewis-Steele,Medicare,38813.94683,158,Urgent,2/24/2024,Aspirin,Abnormal
+a.csv Nathan CUNNINghAm,31,Male,B-,Arthritis,3/18/2024,Morgan Mclaughlin,"and Sparks, Simmons Miles",Cigna,15691.97025,374,Elective,3/25/2024,Ibuprofen,Inconclusive
+a.csv NOah jOHNSoN,31,Female,O-,Cancer,9/16/2020,Joseph Morgan,"Stuart Wolf and Clark,",Blue Cross,36849.55397,125,Urgent,9/30/2020,Paracetamol,Abnormal
+a.csv KaRen WIllIAMS,31,Female,AB-,Asthma,10/7/2021,Danny French,Smith-Cannon,Cigna,-407.8008225,494,Emergency,10/15/2021,Aspirin,Normal
+a.csv DaLE RoBERtS,31,Male,A+,Cancer,12/1/2019,Laura Gregory,Hill and Sons,Cigna,25686.88184,187,Emergency,12/30/2019,Lipitor,Normal
+a.csv DAwn ZAMora,31,Female,B+,Diabetes,9/18/2023,Michael Page,Finley-Jackson,Blue Cross,38967.82274,263,Emergency,9/30/2023,Penicillin,Normal
+a.csv HeLEN HAwkins,31,Female,A-,Cancer,4/25/2020,Michael Underwood,Coleman-Bell,UnitedHealthcare,44345.3624,308,Emergency,5/9/2020,Paracetamol,Inconclusive
+a.csv matHEW cALHOun,31,Female,O+,Asthma,10/21/2023,Victor Sanchez,"and Torres Johnson Tran,",Blue Cross,30263.98426,288,Urgent,10/25/2023,Paracetamol,Normal
+a.csv mOLLy HAas,31,Male,A+,Hypertension,12/23/2022,Leonard Mccann,"Scott, and Moore Kim",Medicare,42998.807,494,Emergency,1/21/2023,Paracetamol,Normal
+a.csv jUlia aLvaREZ mD,31,Male,O-,Cancer,11/12/2019,Joyce Hensley,"Jones, and Obrien Pearson",Cigna,40772.20319,365,Emergency,11/23/2019,Aspirin,Normal
+a.csv DaViD tURNEr,31,Female,AB-,Cancer,2/7/2020,Richard Jones,"Johnson Perkins Chapman, and",Aetna,9571.263477,333,Elective,2/13/2020,Ibuprofen,Abnormal
+a.csv CYNthiA haRT,31,Male,O-,Cancer,4/19/2024,Paul Evans,Holloway Group,Medicare,18849.70746,323,Urgent,5/18/2024,Penicillin,Inconclusive
+a.csv wilLIAm GuTIeRREZ,31,Female,A-,Diabetes,4/28/2024,Jeff Moore,"Flores Martinez and Hughes,",Blue Cross,25503.80865,444,Elective,5/2/2024,Ibuprofen,Inconclusive
+a.csv BeNjaMIn mAta,31,Male,B+,Arthritis,6/5/2020,David Morrow,and Pope Sons,UnitedHealthcare,27193.10968,393,Emergency,6/27/2020,Paracetamol,Inconclusive
+a.csv jAmes CHAveZ,31,Male,A-,Asthma,9/6/2023,Joshua Mcdowell,Group David,Aetna,7708.907438,393,Emergency,10/4/2023,Lipitor,Abnormal
+a.csv LAWrEncE HARRiS,31,Male,B+,Arthritis,12/13/2021,Nichole Keller,Lee LLC,Blue Cross,18566.18499,175,Elective,12/22/2021,Ibuprofen,Inconclusive
+a.csv julIE matHEws,31,Male,A+,Arthritis,5/26/2022,James Harris,Delgado PLC,Blue Cross,28582.21017,480,Emergency,6/3/2022,Penicillin,Normal
+a.csv elleN GiLes,31,Male,O+,Hypertension,1/18/2020,Natasha Jackson,"Lowe and Stewart, Gould",Medicare,25360.49025,290,Emergency,2/17/2020,Paracetamol,Abnormal
+a.csv lUCAS AlvarEZ,31,Female,A+,Diabetes,3/7/2021,Cheryl Hays,"Villanueva, Gill and Mullins",Aetna,19784.71191,316,Elective,3/15/2021,Ibuprofen,Inconclusive
+a.csv victOriA COnWAy,31,Male,B-,Cancer,10/31/2023,Barbara Garcia,Jimenez-White,Blue Cross,45807.73026,226,Emergency,11/22/2023,Ibuprofen,Abnormal
+a.csv douGlAS MOSs,31,Male,AB+,Arthritis,6/29/2023,Gary Mccarthy,Sons and Barnes,Aetna,6939.774334,493,Emergency,7/16/2023,Aspirin,Normal
+a.csv cOdy PACE,31,Female,A+,Cancer,10/3/2021,Michele Park,Allison Ltd,Aetna,38256.43933,227,Elective,10/26/2021,Penicillin,Abnormal
+a.csv KristeN zAVALA,31,Female,B+,Diabetes,3/20/2021,Joseph Ray,Ballard-Hancock,Blue Cross,8567.087787,146,Emergency,4/1/2021,Lipitor,Abnormal
+a.csv ROBerT RUssELL,31,Male,AB-,Arthritis,12/2/2019,Jimmy Anderson,"Howard Jackson, and Johnson",UnitedHealthcare,8485.801431,430,Elective,12/8/2019,Ibuprofen,Inconclusive
+a.csv FRaNcIS bEASLey,31,Male,AB+,Diabetes,7/11/2022,Robert Scott,Russell-Arias,Blue Cross,23008.3672,443,Emergency,8/5/2022,Aspirin,Abnormal
+a.csv GLOrIa pOpe,31,Female,B-,Obesity,5/3/2023,Zachary Davenport,"and Davis, Young Chambers",UnitedHealthcare,47174.80748,159,Emergency,5/29/2023,Ibuprofen,Inconclusive
+a.csv kImberLy houSe,31,Male,B-,Asthma,8/25/2022,Mrs. Susan Shepherd,PLC Jones,Medicare,42318.48152,207,Urgent,8/28/2022,Paracetamol,Inconclusive
+a.csv jOANnE wIlSon,31,Male,B+,Obesity,9/16/2022,Amber Clayton,Chen-Black,Blue Cross,39000.85872,259,Elective,10/7/2022,Lipitor,Abnormal
+a.csv StEVEn HaRRis,31,Female,AB-,Diabetes,1/9/2021,Joanne Short,Chavez PLC,Blue Cross,10459.19091,196,Elective,1/10/2021,Paracetamol,Inconclusive
+a.csv aNDrEA AdaMS,31,Female,B+,Cancer,10/31/2022,Dr. Gina Horton,Group Johnson,Blue Cross,10943.1805,227,Urgent,11/12/2022,Ibuprofen,Abnormal
+a.csv AmAnda HErrErA,31,Female,AB+,Obesity,9/1/2020,Amy Patel,Rodriguez-Cameron,UnitedHealthcare,33606.09859,164,Elective,9/25/2020,Aspirin,Inconclusive
+a.csv eliJAH SiLvA,31,Male,A+,Diabetes,2/9/2020,Heather Yu,Turner-Gomez,Cigna,17663.18034,130,Elective,3/4/2020,Penicillin,Inconclusive
+a.csv pAtRick LawrEnCe,31,Male,A-,Hypertension,9/11/2023,Randall Harris,Inc Aguilar,Cigna,15385.09845,145,Emergency,9/13/2023,Paracetamol,Inconclusive
+a.csv BRIAN HINTON,31,Male,B+,Cancer,11/25/2023,Adam Bradshaw,Berry LLC,Cigna,4955.108271,449,Elective,12/7/2023,Penicillin,Normal
+a.csv sHelLy SMiTh,31,Male,A+,Diabetes,7/6/2019,Kevin Lynch,Smith Inc,Blue Cross,21676.74951,239,Urgent,7/15/2019,Lipitor,Abnormal
+a.csv TraCEY bErger,31,Male,AB+,Hypertension,9/8/2023,Beth Klein,"Blair, Johnson and Roberts",Cigna,15580.90724,476,Elective,9/28/2023,Penicillin,Inconclusive
+a.csv AMY KEllY,31,Female,AB-,Hypertension,2/14/2024,Laura Flowers,Allen Group,Cigna,46558.85317,128,Elective,3/8/2024,Ibuprofen,Inconclusive
+a.csv kimBERLY fLorEs,31,Male,O-,Hypertension,5/26/2019,Keith Cantu,Roman-Guzman,Medicare,32783.97796,214,Urgent,6/16/2019,Penicillin,Inconclusive
+a.csv eliZABeth kING,31,Female,A+,Diabetes,4/17/2022,Brett Smith MD,"James Watson, Ramirez and",Medicare,8416.775649,388,Emergency,5/4/2022,Penicillin,Abnormal
+a.csv kELlY Adkins,31,Male,A+,Cancer,8/19/2020,John Wolfe,"and Clark Maddox Hamilton,",UnitedHealthcare,15586.75282,257,Elective,8/26/2020,Ibuprofen,Normal
+a.csv chArleS braDLEY,31,Female,AB-,Diabetes,7/30/2022,Connie Lynch,Group Mcdonald,Blue Cross,42858.0562,473,Emergency,8/24/2022,Paracetamol,Abnormal
+a.csv JEROME bergeR,31,Female,A-,Asthma,11/13/2023,John Jones,"and Scott, Rodriguez Nguyen",Blue Cross,33888.25116,379,Urgent,11/16/2023,Lipitor,Normal
+a.csv StEvEN lOng,31,Male,AB+,Diabetes,10/5/2019,Misty Beltran,Torres-Anthony,Medicare,29953.29336,382,Emergency,10/20/2019,Paracetamol,Abnormal
+a.csv hERbErT COx,31,Female,AB-,Obesity,2/17/2023,Robert Jordan,Group Frye,Medicare,5975.378446,358,Emergency,2/21/2023,Lipitor,Normal
+a.csv Mr. maTTHEW weAVEr,31,Male,AB+,Asthma,4/24/2021,Joshua Burch,"Jones Robinson Jenkins, and",Medicare,37589.62725,206,Urgent,5/19/2021,Ibuprofen,Normal
+a.csv pHILliP combs,31,Male,A+,Diabetes,10/14/2022,Jamie Best,"and Smith, Wood Mendoza",Aetna,40102.8276,399,Elective,10/22/2022,Aspirin,Inconclusive
+a.csv ANDrEw bUCKley Dds,31,Male,B-,Cancer,11/19/2019,Kimberly Paul,"Ramirez Cook Caldwell, and",Aetna,39312.07969,422,Elective,12/11/2019,Lipitor,Normal
+a.csv dAvID LANE,31,Male,B+,Asthma,9/8/2022,Wayne Love,"and Sweeney, Black Richards",Aetna,27855.28986,380,Urgent,9/30/2022,Lipitor,Abnormal
+a.csv brENDA bANKs,31,Female,O+,Hypertension,2/14/2024,Adam Waller,"Baldwin Skinner and Berger,",UnitedHealthcare,20173.58597,484,Elective,2/23/2024,Ibuprofen,Inconclusive
+a.csv MrS. mEgaN roBErTS,31,Female,AB+,Hypertension,10/6/2019,John Martin,Ltd Porter,Medicare,14838.52694,286,Urgent,10/25/2019,Lipitor,Abnormal
+a.csv paUl bLack,31,Male,AB-,Obesity,9/12/2022,Bryan Holt,"and May, Evans Murillo",Aetna,26941.98587,224,Urgent,10/11/2022,Ibuprofen,Inconclusive
+a.csv EDwARd mclEan,31,Male,AB+,Hypertension,12/16/2019,Melanie Banks,"and Lozano Hill Moore,",Aetna,18750.02859,256,Elective,1/11/2020,Paracetamol,Inconclusive
+a.csv MiCHael booTH,31,Male,B-,Diabetes,2/18/2023,Steven Green,Campbell Group,UnitedHealthcare,23322.6767,231,Urgent,3/1/2023,Penicillin,Inconclusive
+a.csv sTaCEy Ryan,31,Male,O+,Cancer,9/7/2020,Mary Sanchez,Austin-Anderson,Cigna,41927.58908,286,Elective,9/28/2020,Paracetamol,Normal
+a.csv MELiNdA saNTiAGo,31,Female,AB-,Asthma,1/24/2022,Laura Oliver,LLC Perry,UnitedHealthcare,13734.06203,243,Urgent,1/26/2022,Ibuprofen,Normal
+a.csv LAuRA marTINEz,31,Female,A-,Diabetes,12/4/2019,Kristine Brandt,Gutierrez-Lopez,UnitedHealthcare,36342.33323,372,Elective,12/11/2019,Penicillin,Abnormal
+a.csv raNDy daNielS,31,Female,AB-,Hypertension,9/25/2021,Katherine Daniels,Cox PLC,Aetna,9134.916904,258,Urgent,10/3/2021,Penicillin,Normal
+a.csv suZAnnE CaRTER,31,Female,O-,Asthma,4/11/2020,Donald Singh,Smith-Morris,Aetna,23292.40085,496,Emergency,4/25/2020,Paracetamol,Normal
+a.csv tRIStaN fARMEr,31,Female,AB-,Diabetes,1/12/2021,Ruth Newman,"Bowen Clark and Boyle,",UnitedHealthcare,44723.0972,205,Urgent,2/9/2021,Penicillin,Normal
+a.csv MaUricE paCE,31,Female,O+,Arthritis,3/6/2021,Ashley Murphy,Turner Group,Medicare,43325.57592,294,Elective,3/20/2021,Penicillin,Abnormal
+a.csv kRisTY kirby,31,Male,O-,Obesity,3/21/2020,Maureen Newman,Ruiz-Doyle,Cigna,45725.8636,132,Urgent,4/4/2020,Aspirin,Inconclusive
+a.csv dAViD waGneR,31,Female,A-,Diabetes,1/12/2022,Vincent Walker,Smith-Wilson,UnitedHealthcare,18528.90016,284,Urgent,1/23/2022,Paracetamol,Abnormal
+a.csv holly guTiERrEZ,31,Male,A-,Arthritis,4/30/2020,Tiffany Gutierrez,"Munoz and Clark, Moses",Cigna,22669.96336,390,Emergency,5/26/2020,Ibuprofen,Normal
+a.csv AshlEY mIllER,31,Male,B+,Cancer,1/18/2023,Charles Dixon,LLC Singleton,Cigna,38563.51205,399,Emergency,2/8/2023,Ibuprofen,Inconclusive
+a.csv bILly PERrY,31,Female,A-,Cancer,2/11/2023,Mary Ramirez,"Townsend Bowen and Hardy,",Medicare,8971.350677,106,Urgent,3/7/2023,Ibuprofen,Normal
+a.csv pAtRIcIa FiSHeR Dds,31,Male,AB-,Cancer,1/30/2020,Amy Warner,Townsend-Hayes,Cigna,31620.49383,299,Emergency,2/6/2020,Aspirin,Inconclusive
+a.csv JONaTHan waRD,31,Female,AB+,Obesity,2/13/2024,Deborah Lewis,Allen-Gomez,Aetna,47988.08462,286,Emergency,3/13/2024,Penicillin,Abnormal
+a.csv cHRiSTopher mArtIn,31,Female,O-,Obesity,8/11/2019,Donna Ramirez,"Evans Griffin, and Taylor",Blue Cross,33216.05818,311,Urgent,8/27/2019,Aspirin,Abnormal
+a.csv STEPhaniE JacKSOn,31,Female,O+,Asthma,12/11/2019,Krystal Larsen,King-Williams,Blue Cross,1793.368526,436,Emergency,12/16/2019,Paracetamol,Normal
+a.csv Tracy WiLLIAms,31,Male,AB-,Arthritis,5/4/2020,Christine Davis,PLC Vargas,Aetna,13217.7526,180,Urgent,5/18/2020,Aspirin,Normal
+a.csv Kelly CoNway,31,Male,O+,Hypertension,10/30/2020,Karen Zamora,Blair-Tucker,Blue Cross,23902.89645,138,Elective,11/9/2020,Paracetamol,Inconclusive
+a.csv PAul gOodMaN,31,Female,A-,Arthritis,6/13/2020,Brian Goodman,Bryant Ltd,Medicare,12031.75724,190,Urgent,6/30/2020,Ibuprofen,Abnormal
+a.csv MrS. meLISsA wALtErs,31,Female,O+,Obesity,2/27/2022,Joel Miller,"Campbell Johns and Alexander,",Cigna,12018.36842,231,Urgent,3/20/2022,Aspirin,Normal
+a.csv jeRry WoodwarD,31,Female,A-,Diabetes,3/14/2021,Kelsey Owen,"Chavez Wood Vargas, and",Cigna,11856.13879,311,Emergency,3/22/2021,Penicillin,Normal
+a.csv CyNthiA CUMMINGS,31,Female,A+,Obesity,9/2/2021,Jesse Ramsey,Group Jordan,Cigna,12078.98182,188,Emergency,9/4/2021,Paracetamol,Abnormal
+a.csv HEAtHeR dURan,31,Female,B+,Diabetes,8/24/2022,John Baker,"Ward, Cochran and Castro",Cigna,38792.59976,247,Elective,9/11/2022,Aspirin,Abnormal
+a.csv dENise ELliOTt,31,Male,AB-,Asthma,10/1/2020,Anthony Nelson DDS,LLC Robinson,Medicare,30039.78884,147,Urgent,10/22/2020,Aspirin,Normal
+a.csv dEBOrAh MeyER,31,Female,O+,Arthritis,10/26/2019,Bonnie Miller,Maldonado Ltd,UnitedHealthcare,30415.83207,211,Urgent,11/18/2019,Penicillin,Abnormal
+a.csv caseY StephEnSoN,31,Female,A-,Obesity,4/2/2023,Scott Kane,Meyer Group,Blue Cross,41492.38306,480,Urgent,5/2/2023,Lipitor,Inconclusive
+a.csv Lindsay rIdDlE,31,Female,B+,Cancer,10/3/2020,Stephen Baker,Khan-Fisher,UnitedHealthcare,23611.2497,283,Elective,10/28/2020,Aspirin,Inconclusive
+a.csv gaRRett JohNson,31,Female,B+,Cancer,8/23/2021,Barbara Ibarra,Garrison-Collier,Aetna,39781.02434,272,Emergency,9/11/2021,Ibuprofen,Normal
+a.csv mR. BrANdON CabRERA MD,31,Female,A-,Arthritis,4/20/2021,Mr. Henry Fleming,Perkins-Johnson,Blue Cross,3803.881534,431,Elective,5/10/2021,Aspirin,Inconclusive
+a.csv ErIca GilMORe,31,Male,A+,Asthma,10/1/2021,Manuel Fritz,"Keith and Smith Hernandez,",Cigna,40965.38855,275,Elective,10/14/2021,Lipitor,Normal
+a.csv PauL MoRrIS,31,Male,O+,Hypertension,7/22/2023,Kathleen Rogers,Villarreal Sons and,Medicare,17968.76129,351,Urgent,7/23/2023,Paracetamol,Inconclusive
+a.csv dAniELlE JOneS,31,Male,B-,Asthma,5/16/2023,Allison Weaver,Lucas-Silva,Medicare,4685.452105,114,Urgent,6/1/2023,Paracetamol,Normal
+a.csv ElIZabeth FloREs,31,Male,AB-,Arthritis,1/29/2022,Nicholas Lara,Morales-Mendez,UnitedHealthcare,22566.95491,230,Urgent,2/17/2022,Paracetamol,Inconclusive
+a.csv BRIAN raMos,31,Female,O+,Diabetes,6/16/2019,Carolyn Santiago,Hernandez-Valenzuela,Medicare,15867.09848,188,Emergency,7/1/2019,Paracetamol,Inconclusive
+a.csv stEPhEn thompSoN,31,Female,B+,Asthma,4/10/2023,Christopher Morris,Ramirez-Hunter,Aetna,13438.76805,280,Urgent,4/28/2023,Penicillin,Inconclusive
+a.csv DAVid RODRiGUez,31,Male,B+,Arthritis,6/5/2021,Justin Murphy,Maynard-Duffy,Blue Cross,39691.87682,328,Emergency,6/24/2021,Paracetamol,Abnormal
+a.csv KaYlEE rODriGuEz,31,Female,AB+,Asthma,6/12/2020,John Collins,"Perez, Wang and Alexander",Cigna,38687.69875,280,Elective,7/4/2020,Penicillin,Normal
+a.csv KyLE barNETt,31,Female,A-,Cancer,10/17/2020,Timothy Martin,Murphy-Bowman,Aetna,24501.32975,185,Emergency,10/19/2020,Lipitor,Inconclusive
+a.csv ALaN GAiNes,31,Male,O+,Diabetes,8/17/2020,Bobby Jones,"Carrillo, Weaver and Bean",Cigna,17537.49799,206,Emergency,8/20/2020,Aspirin,Normal
+a.csv JerEMY wRIght,31,Female,O-,Cancer,4/21/2021,Adrienne Barry,"Wood, Lynch Smith and",UnitedHealthcare,675.3897857,394,Elective,5/12/2021,Ibuprofen,Abnormal
+a.csv SARAH mccONneLl,31,Female,B+,Arthritis,2/24/2020,Andrea Cooper,"Rivera Michael, and Cline",Blue Cross,32678.98344,209,Elective,2/27/2020,Penicillin,Abnormal
+a.csv TiMotHy aLLEn,31,Male,AB+,Hypertension,1/25/2020,Nathan Stephens,Galloway Inc,Medicare,48246.78125,350,Elective,2/14/2020,Lipitor,Abnormal
+a.csv KrIstIN FiTZgeRaLD,31,Male,AB+,Cancer,3/5/2023,William Harrison,Wong-Freeman,UnitedHealthcare,10591.94725,351,Urgent,3/20/2023,Penicillin,Normal
+a.csv ALan MaRtInez,31,Male,O+,Asthma,3/6/2020,Danielle Turner,Bond-Bradley,Blue Cross,45976.37744,416,Urgent,3/20/2020,Lipitor,Inconclusive
+a.csv JeSSIcA DiCkeRsoN,31,Male,AB-,Diabetes,7/9/2021,Melanie Robbins,Group Wright,UnitedHealthcare,25093.12209,400,Emergency,7/22/2021,Penicillin,Inconclusive
+a.csv thoMas jEnKiNS,31,Female,B-,Obesity,6/7/2020,Anthony Page,Gomez-Sampson,Aetna,32316.35664,128,Urgent,6/21/2020,Paracetamol,Normal
+a.csv AnDreW calLaHAn,31,Female,B-,Obesity,7/4/2021,Michael Johnson,Inc Torres,Aetna,41514.95824,222,Elective,7/25/2021,Aspirin,Normal
+a.csv Anna edwARDs,31,Female,B-,Obesity,10/3/2021,Erin Thomas,Gibbs-Alvarez,Cigna,37176.73174,252,Elective,10/15/2021,Paracetamol,Abnormal
+a.csv JosHUA gIBsON,31,Female,O+,Obesity,12/1/2020,Jackie Perez,"Wilson, and Swanson Gomez",Cigna,19435.53412,176,Elective,12/16/2020,Aspirin,Abnormal
+a.csv ADAM DAY,31,Male,B-,Arthritis,10/28/2023,Brooke Romero,"and Miller Clark Evans,",Aetna,31023.79102,287,Elective,11/14/2023,Penicillin,Inconclusive
+a.csv EdwaRd HEnRY,31,Male,O+,Cancer,5/19/2023,Lisa Stephenson,Snyder-Carr,Blue Cross,46397.28225,276,Elective,6/7/2023,Aspirin,Normal
+a.csv bRiaN LANE,31,Male,AB-,Arthritis,7/13/2021,Michael Watkins,Phillips LLC,Medicare,28830.6969,265,Urgent,7/26/2021,Aspirin,Abnormal
+a.csv jILl Aguilar,31,Female,AB-,Arthritis,9/20/2023,Robert Decker,"Richards Juarez and Smith,",UnitedHealthcare,41363.40063,164,Emergency,10/20/2023,Lipitor,Normal
+a.csv ASHleY gaRciA,31,Male,AB+,Obesity,5/26/2022,Tammy King,"Baker and Hamilton Bonilla,",Aetna,32971.58176,141,Elective,5/30/2022,Aspirin,Normal
+a.csv jUSTin gONzALez,31,Female,A-,Asthma,2/18/2020,Annette Craig,"Fisher Stevens, and Bailey",Cigna,46304.14363,291,Emergency,3/6/2020,Penicillin,Inconclusive
+a.csv XaVieR sTOkEs,31,Female,AB-,Arthritis,8/16/2020,Marvin Franklin,King-Ramos,Blue Cross,41149.87531,259,Elective,9/12/2020,Paracetamol,Normal
+a.csv mOnica gilbeRT,31,Female,A-,Obesity,11/7/2021,Keith Medina,"Wood and Young Vega,",Cigna,32569.70966,317,Urgent,11/28/2021,Ibuprofen,Abnormal
+a.csv Tony JOSePH,31,Male,AB-,Diabetes,2/20/2021,Cassandra Parks,Brown-Hess,Aetna,1853.42927,197,Emergency,3/22/2021,Ibuprofen,Inconclusive
+a.csv jaMeS yOuNg,31,Male,AB-,Asthma,1/17/2024,Barry Jones,"Campos, and Ramirez Walters",Cigna,47259.82915,406,Elective,1/28/2024,Lipitor,Inconclusive
+a.csv joanNe WhItE,31,Male,A-,Arthritis,11/30/2021,Troy Arnold,Nelson LLC,Aetna,4033.205988,498,Elective,12/20/2021,Ibuprofen,Inconclusive
+a.csv SaRAh fLoyd,31,Male,A+,Cancer,1/8/2020,Lori Wilson,"Lara and Dixon, Morris",Medicare,48839.47076,308,Urgent,1/28/2020,Aspirin,Normal
+a.csv MIsTY hARrIs,31,Female,O+,Asthma,10/12/2023,Alyssa Dyer,"Brown and Cook, Vincent",Blue Cross,45144.57657,471,Urgent,11/3/2023,Paracetamol,Normal
+a.csv ROnALD jeNkins,31,Female,B-,Cancer,9/1/2023,Laura Garcia,Miller-Zhang,Aetna,20306.47386,467,Urgent,9/15/2023,Ibuprofen,Normal
+a.csv casSaNdRa mCcaLL,31,Male,O+,Obesity,10/30/2023,Diane Clark,PLC Perkins,Medicare,36574.79793,266,Urgent,11/21/2023,Penicillin,Inconclusive
+a.csv mIcHAEl jacKsON,31,Male,AB+,Asthma,11/26/2019,Jennifer Hanson,"and Robinson Jones Harris,",UnitedHealthcare,22539.8128,313,Emergency,12/25/2019,Aspirin,Abnormal
+a.csv aNdrew Jimenez,31,Female,B-,Obesity,1/11/2021,Adrian Smith,"Newman and Maddox, Jones",Blue Cross,49138.33179,166,Elective,2/7/2021,Ibuprofen,Inconclusive
+a.csv ChrISTINa nguYeN,31,Female,A-,Hypertension,10/11/2022,Amber Mcgee,Williams-Ward,Aetna,8263.245777,253,Elective,10/28/2022,Aspirin,Inconclusive
+a.csv TOnyA HUYnH,31,Male,B-,Asthma,7/28/2021,Emily Robbins,"Thompson and Phillips, Miller",Aetna,44828.22907,245,Urgent,8/22/2021,Penicillin,Inconclusive
+a.csv DoNaLd WILliams,31,Male,B-,Hypertension,7/2/2022,Shane Rodriguez,Brooks Ltd,Aetna,48922.87668,492,Elective,7/13/2022,Penicillin,Abnormal
+a.csv SeAN JEnSEN,31,Female,B-,Obesity,12/7/2022,Maria Gardner,Miller-Young,Blue Cross,21888.38548,157,Urgent,1/5/2023,Paracetamol,Normal
+a.csv AShLey WooDS,31,Male,O+,Arthritis,11/22/2021,Tracey Johnson,"Brown Torres and Foster,",Cigna,24938.39274,198,Emergency,12/5/2021,Aspirin,Abnormal
+a.csv trAcY GRAy,31,Male,B+,Hypertension,5/28/2022,Michelle Hoover,Johnson Ltd,Medicare,38800.65735,387,Urgent,5/30/2022,Paracetamol,Inconclusive
+a.csv george BakEr,31,Female,AB-,Arthritis,8/11/2020,Stanley Clark,"Edwards and Olson, Villanueva",UnitedHealthcare,2511.90684,199,Elective,9/2/2020,Aspirin,Inconclusive
+a.csv bRAndy MaRtin,31,Male,A-,Obesity,4/29/2021,Margaret Adams,Sons Davis and,Cigna,33702.67409,411,Emergency,5/26/2021,Penicillin,Inconclusive
+a.csv ANNA duARTE,31,Female,AB-,Diabetes,10/14/2021,David Johnson,"Lambert Joseph, Davis and",Blue Cross,7030.310987,387,Emergency,10/15/2021,Aspirin,Abnormal
+a.csv JAmiE rObERsoN,31,Female,B-,Arthritis,7/18/2020,Alison Brennan,"Powers and Chandler, King",Blue Cross,20307.444,206,Elective,8/14/2020,Ibuprofen,Abnormal
+a.csv mIcHeLlE beArD,31,Female,AB+,Hypertension,2/20/2020,Richard Mcguire,Jones-Hester,Aetna,3202.043639,368,Emergency,3/16/2020,Penicillin,Inconclusive
+a.csv eVelyN DAy,31,Male,O-,Arthritis,8/2/2020,Miss Marissa Hernandez MD,PLC Simmons,Aetna,45580.3125,340,Urgent,8/4/2020,Penicillin,Abnormal
+a.csv CHRIsTINA SLoAN,31,Female,B-,Arthritis,1/10/2020,Ricky Wilson,"Rowe Boone, and Ward",UnitedHealthcare,13165.42915,361,Urgent,1/24/2020,Ibuprofen,Inconclusive
+a.csv richARD mOORE,31,Female,B+,Asthma,5/17/2020,Melissa Velazquez,Brown-Romero,Medicare,23840.80977,424,Urgent,5/30/2020,Penicillin,Normal
+a.csv shawn PhIllIps,31,Male,A-,Obesity,11/20/2022,Tiffany Skinner,"Barnes and Ramsey, Carter",Blue Cross,48684.13427,479,Urgent,11/25/2022,Ibuprofen,Normal
+a.csv jERry TrUjiLLo,31,Female,O+,Arthritis,6/3/2023,Janice Davis,"Mullins James and Francis,",Blue Cross,5080.168932,102,Emergency,6/28/2023,Paracetamol,Normal
+a.csv EdWArD bARNES,31,Male,A-,Arthritis,5/8/2020,George Ramirez,Jones-Brown,Cigna,3337.734248,233,Emergency,5/29/2020,Aspirin,Inconclusive
+a.csv scott gatES,31,Male,B+,Obesity,12/18/2023,Evan Martinez,Carey-Lopez,Aetna,49369.93994,125,Elective,1/16/2024,Ibuprofen,Normal
+a.csv ashLey HuNT,31,Female,O+,Hypertension,10/15/2020,Angela Ferguson,Fuller LLC,Blue Cross,3811.132058,179,Urgent,10/24/2020,Penicillin,Normal
+a.csv mARy caSTIllO,31,Male,AB+,Cancer,8/11/2019,Marilyn Baldwin DVM,"Williams and Dean Morrison,",Medicare,10983.90913,168,Urgent,8/19/2019,Penicillin,Inconclusive
+a.csv rICKY huNt,31,Female,O+,Diabetes,12/5/2022,Philip Patterson,King-Smith,Aetna,29520.62683,123,Emergency,12/21/2022,Penicillin,Abnormal
+a.csv BReTt Baker,31,Male,A+,Diabetes,6/1/2023,Christopher Hernandez,Miller-Harvey,Cigna,9551.057691,284,Emergency,6/19/2023,Lipitor,Inconclusive
+a.csv keVin CLArk,31,Male,AB-,Asthma,11/24/2022,Joseph Cortez,Hull-Barnett,Cigna,35283.1947,256,Elective,12/21/2022,Ibuprofen,Inconclusive
+a.csv PAIge mOrRiSOn,31,Male,B-,Hypertension,10/4/2020,Randall Liu,Gallegos-Doyle,Cigna,3603.578559,283,Emergency,11/1/2020,Paracetamol,Abnormal
+a.csv ChRistInA COrTeZ,31,Male,AB+,Obesity,10/25/2020,Joseph Ayala,"and Clark, Curry Sweeney",Medicare,24726.03811,169,Urgent,11/16/2020,Aspirin,Normal
+a.csv aMAnDA sCHUlTz,31,Male,B+,Hypertension,2/10/2023,Hunter Johnson,PLC Gutierrez,Medicare,43830.22927,358,Urgent,3/5/2023,Paracetamol,Inconclusive
+a.csv jAmeS martINEZ,31,Male,B+,Arthritis,1/17/2022,Melinda Mccarthy,Parker-Adams,Aetna,39437.81876,457,Elective,1/28/2022,Aspirin,Inconclusive
+a.csv TrACy NGUYEN,31,Male,A+,Diabetes,7/13/2023,Derrick Klein,Gutierrez Inc,Aetna,13406.4311,150,Urgent,7/29/2023,Paracetamol,Normal
+a.csv michAEl THOmpson,31,Female,B-,Diabetes,7/23/2023,Lori Meyer,"and Campos, Crosby Zhang",Blue Cross,19431.09592,147,Urgent,8/5/2023,Paracetamol,Inconclusive
+a.csv BRiAn riCHards,31,Female,A-,Hypertension,12/31/2022,Lisa Burns,LLC Hamilton,Aetna,30367.79878,316,Urgent,1/12/2023,Ibuprofen,Inconclusive
+a.csv kATHLeEn ferGUsOn,31,Male,AB+,Diabetes,5/31/2021,Mrs. Ashley Lopez,Anderson PLC,Medicare,17266.01888,307,Elective,6/20/2021,Ibuprofen,Inconclusive
+a.csv LauREN baRBEr,31,Female,O+,Obesity,10/11/2021,Kristina Torres,Cardenas LLC,Aetna,34742.97079,468,Urgent,11/6/2021,Paracetamol,Normal
+a.csv wenDy Lopez,31,Female,A-,Diabetes,12/21/2020,Deanna Stewart MD,Fisher-Cox,Medicare,14569.98368,170,Elective,12/22/2020,Aspirin,Normal
+a.csv LAUrIE ALleN,31,Male,A+,Diabetes,6/22/2021,Dean Peters,Velasquez-Garrison,Cigna,28533.9579,463,Urgent,6/26/2021,Ibuprofen,Normal
+a.csv mArY DUNn,31,Female,AB-,Obesity,2/4/2021,Ann Carrillo,Orr-Oneal,UnitedHealthcare,30369.2518,368,Urgent,3/6/2021,Aspirin,Normal
+a.csv carlos flEtcHEr,31,Female,O+,Hypertension,12/15/2022,Daniel Ramirez,"Ellis Payne Roberson, and",Aetna,12893.38312,193,Urgent,12/29/2022,Lipitor,Normal
+a.csv dONNa mitcHell,31,Male,A-,Arthritis,1/12/2021,Shawn Bell,"Banks Cole Michael, and",Aetna,28288.96816,153,Emergency,2/6/2021,Paracetamol,Normal
+a.csv FELIcIA fRanKliN,31,Female,AB-,Arthritis,2/23/2024,Amber Davis,and Sons Rowe,Medicare,30563.51329,447,Emergency,3/21/2024,Ibuprofen,Normal
+a.csv keVin WHiTE,31,Male,A-,Arthritis,12/5/2022,Kathryn Carlson,Duncan-Lambert,UnitedHealthcare,43878.27497,401,Emergency,12/18/2022,Ibuprofen,Abnormal
+a.csv LARry BRooks,31,Male,AB-,Cancer,11/8/2020,Vincent Trujillo,Reese-Cunningham,Aetna,14672.60456,451,Urgent,11/28/2020,Lipitor,Normal
+a.csv DAnIel WALkER,31,Male,O-,Obesity,10/3/2021,Todd Pacheco,Lewis-Bell,Blue Cross,41040.06113,277,Elective,10/13/2021,Lipitor,Normal
+a.csv lisA COX,31,Female,B+,Cancer,8/23/2019,Sarah Smith,"Camacho and Brennan, Watson",UnitedHealthcare,23858.91704,202,Urgent,9/8/2019,Aspirin,Inconclusive
+a.csv MIcHAEl gRAy,31,Male,B-,Asthma,5/13/2021,Gabrielle Smith,Parrish Sons and,Blue Cross,21800.37736,179,Urgent,5/25/2021,Paracetamol,Inconclusive
+a.csv ROBeRTa HAll,31,Female,AB+,Arthritis,8/14/2021,Emma Hunter,Rivera-Pitts,Blue Cross,22934.95691,284,Emergency,8/21/2021,Ibuprofen,Normal
+a.csv keITH sALINAS,31,Male,B-,Asthma,4/1/2022,Jesse Cohen,Nguyen-Park,Cigna,334.3990251,355,Emergency,4/24/2022,Lipitor,Abnormal
+a.csv tiMoThY bAileY,31,Male,AB+,Asthma,10/21/2021,Christopher Hill Jr.,"Walker Harrell and Blanchard,",Medicare,25349.74663,290,Elective,11/16/2021,Lipitor,Normal
+a.csv DeBRa lEONaRd,31,Female,B+,Cancer,4/1/2023,Sarah Morton,LLC Johnson,Medicare,5610.27975,355,Urgent,4/15/2023,Aspirin,Normal
+a.csv JeNniFer CIsnErOs,31,Male,B+,Asthma,1/29/2022,Christy Henson,"and Wiggins Thornton Cunningham,",Cigna,24284.35379,106,Elective,2/25/2022,Penicillin,Abnormal
+a.csv KATHerInE HIlL,31,Male,O-,Diabetes,7/17/2021,Christopher Johnson,Williams-White,Aetna,6690.169901,270,Emergency,7/27/2021,Aspirin,Inconclusive
+a.csv cHeryL GomEz,31,Female,AB-,Diabetes,8/4/2021,Melissa Brown,"Ramirez, Williams and Carroll",Cigna,40959.17383,455,Elective,8/7/2021,Ibuprofen,Normal
+a.csv MIcHeLLE smITh,31,Male,AB+,Asthma,1/20/2024,Michelle Diaz,Martin Group,Cigna,41334.30322,278,Elective,2/18/2024,Aspirin,Normal
+a.csv MATTHeW giBBS,31,Male,O-,Diabetes,3/18/2021,Kristine Knight,"Williams, and Strickland Silva",Cigna,31401.11935,496,Elective,3/20/2021,Aspirin,Abnormal
+a.csv DENNiS hall,31,Female,B+,Diabetes,6/15/2021,Matthew Taylor,Allen-Johnson,Blue Cross,20246.01546,221,Urgent,6/23/2021,Ibuprofen,Normal
+a.csv KatHlEen rIChaRDSOn,31,Female,O-,Obesity,8/7/2021,Steven Porter,Newman-Randall,Aetna,3932.787009,106,Urgent,9/3/2021,Paracetamol,Abnormal
+a.csv catHerINe jOHNSON,31,Male,AB+,Obesity,7/12/2022,Devon Parker,"Whitaker Butler, and Romero",Blue Cross,31811.16326,333,Urgent,7/29/2022,Lipitor,Abnormal
+a.csv aMber RoCha,31,Female,B-,Obesity,1/21/2022,Gabriela Williams,Chapman Group,Cigna,31438.7336,493,Emergency,1/22/2022,Ibuprofen,Normal
+a.csv jOYcE waShingToN,31,Female,AB+,Cancer,7/25/2022,Anthony Smith,"Chapman Phelps, and Walker",UnitedHealthcare,27385.13035,400,Urgent,8/18/2022,Aspirin,Inconclusive
+a.csv nAThAn cocHRaN,31,Male,O-,Asthma,9/27/2021,Jennifer Hall,Davis Inc,Aetna,10607.80872,136,Emergency,10/6/2021,Paracetamol,Abnormal
+a.csv TyleR mOore,31,Female,B-,Hypertension,12/16/2023,Timothy Jefferson,Rivera-Robinson,Cigna,13200.48766,432,Emergency,12/18/2023,Aspirin,Inconclusive
+a.csv jONAThaN leOnaRd,31,Female,A+,Diabetes,3/19/2024,Lori Key,"Rodgers Wood and Tyler,",UnitedHealthcare,37611.78608,331,Emergency,3/30/2024,Ibuprofen,Normal
+a.csv mArIE JoNEs,31,Male,A+,Hypertension,10/22/2019,Brian Simmons,Fleming Sons and,Medicare,39224.91391,127,Urgent,10/27/2019,Penicillin,Normal
+a.csv NIcHOlaS stEWaRt,31,Female,O-,Diabetes,8/9/2021,Daniel Forbes,Torres-Walker,Cigna,13554.20605,142,Urgent,8/25/2021,Aspirin,Normal
+a.csv grACE bLacK,31,Male,O+,Hypertension,1/1/2021,Zachary Thompson,Ltd Cox,Cigna,41673.8862,259,Emergency,1/13/2021,Penicillin,Abnormal
+a.csv KAyLa BRocK,31,Female,AB+,Hypertension,11/5/2022,Dylan Martinez,"Brown Heath Mclaughlin, and",UnitedHealthcare,43833.35495,105,Elective,11/20/2022,Lipitor,Abnormal
+a.csv pAMeLa LlOyD,31,Male,O+,Arthritis,4/5/2024,Julie Cline,Ltd Stewart,Blue Cross,41956.5903,326,Urgent,5/4/2024,Paracetamol,Normal
+a.csv maRk dAvis,31,Male,AB+,Cancer,10/26/2020,Kelly Lopez,"Miller, Smith Whitaker and",UnitedHealthcare,41920.7024,492,Emergency,11/17/2020,Ibuprofen,Normal
+a.csv DANIeL FrAZieR,31,Male,AB+,Obesity,7/6/2023,Elizabeth Mullins,Hahn Inc,UnitedHealthcare,8412.997186,287,Elective,7/23/2023,Ibuprofen,Inconclusive
+a.csv JuliE SaNDErs,31,Male,AB-,Obesity,2/10/2024,Ashley Jackson,Griffith-Jones,Aetna,7925.458365,436,Elective,2/16/2024,Penicillin,Inconclusive
+a.csv pATriCk peRrY,31,Female,O-,Arthritis,6/2/2022,Isaiah Day,"Green Hayden and Jacobs,",UnitedHealthcare,22972.19991,396,Emergency,6/6/2022,Aspirin,Normal
+a.csv STEPhAnie FlorEs,31,Male,A+,Diabetes,9/19/2023,Anthony Collins,"and Brown Harper Russo,",UnitedHealthcare,30008.2683,398,Elective,9/21/2023,Paracetamol,Abnormal
+a.csv mElAniE VaNg,31,Male,AB-,Asthma,12/12/2019,Roy Parker,Howell Sons and,Aetna,27580.32454,141,Emergency,1/2/2020,Ibuprofen,Inconclusive
+a.csv JOe saNToS,31,Female,O-,Cancer,11/10/2022,Ms. Jennifer Melton,Inc Stein,UnitedHealthcare,28742.35836,436,Elective,11/27/2022,Penicillin,Normal
+a.csv YesEnIa maY,31,Male,A+,Cancer,7/24/2021,Courtney Henson,Allen Inc,Medicare,18673.177,409,Elective,8/19/2021,Penicillin,Normal
+a.csv jaCk oLsOn,31,Female,O-,Asthma,1/9/2023,Melissa Castro,"Thomas Williams Bailey, and",UnitedHealthcare,1402.977298,136,Urgent,1/24/2023,Paracetamol,Inconclusive
+a.csv RonaLD WaLker,31,Female,A-,Arthritis,8/8/2020,George Owen,Ltd Maldonado,Cigna,18850.44796,308,Emergency,8/29/2020,Aspirin,Inconclusive
+a.csv aLySsA jonES,31,Male,A+,Cancer,11/8/2023,Kevin Brown,"and Weaver Morse, Daniel",Blue Cross,32853.04075,124,Urgent,11/27/2023,Ibuprofen,Normal
+a.csv dAVId GOnzaleZ,31,Female,A-,Asthma,4/15/2023,Kenneth Garcia,Sons and Allen,Medicare,20978.31999,409,Elective,4/17/2023,Lipitor,Abnormal
+a.csv ThoMAs morgaN,31,Female,B-,Hypertension,11/11/2021,Adam Atkins DDS,"and Stevens Nichols, Gardner",Medicare,33914.05277,101,Elective,11/26/2021,Aspirin,Normal
+a.csv ChristophEr CarteR,31,Female,AB-,Arthritis,11/7/2019,Stacey Rice,Robinson PLC,Cigna,11155.68651,147,Elective,11/22/2019,Lipitor,Inconclusive
+a.csv marisa GOlDEN,31,Male,AB+,Arthritis,10/21/2022,James Young,Hansen-Torres,Medicare,46657.68608,265,Urgent,10/22/2022,Penicillin,Inconclusive
+a.csv SAmanthA rodRigUeZ,31,Female,B+,Asthma,6/9/2023,Daniel Harris,Nielsen-Cohen,Aetna,14009.21176,340,Urgent,6/18/2023,Aspirin,Abnormal
+a.csv CarMEN elLiOTt,31,Female,O-,Obesity,8/19/2022,Cassandra Mcgrath,Roth-Dawson,Blue Cross,15261.96823,269,Elective,9/3/2022,Penicillin,Normal
+a.csv JeFFReY SmiTh,31,Male,AB+,Obesity,11/28/2021,Robert Jenkins,Macdonald Inc,Blue Cross,36473.51705,435,Emergency,12/27/2021,Lipitor,Abnormal
+a.csv rebECCA baXtER,31,Female,B-,Asthma,11/8/2021,Raymond Mcintyre,and Sons Mendez,Cigna,48949.30435,166,Emergency,11/24/2021,Ibuprofen,Abnormal
+a.csv MaRiE heRNANDEz,31,Female,A+,Cancer,6/26/2023,Stephanie Malone,Frazier-Mclean,Aetna,21138.97602,276,Urgent,6/27/2023,Aspirin,Abnormal
+a.csv BRANdI Moore,31,Male,A-,Cancer,4/10/2020,Eileen Williams,Bates-Brown,Aetna,6308.96345,296,Emergency,4/22/2020,Lipitor,Normal
+a.csv danIEL HolT,31,Male,AB+,Asthma,9/1/2022,Michael Reese,Inc Martin,Aetna,45538.96149,200,Urgent,9/5/2022,Paracetamol,Inconclusive
+a.csv jILl clARK,31,Female,B+,Cancer,5/11/2021,Michael English,Singh-Ryan,Aetna,22688.3384,294,Emergency,5/25/2021,Penicillin,Normal
+a.csv brANDon roBERtsOn,31,Female,AB+,Cancer,6/5/2022,Sean Silva,Jones-Wade,Blue Cross,3749.750516,103,Elective,6/7/2022,Paracetamol,Inconclusive
+a.csv DAVid RODRiGUez,31,Male,B+,Arthritis,6/5/2021,Justin Murphy,Maynard-Duffy,Blue Cross,39691.87682,328,Emergency,6/24/2021,Paracetamol,Abnormal
+a.csv jOel mARTIn,31,Female,A-,Arthritis,2/5/2024,Christina Booker,Blanchard PLC,Aetna,48364.70254,248,Emergency,2/20/2024,Penicillin,Inconclusive
+a.csv KAthY HANson,31,Male,O-,Asthma,2/12/2024,Ashley Garner,"Ramirez, and Alexander Bell",Cigna,27841.37801,405,Urgent,3/1/2024,Ibuprofen,Abnormal
+a.csv maRy beLl,31,Female,O+,Diabetes,12/31/2023,Dorothy Simmons,"and Salazar, Gonzales Jones",Blue Cross,32680.60699,493,Emergency,1/4/2024,Paracetamol,Abnormal
+a.csv DOuGlAS tUrNeR,31,Female,B+,Hypertension,3/1/2020,Jacob Cabrera,"Medina, and Allen Wilkins",Cigna,15092.0751,360,Elective,3/6/2020,Lipitor,Abnormal
+a.csv blaKE HERnANdez,31,Female,O-,Obesity,12/21/2020,Kimberly Martin,Meyers Ltd,Cigna,49913.02096,205,Urgent,1/12/2021,Aspirin,Abnormal
+a.csv micHAeL BrYan,31,Male,A-,Diabetes,11/11/2020,David Shelton,Good PLC,Blue Cross,3008.3508,366,Urgent,11/21/2020,Ibuprofen,Abnormal
+a.csv vALERIe sAndErs,31,Female,A-,Hypertension,6/12/2019,Patricia Perez,Cruz Inc,UnitedHealthcare,17858.19413,213,Urgent,6/27/2019,Penicillin,Abnormal
+a.csv TAMmY WILlIaMS,31,Female,AB+,Diabetes,1/5/2024,Teresa Wood,Decker-Cardenas,Blue Cross,3588.933877,142,Elective,1/28/2024,Ibuprofen,Normal
+a.csv LiSA fiELDs,31,Female,B-,Obesity,1/13/2022,Patricia Gonzalez,"Cobb, and Clark Robinson",Cigna,8942.934117,494,Emergency,2/2/2022,Lipitor,Normal
+a.csv conNoR VincENt,31,Female,A+,Arthritis,3/2/2024,Devin Williams,"and Shaffer Williams Leon,",UnitedHealthcare,43558.76705,332,Elective,3/31/2024,Aspirin,Abnormal
+a.csv chrIStian elLIS,31,Female,B+,Hypertension,10/9/2020,Donald Walker,"Klein and Campbell, Wall",Blue Cross,41341.80374,210,Urgent,11/1/2020,Aspirin,Normal
+a.csv dALe JoNes,31,Male,AB-,Asthma,7/8/2019,Kelsey Jacobson,"Adams and Campos Cooper,",UnitedHealthcare,6172.030007,449,Urgent,7/29/2019,Aspirin,Abnormal
+a.csv wenDy Lopez,31,Female,A-,Diabetes,12/21/2020,Deanna Stewart MD,Fisher-Cox,Medicare,14569.98368,170,Elective,12/22/2020,Aspirin,Normal
+a.csv MaRvin Raymond,31,Male,AB+,Hypertension,6/21/2020,Todd Sullivan,Lane Inc,Blue Cross,22669.75134,187,Emergency,7/5/2020,Penicillin,Abnormal
+a.csv joHn frederiCK,31,Female,A+,Hypertension,8/13/2023,Olivia Hudson,Black-Blake,UnitedHealthcare,27968.45,398,Urgent,9/7/2023,Paracetamol,Inconclusive
+a.csv PauL GreeN,31,Female,B+,Diabetes,4/13/2022,Fernando Flowers,Hill Inc,Cigna,30993.18025,401,Elective,5/3/2022,Penicillin,Abnormal
+a.csv briAn mILLEr,31,Male,O+,Asthma,5/11/2022,Timothy White,Tran-Bryant,Medicare,3953.427715,388,Elective,5/26/2022,Penicillin,Abnormal
+a.csv kENDra ALLen,31,Male,A+,Diabetes,5/26/2022,Jamie Mccullough,"Aguilar, Schwartz and Molina",Cigna,34764.36736,454,Elective,6/2/2022,Penicillin,Abnormal
+a.csv aNdrEW smiTH,31,Female,A-,Arthritis,7/22/2021,Nicole Nguyen,Ellis-Collins,Cigna,29576.08503,420,Urgent,7/30/2021,Lipitor,Inconclusive
+a.csv sarAh bElTRaN,31,Male,O-,Diabetes,5/17/2019,Elizabeth Sanchez,"Perez and Serrano Brock,",Medicare,20516.25138,341,Emergency,5/22/2019,Paracetamol,Abnormal
+a.csv AsHlEY tAyLor,31,Male,A-,Diabetes,6/30/2023,James Ross,Peters Ltd,Cigna,3654.761236,228,Elective,7/16/2023,Aspirin,Abnormal
+a.csv sARAH colE,31,Female,AB-,Diabetes,10/1/2023,Michelle Dominguez,"Phillips, Buckley Taylor and",Aetna,2347.75418,134,Elective,10/21/2023,Lipitor,Inconclusive
+a.csv JoHN fOrD,31,Female,AB+,Hypertension,8/3/2020,Matthew Miller,"Harrison Taylor, Washington and",Medicare,22108.08956,135,Elective,9/1/2020,Lipitor,Abnormal
+a.csv jEnNiFer woOd,31,Male,AB+,Asthma,10/1/2019,Jeffrey Mendez,Smith-Turner,Blue Cross,4464.779044,382,Emergency,10/11/2019,Ibuprofen,Normal
+a.csv juSTIn wRIgHt,31,Male,A+,Obesity,6/21/2023,Cheryl Pennington,Group Montgomery,UnitedHealthcare,8299.050654,292,Urgent,7/2/2023,Penicillin,Abnormal
+a.csv jeffRey HeNRy,31,Male,AB+,Diabetes,4/21/2023,George Griffin,Walker Ltd,Cigna,32634.37235,306,Urgent,4/30/2023,Lipitor,Inconclusive
+a.csv ALlISOn MarTiNez,31,Male,B-,Asthma,11/7/2021,John Jennings,Hicks-Bennett,Cigna,39501.7435,296,Urgent,11/29/2021,Aspirin,Inconclusive
+a.csv dAvId mArTiNeZ,31,Female,O+,Diabetes,6/26/2022,Robin Bradshaw,and Booth Sons,Cigna,22843.97029,346,Elective,7/12/2022,Ibuprofen,Abnormal
+a.csv jEnNIFEr bAker,31,Male,AB-,Hypertension,12/29/2021,Scott Weaver,PLC Wells,Aetna,16269.7006,431,Emergency,1/8/2022,Paracetamol,Abnormal
+a.csv PAtRiciA MUnOz,31,Female,B+,Hypertension,12/14/2020,Veronica Calhoun,Duke-Petersen,Cigna,25551.69831,269,Elective,12/29/2020,Ibuprofen,Abnormal
+a.csv ThEResA MCDonalD,31,Male,A+,Asthma,2/25/2022,Kevin Murphy,Mills-Gray,Cigna,26595.39716,424,Emergency,3/20/2022,Paracetamol,Abnormal
+a.csv RoBerT mARtin,31,Male,O-,Hypertension,10/15/2022,Paige Wolf,"Hernandez Ellis Thomas, and",Cigna,22338.44417,225,Elective,10/19/2022,Ibuprofen,Normal
+a.csv rIchArD OWEn,31,Female,B+,Obesity,10/7/2020,Nicole Knox,Crawford-Harper,UnitedHealthcare,18353.81398,346,Emergency,11/1/2020,Ibuprofen,Normal
+a.csv GENe PETers,31,Female,B-,Diabetes,1/2/2020,Catherine Walker,Morgan Inc,Blue Cross,32653.63194,190,Urgent,1/15/2020,Penicillin,Abnormal
+a.csv BRiAN cAmeron,31,Male,O+,Arthritis,3/28/2021,Richard Brown,"Velasquez Clark and Robertson,",Blue Cross,4329.762241,106,Urgent,4/7/2021,Paracetamol,Abnormal
+a.csv riCharD WATkIns,31,Male,A+,Obesity,8/2/2021,Tracy Rhodes,"Cox and Bell Martinez,",Blue Cross,22542.16755,342,Elective,8/22/2021,Paracetamol,Inconclusive
+a.csv bRIan DAwsOn,31,Female,AB-,Arthritis,6/19/2019,Matthew Simpson,Smith-Mora,Medicare,42956.89987,491,Emergency,7/5/2019,Paracetamol,Inconclusive
+a.csv dR. aNGeLA alvarEz,31,Female,O-,Arthritis,11/27/2020,Tracy Hooper,Barrett-Robinson,Blue Cross,25924.8333,122,Elective,12/21/2020,Paracetamol,Inconclusive
+a.csv daNiEl COok,31,Female,AB+,Hypertension,3/28/2020,Dr. Margaret Horton,Lewis-Wilson,Aetna,1859.764921,438,Elective,4/6/2020,Ibuprofen,Inconclusive
+a.csv LesLIE WilSON,31,Female,AB-,Asthma,2/7/2022,Christopher Johnson,Group Lee,Aetna,14344.19558,354,Elective,2/27/2022,Lipitor,Inconclusive
+a.csv AmanDA CoLEMAn,31,Male,A-,Obesity,10/10/2023,Michelle Hawkins,"Briggs and Becker, Wilkins",UnitedHealthcare,18205.10222,163,Emergency,10/15/2023,Lipitor,Inconclusive
+a.csv tAYLoR scOtt,31,Male,A-,Arthritis,7/12/2022,Eric Crawford,"Johnson Brooks and Wagner,",Blue Cross,8264.099347,462,Urgent,7/16/2022,Aspirin,Abnormal
+a.csv glenda WilLiAmSon,31,Male,B+,Cancer,6/23/2021,Alexandria Wilkins,Byrd-Fernandez,Blue Cross,32235.48316,404,Emergency,7/14/2021,Lipitor,Normal
+a.csv CoUrtNEy spEnCEr MD,31,Male,A-,Hypertension,7/15/2019,Kristen Peterson,"Macdonald Grant and Parsons,",Cigna,27511.11596,181,Emergency,8/10/2019,Paracetamol,Inconclusive
+a.csv DanIElle smith,31,Male,B-,Obesity,8/17/2022,Michael Wright,Bennett-Roberts,UnitedHealthcare,23333.54395,104,Elective,8/25/2022,Aspirin,Normal
+a.csv taNNER ramireZ,31,Female,AB+,Asthma,11/28/2023,Angela Mercado,Group Avila,Cigna,10711.10494,176,Elective,12/26/2023,Ibuprofen,Inconclusive
+a.csv aarON haRrIS,31,Male,A-,Hypertension,1/3/2023,Tammy Powell,"Hartman and Larsen, Campos",Aetna,42827.91189,416,Urgent,2/2/2023,Lipitor,Abnormal
+a.csv Adam mArQUEz,31,Male,B-,Cancer,2/19/2021,Brian Davis,LLC Ross,Cigna,35156.9372,291,Elective,3/2/2021,Paracetamol,Inconclusive
+a.csv sheRi SMIth,31,Male,B-,Obesity,6/23/2022,Joseph Santana,and Martin Sons,Blue Cross,30741.52477,126,Emergency,7/4/2022,Lipitor,Normal
+a.csv cHRISTina frAZIER,31,Male,B-,Diabetes,2/21/2021,Matthew Gilbert,Group Evans,UnitedHealthcare,13502.14138,201,Elective,3/19/2021,Penicillin,Normal
+a.csv chRiStophER GrEEN,31,Female,O+,Hypertension,8/28/2020,Tina Rangel,Campos-Barry,Cigna,17271.3487,223,Urgent,9/15/2020,Paracetamol,Inconclusive
+a.csv rODney WatSon,31,Male,B+,Diabetes,1/4/2020,Patrick Frost,Stevenson-Lawrence,Cigna,7805.268171,483,Emergency,1/15/2020,Ibuprofen,Abnormal
+a.csv JASOn wEbB,31,Male,B+,Asthma,2/1/2024,Gregory Owens,"and Moreno Crosby Young,",UnitedHealthcare,26196.36095,137,Urgent,2/5/2024,Ibuprofen,Inconclusive
+a.csv aNtHonY PIERce,31,Male,AB-,Arthritis,1/3/2021,Samantha Lee,Group Phelps,Medicare,32192.13672,128,Urgent,1/13/2021,Lipitor,Abnormal
+a.csv chRiStopHEr wIllIAms,31,Male,A+,Obesity,5/24/2020,Whitney Mathis,Freeman Inc,Blue Cross,18989.20273,180,Elective,5/25/2020,Ibuprofen,Normal
+a.csv TrAvIs WIllIaMS,31,Female,O+,Diabetes,8/13/2020,Dalton Ross,"and Leonard Valenzuela, Anderson",Blue Cross,39659.29566,322,Urgent,8/18/2020,Ibuprofen,Inconclusive
+a.csv bRAndOn yOUNG,31,Female,AB-,Obesity,7/30/2022,Angela Barker,LLC Davis,Cigna,9136.24887,415,Urgent,8/4/2022,Penicillin,Abnormal
+a.csv SHERry hArris,31,Male,AB-,Hypertension,1/5/2020,Stephanie Porter,Cox-Sanchez,Medicare,11726.62693,452,Elective,1/26/2020,Penicillin,Inconclusive
+a.csv ANthOnY BrOwN,31,Male,AB+,Obesity,8/17/2023,Alicia Perez,Townsend-Gutierrez,Aetna,16203.20846,419,Elective,8/18/2023,Penicillin,Inconclusive
+a.csv vICtOrIa FIsHER,31,Male,AB-,Obesity,11/5/2023,Jennifer Lowe,"Cabrera Martinez, and Henderson",Aetna,4704.229016,322,Emergency,11/7/2023,Penicillin,Inconclusive
+a.csv jasMiNe MorgaN,31,Male,AB+,Hypertension,12/8/2023,Jessica Ho,Swanson Ltd,Cigna,32784.71693,449,Emergency,12/13/2023,Paracetamol,Inconclusive
+a.csv LAUrIE ALleN,31,Male,A+,Diabetes,6/22/2021,Dean Peters,Velasquez-Garrison,Cigna,28533.9579,463,Urgent,6/26/2021,Ibuprofen,Normal
+a.csv cIndY YOuNg,31,Female,A+,Asthma,11/30/2019,Kimberly Tran,Ltd Gillespie,Cigna,38092.79792,344,Urgent,12/9/2019,Penicillin,Normal
+a.csv JenNIFER blaNChaRD,31,Male,A+,Arthritis,4/21/2020,Christopher Hunter,Ltd Russell,Aetna,16434.55104,199,Urgent,4/26/2020,Penicillin,Normal
+a.csv ElIzabETH mORRIs,31,Female,B+,Obesity,7/24/2020,Brian Smith,Johnson-Dixon,UnitedHealthcare,42279.16698,177,Emergency,8/3/2020,Lipitor,Normal

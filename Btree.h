@@ -172,12 +172,17 @@ public:
         return nullptr;
     }
 
-    void printTree() {
+    void printTree()
+    {
         print(root, 0, true);
     }
 
     void Delete(const String& item) 
     {
+        if (filesystem::exists(item.data)) // If node already exists
+        {
+            filesystem::remove(item.data);
+        }
         deletion(item,  root, root, 0, 0);
     }
 
@@ -514,16 +519,19 @@ public:
         }
     }
 
-    void print(bTreeBNode* root, int indent, bool last) {
+    void print(bTreeBNode* root, int indent, bool last)
+    {
         if (root == nullptr)
             return;
 
         cout << setw(indent);
-        if (last) {
+        if (last) 
+        {
             cout << "\\-";
             indent += 4;
         }
-        else {
+        else
+        {
             cout << "|-";
             indent += 4;
         }

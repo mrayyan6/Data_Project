@@ -501,6 +501,14 @@ public:
     }
     bool operator<(const String& str)
     {
+        if (getLength() < str.getLength())
+        {
+            return true;
+        }
+        else if (getLength() > str.getLength())
+        {
+            return false;
+        }
         int a = 0;
         while (data[a] != '\0' && str.data[a] != '\0')
         {
@@ -521,6 +529,14 @@ public:
     }
     bool operator>(const String& str)
     {
+        if (getLength() > str.getLength())
+        {
+            return true;
+        }
+        else if (getLength() < str.getLength())
+        {
+            return false;
+        }
         int a = 0;
         while (data[a] != '\0' && str.data[a] != '\0')
         {

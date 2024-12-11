@@ -1,3 +1,0 @@
-Node: 15.txt 18.txt 21.txt 
-Left Child: 13.txt
-Right Child: 22.txt

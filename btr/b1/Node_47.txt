@@ -1,3 +1,0 @@
-Node: 51.txt 
-Left Child: 46.txt
-Right Child: 53.txt

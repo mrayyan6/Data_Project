@@ -1,3 +1,0 @@
-Node: 47.txt 
-Left Child: nullptr
-Right Child: nullptr

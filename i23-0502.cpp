@@ -5,6 +5,10 @@ i23-0756 M.Abdullah Masood
 */
 
 #pragma once
+#pragma comment(lib, "advapi32.lib") // Required for CryptoAPI
+
+#include <windows.h>
+#include <wincrypt.h>
 #include <iostream>
 #include <climits>
 #include <windows.h>
@@ -511,6 +515,14 @@ public:
     }
     bool operator<(const String& str)
     {
+        if (getLength() < str.getLength())
+        {
+            return true;
+        }
+        else if (getLength() > str.getLength())
+        {
+            return false;
+        }
         int a = 0;
         while (data[a] != '\0' && str.data[a] != '\0')
         {
@@ -531,6 +543,14 @@ public:
     }
     bool operator>(const String& str)
     {
+        if (getLength() > str.getLength())
+        {
+            return true;
+        }
+        else if (getLength() < str.getLength())
+        {
+            return false;
+        }
         int a = 0;
         while (data[a] != '\0' && str.data[a] != '\0')
         {
@@ -635,6 +655,8 @@ public:
     int getLength() const
     {
         int len = 0;
+        if (!data)
+            return 0;
         for (int i = 0; data[i] != '\0'; i++)
         {
             len++;
@@ -811,10 +833,6 @@ istream& operator>>(istream& input, String& str)
     return input;
 }
 
-#pragma comment(lib, "advapi32.lib") // Required for CryptoAPI
-
-#include <windows.h>
-#include <wincrypt.h>
 #include <iostream>
 #pragma comment(lib, "advapi32.lib") // Required for CryptoAPI
 
@@ -1318,7 +1336,7 @@ void merge(String& b1, String& b2)
 #include <iostream>
 #include <filesystem>
 #include <fstream>
-#include "String.h"
+//#include "String.h"
 using namespace std;
 
 class RedBlack
@@ -1916,7 +1934,7 @@ public:
 };
 #pragma once
 #include <iostream>
-#include "String.h"
+//#include "String.h"
 using namespace std;
 
 struct node
@@ -2048,8 +2066,8 @@ public:
 #include <iostream>
 #include <filesystem>
 #include <fstream>
-#include "String.h"
-#include "LinkList.h"
+//#include "String.h"
+//#include "LinkList.h"
 using namespace std;
 
 class AVL
@@ -3052,22 +3070,10 @@ public:
 
 #pragma once
 #include <iostream>
-#include<queue>
-#include"String.h"
-#include<iomanip>
+//#include<queue>
+//#include"String.h"
+//#include<iomanip>
 using namespace std;
-
-//Linked List class for duplicates insertion
-class BNode {
-public:
-    String value;
-    BNode* next;
-
-    BNode(const String& val) {
-        value = val;
-        next = nullptr;
-    }
-};
 
 //Linked List class for duplicates insertion
 class BNode {
@@ -3776,14 +3782,14 @@ public:
 
 #pragma once
 #include <iostream>
-#include "Btree.h"
-#include "String.h"
-#include "AVL.h"
+//#include "Btree.h"
+//#include "String.h"
+//#include "AVL.h"
 #include <filesystem>
 #include <fstream>
 #include <cstring>
-#include "RedBlack.h"
-#include "Merkle.h"
+//#include "RedBlack.h"
+//#include "Merkle.h"
 #include <chrono>
 using namespace std;
 
@@ -3975,21 +3981,50 @@ public:
                 {
                     whole_file_add(a);// adds the file
                 }
-                fstream file;
-                file.open("root.txt", ios::out);
-                if (tree_choice == 1)
+                fstream file1;
+                file1.open("root.txt", ios::app);// opens the file
+                if (n == 1)
                 {
-                    file << avl[avl_count - 1].Root << endl;// writes the root
+                    file1 << "avl\n";
+                    file1 << avl[avl_count].Root << endl;
+                    file1 << avl[avl_count].count << endl;// writes the count
+                    file1 << curr_column << endl;// writes the column
+                    for (int i = 0; i < count; i++)
+                    {
+                        file1 << columns[i] << ",";// writes the columns
+                    }
+                    file1 << endl;
+                    file1 << flag;// writes the flag
+                    file1.close();
                 }
-                else if (tree_choice == 2)
+                else if (n == 2)
                 {
-                    file << btree[btree_count].root << endl;// writes the root
+                    //
+                    file1 << btree[btree_count].count << endl;
+                    file1 << curr_column << endl;
+                    for (int i = 0; i < count; i++)
+                    {
+                        file1 << columns[i] << ",";
+                    }
+                    file1 << endl;
+                    file1 << flag;
+                    file1.close();
+                    //btree[btree_count].preorder();
                 }
                 else
                 {
-                    file << rb[rb_count].Root << endl;// writes the root
+                    file1 << "rb\n";
+                    file1 << rb[rb_count].Root << endl;
+                    file1 << rb[rb_count].count << endl;
+                    file1 << curr_column << endl;
+                    for (int i = 0; i < count; i++)
+                    {
+                        file1 << columns[i] << ",";
+                    }
+                    file1 << endl;
+                    file1 << flag;
+                    file1.close();
                 }
-                file.close();
             }
             else
             {
@@ -4123,7 +4158,7 @@ public:
             }
             else if (tree_choice == 2)
             {
-                //btree[btree_count].display(btree[btree_count].Root);
+                btree[btree_count - 1].printTree();
             }
             else
             {
@@ -4517,6 +4552,7 @@ public:
         }
         else if (n == 2)
         {
+            file1 << "btree\n";
             file1 << order << endl;
             file1 << "Node1.txt" << endl;
             file1 << btree[btree_count].count << endl;
@@ -4590,13 +4626,13 @@ public:
         }
         else if (tree_choice == 2)
         {
-            btree[btree_count].Delete(a);
-            file1 << btree[btree_count].root;// writes the root
+            btree[btree_count-1].Delete(a);
+            file1 << btree[btree_count-1].root;// writes the root
         }
         else
         {
             rb[rb_count].delete_node(a);
-            file1 << rb[rb_count].Root;// writes the root
+            file1 << rb[rb_count-1].Root;// writes the root
         }
         file1.close();
     }
@@ -4619,11 +4655,11 @@ public:
         {
             new_data + " ";
             new_data + b;
-            btree[btree_count].insert(a, new_data);// inserts in B tree
+            btree[btree_count - 1].insert(a, new_data);;// inserts in B tree
         }
         else
         {
-            rb[rb_count].insert(a, new_data, b);// inserts in RedBlack tree
+            rb[rb_count - 1].insert(a, new_data, b);// inserts in RedBlack tree
         }
     }
     void part_file_add(String& a)

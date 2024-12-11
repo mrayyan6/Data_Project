@@ -207,11 +207,11 @@ public:
 				}
 				else if (tree_choice == 2)
 				{
-					file << btree[btree_count].root << endl;// writes the root
+					file << btree[btree_count-1].root << endl;// writes the root
 				}
 				else
 				{
-					file << rb[rb_count].Root << endl;// writes the root
+					file << rb[rb_count-1].Root << endl;// writes the root
 				}
 				file.close();
 			}
@@ -347,7 +347,7 @@ public:
 			}
 			else if (tree_choice == 2)
 			{
-				//btree[btree_count].display(btree[btree_count].Root);
+				btree[btree_count - 1].printTree();
 			}
 			else
 			{
@@ -741,7 +741,7 @@ public:
 		}
 		else if (n == 2)
 		{
-			file1 << order << endl;
+			file1 << "btree\n" << endl;
 			file1 << "Node1.txt" << endl;
 			file1 << btree[btree_count].count << endl;
 			file1 << curr_column << endl;
@@ -814,12 +814,12 @@ public:
 		}
 		else if (tree_choice == 2)
 		{
-			btree[btree_count].Delete(a);
+			btree[btree_count - 1].Delete(a);
 			file1 << btree[btree_count].root;// writes the root
 		}
 		else
 		{
-			rb[rb_count].delete_node(a);
+			rb[rb_count - 1].delete_node(a);
 			file1 << rb[rb_count].Root;// writes the root
 		}
 		file1.close();

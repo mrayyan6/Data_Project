@@ -414,6 +414,11 @@ public:
 	void delete_node(String& key)
 	{
 		delete_helper(Root, key);
+		fstream file;
+		file.open(Root.data, ios::in | ios::out);
+		file.seekp(0, ios::beg);
+		file << black;// root is re-initiailized who black
+		file.close();
 	}
 
 	void delete_helper(String& root, String& key)
@@ -462,8 +467,7 @@ public:
 			{
 				// Case 2: One child (right)
 				String child = rc;
-				\
-					fstream child_file(child.data, ios::in);
+				fstream child_file(child.data, ios::in);
 				String child_color, child_pr, child_lc, child_rc;
 				child_file >> child_color >> child_pr >> child_lc >> child_rc;
 				child_file.close();

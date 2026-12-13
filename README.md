@@ -36,4 +36,4 @@ Open `Project.sln` in Visual Studio (C++17 or newer, for `<filesystem>`) and run
 
 ## Author
 
-Muhammad Rayyan Masroor, rayyanmasroor8@gmail.com, https://rayyan-masroor-portfolio.vercel.app
+Muhammad Rayyan Masroor, rayyanmasroor8@gmail.com, https://rayyanmasroor.com
